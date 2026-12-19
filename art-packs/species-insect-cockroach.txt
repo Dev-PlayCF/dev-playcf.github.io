@@ -1,0 +1,657 @@
+palette
+colour 2080 38251d
+colour 2081 67412b
+colour 2082 926946
+colour 2083 b89569
+colour 2084 171c22
+colour 2085 303437
+colour 2086 535756
+colour 2087 87867c
+colour 2088 5d371c
+colour 2089 966329
+colour 2090 c99643
+colour 2091 e5c57b
+ramp cockroach 2080 2081 2082 2083
+ramp cockroach-accent 2084 2085 2086 2087
+ramp cockroach-under 2088 2089 2090 2091
+
+species cockroach insect small legs=6 eyes=1 iris=0 tail=0
+
+scaffold insect/cockroach/small origin=24,16
+
+pose rest
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry torso 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry farLimbs 2 approach 0 0
+entry torso 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 2 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry torso 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=38,23
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry torso 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry torso 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry farLimbs 2 hit 0 0
+entry torso 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 2 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry torso 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry farLimbs 2 alert 0 0
+entry torso 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 2 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part insect/farLimbs/fore-cockroach/small/v0
+frame rest anchor=0,0
+22....
+.222..
+...222
+.....2
+
+frame approach anchor=0,0
+2..
+22.
+.2.
+.22
+..2
+..2
+
+frame windup anchor=0,0
+22..
+.22.
+..22
+...2
+
+frame strike anchor=0,0
+22222...
+....222.
+......22
+.......2
+
+frame recover anchor=0,0
+2222..
+...22.
+....22
+.....2
+
+frame hit anchor=0,0
+22.
+.22
+..2
+..2
+
+frame faint anchor=0,3
+.....2
+....22
+...22.
+2222..
+
+frame alert anchor=0,0
+22....
+.2222.
+....22
+
+part insect/farLimbs/hind-cockroach/small/v0
+frame rest anchor=5,0
+....22
+..222.
+222...
+2.....
+
+frame approach anchor=3,0
+..22
+..2.
+222.
+22..
+
+frame windup anchor=4,0
+..222
+.22..
+.2...
+22...
+2....
+
+frame strike anchor=7,0
+....2222
+..222...
+222.....
+2.......
+
+frame recover anchor=6,0
+....222
+..222..
+222....
+2......
+
+frame hit anchor=5,0
+...222
+2222..
+2.....
+
+frame faint anchor=4,4
+2....
+22...
+.2...
+.222.
+...22
+
+frame alert anchor=6,0
+....222
+..222..
+222....
+2......
+
+part insect/farLimbs/mid-cockroach/small/v0
+frame rest anchor=3,0
+..22
+..2.
+222.
+22..
+
+frame approach anchor=4,0
+...22
+...2.
+2.22.
+222..
+
+frame windup anchor=4,0
+...22
+...2.
+..22.
+222..
+
+frame strike anchor=3,0
+..22
+..2.
+222.
+22..
+
+frame recover anchor=3,0
+..22
+..2.
+222.
+22..
+
+frame hit anchor=5,0
+...222
+2222..
+
+frame faint anchor=4,3
+222..
+2.22.
+...2.
+...22
+
+frame alert anchor=4,0
+...22
+...2.
+2222.
+.22..
+
+part insect/torso/cockroach/small/v0
+frame rest anchor=10,0 attach=far0:13,7,far1:5,8,far2:9,8,near0:13,8,near1:6,8,near2:10,8,head:12,7
+..............
+..............
+..............
+..............
+.......43332..
+....344333332.
+..333322222222
+.3222223332222
+2223332222111.
+11122221111...
+
+frame approach anchor=9,0 attach=far0:13,6,far1:5,7,far2:9,7,near0:13,7,near1:6,7,near2:10,7,head:13,5
+..............
+..............
+..............
+.......43332..
+....344333332.
+..333322222222
+.3222223332222
+2223332222111.
+11122221111...
+
+frame windup anchor=11,0 attach=far0:13,5,far1:5,8,far2:9,7,near0:13,6,near1:6,8,near2:10,7,head:11,4
+..............
+..............
+..............
+.......43332..
+.......3333222
+....3442222222
+..33332333222.
+.322222222111.
+.2233321111...
+2112222.......
+1.............
+
+frame strike anchor=8,0 attach=far0:13,5,far1:5,6,far2:9,6,near0:13,6,near1:6,6,near2:10,6,head:13,6
+..............
+..............
+.......43332..
+....344333332.
+..333322222222
+.3222223332222
+22233322221132
+11122221111...
+
+frame recover anchor=10,0 attach=far0:13,7,far1:5,8,far2:9,8,near0:13,8,near1:6,8,near2:10,8,head:12,7
+..............
+..............
+..............
+..............
+.......43332..
+....344333332.
+..333322222222
+.3222223332222
+2223332222111.
+11122221111...
+
+frame hit anchor=11,0 attach=far0:13,6,far1:5,5,far2:9,6,near0:13,7,near1:6,5,near2:10,6,head:11,4
+..............
+.......4......
+..3334433332..
+.32233223333..
+2223222322222.
+11123322332222
+....2221221122
+........111.1.
+
+frame faint anchor=10,0 attach=far0:13,2,far1:5,1,far2:9,1,near0:13,1,near1:6,1,near2:10,1,head:12,2
+11122221111...
+2223332222111.
+.3222223332222
+..333322222222
+....344333332.
+.......43332..
+
+frame alert anchor=10,0 attach=far0:13,7,far1:5,8,far2:9,8,near0:13,8,near1:6,8,near2:10,8,head:12,5
+..............
+..............
+..............
+..............
+.......43332..
+....344333332.
+..333322222222
+.3222223332222
+2223332222111.
+11122221111...
+
+part insect/nearLimbs/fore-cockroach/small/v0
+frame rest anchor=0,0
+33..
+.33.
+..3.
+..33
+...3
+
+frame approach anchor=0,0
+33....
+.333..
+...333
+.....3
+
+frame windup anchor=0,0
+33.
+.3.
+.33
+..3
+..3
+
+frame strike anchor=0,0
+33.....
+.33....
+..33.33
+...333.
+
+frame recover anchor=0,0
+333..
+..33.
+...3.
+...33
+....3
+
+frame hit anchor=0,0
+3.
+3.
+33
+.3
+.3
+
+frame faint anchor=0,4
+....3
+...33
+...3.
+.333.
+33...
+
+frame alert anchor=0,0
+333..
+..33.
+...33
+
+part insect/nearLimbs/hind-cockroach/small/v0
+frame rest anchor=4,0
+..333
+.33..
+.3...
+33...
+3....
+
+frame approach anchor=6,0
+....333
+..333..
+.33....
+33.....
+3......
+
+frame windup anchor=3,0
+.333
+.3..
+33..
+3...
+3...
+
+frame strike anchor=6,0
+....333
+..333..
+.33....
+33.....
+3......
+
+frame recover anchor=5,0
+...333
+.333..
+.3....
+33....
+3.....
+
+frame hit anchor=3,0
+..33
+333.
+3...
+3...
+
+frame faint anchor=3,4
+3...
+3...
+33..
+.33.
+..33
+
+frame alert anchor=5,0
+...333
+.333..
+.3....
+33....
+3.....
+
+part insect/nearLimbs/mid-cockroach/small/v0
+frame rest anchor=0,0
+3
+3
+3
+3
+3
+
+frame approach anchor=0,0
+3.
+33
+.3
+.3
+
+frame windup anchor=1,0
+33
+3.
+3.
+3.
+3.
+
+frame strike anchor=0,0
+3.
+3.
+33
+.3
+.3
+
+frame recover anchor=0,0
+3
+3
+3
+3
+3
+
+frame hit anchor=2,0
+.33
+.3.
+33.
+3..
+3..
+
+frame faint anchor=1,4
+3.
+3.
+3.
+3.
+33
+
+frame alert anchor=1,0
+33
+3.
+3.
+3.
+3.
+
+part insect/head/cockroach/small/v0
+frame rest anchor=2,10 attach=eye0:4,9
+.....222.
+......22.
+.......2.
+.......22
+2222....2
+2..22...2
+2....2..2
+.....2.22
+..aa2222.
+.a43222..
+..223332.
+...1222..
+
+frame approach anchor=2,10 attach=eye0:4,9
+.....22..
+......22.
+.......2.
+.......22
+2222....2
+2..22...2
+2....2..2
+2....2.22
+..aa2222.
+.a43222..
+..223332.
+...1222..
+
+frame windup anchor=2,11 attach=eye0:4,9
+.....222.
+......22.
+.......2.
+.......22
+........2
+222222..2
+.....2..2
+.....2.22
+....2222.
+..aa222..
+.a433332.
+..22222..
+...1.....
+
+frame strike anchor=2,10 attach=eye0:4,9
+.....222.
+......22.
+.......2.
+.......22
+2222....2
+2..22...2
+.....2..2
+.....2.22
+..aa2222.
+.a43222..
+..233332.
+...1333..
+.......33
+
+frame recover anchor=2,10 attach=eye0:4,9
+.....222.
+......22.
+.......2.
+.......22
+2222....2
+2..22...2
+2....2..2
+.....2.22
+..aa2222.
+.a43222..
+..223332.
+...1222..
+
+frame hit anchor=2,9 attach=eye0:4,9
+.....22..
+......22.
+.......2.
+222....2.
+2.22...22
+2...22..2
+2....2..2
+..a..2..2
+.a4a22222
+..232222.
+...2333..
+...12222.
+
+frame faint anchor=2,6 attach=eye0:4,7
+...........2
+...........2
+...........2
+.........222
+..........2.
+...1222...2.
+..22333222..
+.a43222.....
+..aa22......
+.....2......
+2....2......
+2..22.......
+2222........
+
+frame alert anchor=2,10 attach=eye0:4,9
+.....22..
+......22.
+.......2.
+.......22
+2222....2
+..222...2
+..2..2..2
+..2..2.22
+..aa2222.
+.a43222..
+..223332.
+...1222..
+
+part insect/eyes/cockroach/small/v0
+frame rest anchor=0,1
+e
+d
+
+frame approach anchor=0,1
+e
+d
+
+frame windup anchor=0,1
+e
+d
+
+frame strike anchor=0,1
+e
+d
+
+frame recover anchor=0,1
+e
+d
+
+frame hit anchor=0,1
+e
+d
+
+frame faint anchor=0,0
+d
+
+frame alert anchor=0,1
+e
+d

@@ -1,0 +1,167 @@
+palette
+colour 8220 6b727f
+colour 8221 8896a3
+colour 8222 aab7c2
+colour 8223 d1dbe1
+colour 8224 69627a
+colour 8225 8b7c97
+colour 8226 ab9db5
+colour 8227 ccbdd1
+colour 8228 98858f
+colour 8229 b5a1ac
+colour 8230 d4bfca
+colour 8231 e9dce0
+colour 8232 fff0bf
+ramp caveshrimp 8220 8221 8222 8223
+ramp caveshrimp-accent 8224 8225 8226 8227
+ramp caveshrimp-under 8228 8229 8230 8231
+
+species caveshrimp crustacean small legs=0 eyes=1 iris=0 tail=0 head=0 eyeHighlight=8232
+
+scaffold crustacean/caveshrimp/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry eyes 0 eye0 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry eyes 0 eye0 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry eyes 0 eye0 0 0
+
+pose strike contact=37,11
+entry torso 0 strike 0 0
+entry eyes 0 eye0 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry eyes 0 eye0 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry eyes 0 eye0 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry eyes 0 lid0 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry eyes 0 eye0 0 0
+
+part crustacean/torso/caveshrimp/small/v0
+
+frame rest anchor=10,5 attach=eye0:10,3
+..............77777.
+............777...77
+....444443.77.......
+...4338333333888....
+..333833333333.888..
+.33b3.b8..b3.....88.
+.33b..b8..b8......8.
+3bb3.b8..b8.......88
+b33..b...b.........8
+333................8
+
+frame approach anchor=11,5 attach=eye0:11,3
+...............777777.
+.............777....77
+...44444443.77........
+..3333383333338888....
+.33b33833333333..888..
+.33b33.b.8.b38.....88.
+3bb3.8.b.8.b.8......8.
+b33..8..b8..b8......88
+333.....b...b........8
+.....................8
+
+frame windup anchor=8,4 attach=eye0:8,2
+..........777777.
+....3443.77....77
+...48333333......
+..43833333338....
+..3388..b3..888..
+.3b3b8..b8....88.
+.3b8b8..b8.....8.
+.b3.b...b......88
+3b..............8
+b3..............8
+3................
+
+frame strike anchor=12,6 attach=eye0:12,4
+..................77777.
+................777...77
+....44443.....777.......
+.33333388443.77.888.....
+.333b38333333333..888...
+3333b333333333333...888.
+bbbb3.b888.b.38.......8.
+3333b88....b8.........88
+...3......88...........8
+.........bb............8
+
+frame recover anchor=9,4 attach=eye0:9,2
+...........7777777.
+...444443.77.....77
+..3338333333.......
+.33b83333333388....
+.33bb.8.b.3...888..
+3bb3b.8.b.8.....88.
+b33b88.b88.......8.
+333b...b.........88
+..................8
+..................8
+
+frame hit anchor=9,4 attach=eye0:9,2
+............777...
+......443..77.777.
+....44333388....77
+....4833333388....
+...48b8..b33388...
+..33.b8..b8...88..
+..3b.b8..b8....88.
+.33b.b...b......8.
+.3b3.b..........88
+3b3..............8
+b33..............8
+3.................
+
+frame faint anchor=10,1 attach=eye0:10,7
+333.................
+b33..b.............8
+3bb3.b8..bb........8
+.33b..8...8.......88
+.33b3.b8..b8......8.
+..3338333333b....88.
+...43383bbbbbb.888..
+....4443bbbbbb88....
+.......4bbbbbb......
+.........bbbb77...77
+..............77777.
+
+frame alert anchor=10,8 attach=eye0:10,6
+................777.
+...............77.77
+.............777....
+.............7......
+............78888...
+.....44443333...888.
+....4383333333....8.
+...438333333......88
+..333.b8.b.8.......8
+.33b3b.8.b8........8
+.33b.88.b8..........
+3bb3b...b...........
+b33.................
+333.................
+
+part crustacean/eyes/caveshrimp/small/v0
+
+frame eye0 anchor=0,0
+ed
+
+frame lid0 anchor=0,0
+dd

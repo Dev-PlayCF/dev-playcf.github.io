@@ -1,0 +1,263 @@
+palette
+colour 13340 373539
+colour 13341 513a37
+colour 13342 544c52
+colour 13343 634e4a
+colour 13344 6e5049
+colour 13345 635b63
+colour 13346 775c57
+colour 13347 866158
+colour 13348 766b6f
+colour 13349 936c61
+colour 13350 8b7274
+colour 13351 8f8a92
+ramp caecilian 13340 13341 13342 13343
+ramp caecilian-accent 13344 13345 13346 13347
+ramp caecilian-under 13348 13349 13350 13351
+
+species caecilian serpent small legs=0 eyes=1 iris=0 tail=0 head=1 eyeHighlight=82
+
+scaffold serpent/caecilian/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=44,20
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part serpent/torso/caecilian/small/v0
+
+frame rest anchor=17,0 attach=head:27,7
+............................
+............................
+............................
+............................
+............................
+............................
+..........................33
+...444447744.........4774433
+3333333333334447744443333333
+.772222222223333333332222233
+...aaaaaaaaa222222222aaaaa..
+............aaaaaaaaa.......
+
+frame approach anchor=16,0 attach=head:27,8
+............................
+............................
+............................
+............................
+............................
+............................
+............................
+...................444774433
+...4444477444447744333333333
+3333333333333333333222222233
+.772222222222222222aaaaaaa33
+...aaaaaaaaaaaaaaaa.........
+
+frame windup anchor=17,0 attach=head:23,8
+........................
+........................
+........................
+........77..............
+....44443344............
+..34333322334...........
+33732222aa2234..........
+.7.2aaaa..aa23477.....33
+...a........a23334444433
+.............a2223333333
+..............aaa2222233
+.................aaaaa..
+
+frame strike anchor=16,0 attach=head:30,7
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...........................4433
+...............7744444774443333
+3334444477444443333333333332233
+.77333333333333222222222222aa33
+...222222222222aaaaaaaaaaaa....
+...aaaaaaaaaaaa................
+
+frame recover anchor=16,0 attach=head:26,8
+...........................
+...........................
+...........................
+...........................
+...........................
+...........................
+...........................
+.............44774444477433
+...444447744433333333333333
+333333333333322222222222233
+.772222222222aaaaaaaaaaaa33
+...aaaaaaaaaa..............
+
+frame hit anchor=17,0 attach=head:23,8
+........................
+........................
+........................
+........................
+...4444.................
+33333334774.............
+.772222333344...........
+...aaaa2222334477....433
+.......aaaa2233334444333
+...........aa22223333233
+.............aaaa2222a33
+.................aaaa...
+
+frame faint anchor=18,0 attach=head:28,9
+.............................
+.............................
+.............................
+.............................
+.............................
+.............................
+..............477444.........
+.........7444433333344774....
+33344444733333222222333334433
+.7733333322222aaaaaa222223333
+...222222aaaaa......aaaaa2233
+...aaaaaa................aa33
+
+frame alert anchor=16,0 attach=head:25,7
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+........................33
+........77444.........7733
+33344444333334477444443333
+.7733333222223333333332233
+...22222aaaaa222222222aa..
+...aaaaa.....aaaaaaaaa....
+
+part serpent/head/caecilian/small/v0
+
+frame rest anchor=1,1 attach=eye0:4,0
+333444a
+333333.
+333aaa.
+333....
+
+frame approach anchor=1,1 attach=eye0:4,1
+3334...
+333344a
+333a33.
+333.aa.
+
+frame windup anchor=1,6 attach=eye0:4,2
+......a
+.....4a
+....43.
+...43a.
+..33a..
+333a...
+333....
+333....
+33.....
+
+frame strike anchor=1,3 attach=eye0:4,1
+.....4a
+..3443.
+33333a.
+333aa..
+333....
+33.....
+
+frame recover anchor=1,2 attach=eye0:4,0
+....44a
+333433.
+3333aa.
+333a...
+333....
+
+frame hit anchor=1,5 attach=eye0:4,2
+......a
+.....4a
+....43.
+..343a.
+3333a..
+333a...
+333....
+33.....
+
+frame faint anchor=1,1 attach=eye0:4,1
+3334...
+333344a
+333a33.
+333.aa.
+
+frame alert anchor=1,2 attach=eye0:4,0
+....44a
+333433.
+3333aa.
+333a...
+333....
+
+part serpent/eyes/caecilian/small/v0
+
+frame rest anchor=0,0
+d
+
+frame approach anchor=0,0
+d
+
+frame windup anchor=0,0
+d
+
+frame strike anchor=0,0
+d
+
+frame recover anchor=0,0
+d
+
+frame hit anchor=0,0
+d
+
+frame faint anchor=1,0
+ee
+
+frame alert anchor=0,0
+d

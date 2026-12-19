@@ -1,0 +1,231 @@
+palette
+colour 15270 5e6a7f
+colour 15271 919fb3
+colour 15272 cad1ce
+colour 15273 e6e3dd
+colour 15274 a5291d
+colour 15275 e74315
+colour 15276 f97c1a
+colour 15277 fdc45e
+colour 15278 444d9d
+colour 15279 336ecc
+colour 15280 789ee2
+colour 15281 c9dee9
+colour 15282 fff0bf
+ramp nudibranch 15270 15271 15272 15273
+ramp nudibranch-accent 15274 15275 15276 15277
+ramp nudibranch-under 15278 15279 15280 15281
+ramp nudibranch-iris 15274 15275 15276 15282
+
+species nudibranch gastropod small legs=0 eyes=0 iris=0 tail=0 head=1 template=gastropod eyeHighlight=15282
+
+scaffold gastropod/nudibranch/small origin=23,23
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry headFeature 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry headFeature 0 approach 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry headFeature 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry headFeature 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry headFeature 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry headFeature 0 alert 0 0
+
+part gastropod/torso/nudibranch/small/v0
+
+frame rest anchor=12,7 attach=head:17,8
+.....7.............
+...7.767..7........
+...776.67.767......
+...7.67667.667..7..
+....76685677667.67.
+..77685676685667667
+...6856768556676856
+.777c867c7668c67754
+..c44b4cc84cc44c843
+.c44ab444bb44ab44bb
+334b.33444b..34433.
+
+frame approach anchor=13,7 attach=head:18,8
+....7................
+...7767..7...........
+...77767.767.........
+...7.6857.667..7.....
+....7668567677.67....
+..77685676685667767..
+...68567685566768567.
+.777c867c7668c6675444
+..c44b4cc84cc44c8433.
+.c44ab444bb44ab44bb33
+334b..3344b...344333.
+
+frame recover anchor=11,7 attach=head:16,8
+....7............
+...7767..7.......
+....7767.767.....
+..7..6857.667..7.
+..777668567677.67
+.7768567668566777
+..685676855667685
+.77c867c7668c6674
+..c44b4cc84cc44c4
+.c44ab444bb44ab43
+334b..3444b..3443
+
+frame hit anchor=11,6 attach=head:16,7
+....7...7..........
+....767.767........
+..77.667.667..7....
+...7676857767.67...
+.776856768566767...
+..685676855667685..
+.77c867c7668c6674..
+..c44b4cc84cc44c433
+.c44ab444bb44ab44b.
+334b..3344b..34433.
+
+frame faint anchor=11,3 attach=head:16,4
+.......77..........
+...77...667..7.....
+..7766766686767....
+.768568566876667...
+..c867c7668c6674c3.
+.c4b4cc84cc44c84333
+34ab444bb44ab44bb33
+
+frame alert anchor=12,7 attach=head:17,8
+.....7.............
+...7.767..7........
+...776.67.767......
+...7.67667.667..7..
+....76685677667.67.
+..77685676685667677
+...6856768556676876
+.777c867c7668c66774
+..c44b4cc84cc44c843
+.c44ab444bb44ab44bb
+334b.33444b..34433.
+
+part gastropod/head/nudibranch/small/v0
+
+frame rest anchor=2,2 attach=feature:4,0
+..33......
+.b44c.....
+344bb44..4
+bc33444444
+.433..334.
+
+frame approach anchor=0,2 attach=feature:2,0
+...........
+...33......
+..c44c...44
+.344bb4444.
+.bc33444...
+..43...3444
+
+frame recover anchor=1,4 attach=feature:3,2
+...33.....
+..b44c..44
+.34bb4444.
+344344....
+bc3..344..
+.43....34.
+
+frame hit anchor=1,2 attach=feature:3,0
+.........
+.........
+...33....
+..c44c...
+.34bb44..
+bc344444.
+.43...344
+
+frame faint anchor=0,2 attach=feature:2,0
+..........
+..........
+..........
+...33.....
+.c44cc...4
+bb33444444
+.433...344
+
+frame alert anchor=0,4 attach=feature:2,2
+..33......
+.b44c...4.
+.34bb4444.
+.b33443334
+bc3...34..
+443.......
+
+part gastropod/headFeature/nudibranch/small/v0
+
+frame rest anchor=3,5
+7....
+67..7
+67.67
+b..67
+.c.b.
+.4c3.
+
+frame approach anchor=0,4
+.7.....
+.67...7
+.67..67
+.b..67.
+.bc.b..
+..443..
+
+frame recover anchor=1,7
+7.....
+67...7
+67..67
+.b..67
+.c..b.
+.44c3.
+......
+......
+
+frame hit anchor=2,2
+7....
+67..7
+67.67
+.b.b.
+.4c3.
+
+frame faint anchor=0,0
+..7...7
+.67..67
+67..67.
+b..b6..
+.443...
+
+frame alert anchor=1,8
+7.....
+67..7.
+67..67
+76..67
+.b..b.
+.c..c.
+.4433.
+......
+......

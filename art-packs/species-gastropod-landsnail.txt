@@ -1,0 +1,327 @@
+palette
+colour 15885 4d3429
+colour 15886 79512f
+colour 15887 a97844
+colour 15888 c69f6a
+colour 15889 553c32
+colour 15890 795d47
+colour 15891 a38361
+colour 15892 c9af89
+colour 15893 7b715d
+colour 15894 9e9178
+colour 15895 c2b397
+colour 15896 ded0b4
+colour 15897 fff0bf
+ramp landsnail 15885 15886 15887 15888
+ramp landsnail-accent 15889 15890 15891 15892
+ramp landsnail-under 15893 15894 15895 15896
+ramp landsnail-iris 15889 15890 15891 15897
+
+species landsnail gastropod small legs=0 eyes=2 iris=0 tail=0 head=1 template=gastropod eyeHighlight=15897
+
+scaffold gastropod/landsnail/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry back 0 rest 0 0
+entry head 0 rest 0 0
+entry headFeature 0 rest 0 0
+entry eyes 0 rest 0 0
+entry eyes 1 near-rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry back 0 approach 0 0
+entry head 0 approach 0 0
+entry headFeature 0 approach 0 0
+entry eyes 0 approach 0 0
+entry eyes 1 near-approach 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry back 0 recover 0 0
+entry head 0 recover 0 0
+entry headFeature 0 recover 0 0
+entry eyes 0 recover 0 0
+entry eyes 1 near-recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry back 0 hit 0 0
+entry head 0 hit 0 0
+entry headFeature 0 hit 0 0
+entry eyes 0 hit 0 0
+entry eyes 1 near-hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry back 0 faint 0 0
+entry head 0 faint 0 0
+entry headFeature 0 faint 0 0
+entry eyes 0 faint 0 0
+entry eyes 1 near-faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry back 0 alert 0 0
+entry head 0 alert 0 0
+entry headFeature 0 alert 0 0
+entry eyes 0 alert 0 0
+entry eyes 1 near-alert 0 0
+
+part gastropod/torso/landsnail/small/v0
+
+frame rest anchor=12,-8 attach=head:16,-2,back:1,-8
+..............bb
+..b..........777
+aa999.....999977
+..aaaaaaaaaaaa88
+
+frame approach anchor=13,-7 attach=head:19,-1,back:1,-7
+.................bb
+..............bbb77
+..b..........777777
+aa999.....999997778
+..aaaaaaaaaaaaa888.
+
+frame recover anchor=11,-9 attach=head:14,-3,back:1,-9
+..b..........7
+aa999.....9978
+..aaaaaaaaaa8.
+
+frame hit anchor=12,-9 attach=head:14,-1,back:2,-9
+..bb..........
+aa9999.....997
+..aaaaaaaaaaa8
+
+frame faint anchor=11,-9 attach=head:14,1,back:2,-7
+..b...........
+aa99..........
+..aaaaaaaaaa88
+
+frame alert anchor=12,-7 attach=head:15,-2,back:1,-7
+..............b
+..............7
+..b..........77
+aa999.....99978
+..aaaaaaaaaaa8.
+
+part gastropod/back/landsnail/small/v0
+
+frame rest anchor=0,0
+....44444....
+..444433334..
+.44332222334.
+.43224443223.
+4322432233223
+4332321433223
+2332234433222
+2332222333212
+.233333322122
+..2222222112.
+....11111....
+
+frame approach anchor=0,0
+....44444....
+..444433334..
+.44332222334.
+.43224443223.
+4322432233223
+4332321433223
+2332234433222
+2332222333212
+.233333322122
+..2222222112.
+....11111....
+
+frame recover anchor=0,0
+....44444....
+..444433334..
+.44332222334.
+.43224443223.
+4322432233223
+4332321433223
+2332234433222
+2332222333212
+.233333322122
+..2222222112.
+....11111....
+
+frame hit anchor=0,0
+....44444....
+..444433334..
+.44332222334.
+.43224443223.
+4322432233223
+4332321433223
+2332234433222
+2332222333212
+.23333332212.
+..2222222112.
+....11111....
+
+frame faint anchor=0,0
+.....4444....
+...44333334..
+..4322222334.
+.43224443223.
+.323421332222
+2332244322122
+233222233211.
+.233333322122
+..2222211112.
+
+frame alert anchor=0,0
+....44444....
+..444433334..
+.44332222334.
+.43224443223.
+4322432233223
+4332321433223
+2332234433222
+2332222333212
+.233333322122
+..2222222112.
+....11111....
+
+part gastropod/head/landsnail/small/v0
+
+frame rest anchor=0,0 attach=feature:2,-4,eye0:3,-5,eye1:6,-4
+.b....
+b7777.
+777788
+7777..
+887...
+
+frame approach anchor=0,0 attach=feature:2,-3,eye0:5,-4,eye1:7,-2
+.b....
+b7777.
+777788
+7777..
+887...
+
+frame recover anchor=0,0 attach=feature:2,-5,eye0:2,-6,eye1:6,-5
+bb777.
+777788
+7777..
+777...
+88....
+
+frame hit anchor=0,0 attach=feature:1,-2,eye0:1,-3,eye1:5,-3
+bb....
+777788
+77777.
+887...
+
+frame faint anchor=0,0 attach=feature:1,-2,eye0:0,-2,eye1:7,-1
+b.....
+887788
+...77.
+
+frame alert anchor=0,0 attach=feature:1,-5,eye0:1,-6,eye1:6,-5
+.b777.
+b77788
+7777..
+777...
+78....
+8.....
+
+part gastropod/headFeature/landsnail/small/v0
+
+frame rest anchor=0,0
+.7...
+.7..b
+.7.bb
+.7bb.
+7bb..
+
+frame approach anchor=0,0
+...7..
+..77..
+.77bbb
+7bbb..
+
+frame recover anchor=0,0
+7....
+7..bb
+7.bb.
+7.b..
+7bb..
+
+frame hit anchor=0,0
+7..bb
+77.b.
+.7bb.
+
+frame faint anchor=0,0
+7.....
+7..b55
+77bb..
+
+frame alert anchor=0,0
+7.....
+7....b
+7...bb
+7..bb.
+77bb..
+
+part gastropod/eyes/landsnail/small/v0
+
+frame rest anchor=0,0
+d
+
+frame near-rest anchor=0,0
+d
+
+frame approach anchor=0,0
+d
+
+frame near-approach anchor=0,0
+d
+
+frame recover anchor=0,0
+d
+
+frame near-recover anchor=0,0
+d
+
+frame hit anchor=0,0
+d
+
+frame near-hit anchor=0,0
+d
+
+frame faint anchor=0,0
+c
+
+frame near-faint anchor=0,0
+c
+
+frame alert anchor=0,0
+d
+
+frame near-alert anchor=0,0
+d
+
+part gastropod/torso/fallback/small/v0
+frame rest anchor=16,12
+..........444444................
+........4444433333..............
+......44433333333322............
+.....4433322222233322...........
+....443322333333223322........ed
+....433233344433322332........b.
+...4432334222233322332..ed...bb.
+...4332332233223322332...b...bb.
+...4332332233333322321..bb..bbb.
+...3332233223333223321..bb..bbb.
+....332233322222233221..ccbbba..
+....33322333333333221..ccbbbb...
+.....2332223333322211.ccbbbbba..
+......22222222221111.ccbbbbaaa..
+....bbb11111111111bbccbbbaaa9...
+..bbbbbaaaaaaaaaabbbbbbaaa99....
+bbbaaaaaaaaaaaaaaaaaaaa9999.....
+..99999999999999999999999.......
+
+fallback gastropod gastropod/torso/fallback/small/v0

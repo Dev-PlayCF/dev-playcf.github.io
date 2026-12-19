@@ -1,0 +1,515 @@
+palette
+colour 20640 835a13
+colour 20641 b78a2e
+colour 20642 a79b76
+colour 20643 d09b15
+colour 20644 cbab34
+colour 20645 aeaa88
+colour 20646 ddbb29
+colour 20647 b8b9a0
+colour 20648 cbba81
+colour 20649 d8c46f
+colour 20650 e0cc71
+colour 20651 e6dc9d
+colour 20652 0d0c0c
+colour 20653 25261e
+colour 20654 231207
+colour 20655 000000
+ramp butterflyfish 20640 20641 20642 20643
+ramp butterflyfish-accent 20644 20645 20646 20647
+ramp butterflyfish-under 20648 20649 20650 20651
+ramp butterflyfish-bone 20652 20653 20654 20655
+
+species butterflyfish fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/butterflyfish/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=42,12
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/butterflyfish/small/v0
+
+frame rest anchor=8,10 attach=head:14,8,tail:0,9
+......555555.....
+....55bbbb555....
+..5777bbbb7c555..
+.5ccc7bbbb77cm55.
+.5cllcbbbb77cmm5.
+5clllcbbbb777cmm5
+5clll7bbbb777cmm5
+5cllc7bbb7777cmmm
+77c777bbb7777cc8m
+77777bbb77777ccmm
+77777bbb77997ccmm
+5777bbbb79977cmm.
+5777bbbb7797ccmm.
+5577bbb77777cc55.
+.577bbb7777cc5...
+.555bbb777755....
+..55b755.555.....
+.....5..5555.....
+........555......
+
+frame approach anchor=7,11 attach=head:13,9,tail:0,10
+......55555......
+.....5bbbb55.....
+....57bbbb755....
+..5777bbbb7c555..
+.5ccccbbbb77cm55.
+.5cllcbbbb77cmm5.
+5clll7bbbb777cmm5
+5clll7bbb7777cmm.
+5cllc7bbb7777cmm.
+77c77bbb77777cc8.
+77777bbb77977ccm.
+77777bbb79997ccm.
+5777bbbb77977cm..
+5777bbb77777ccm..
+5577bbb77777cc5..
+.577bbb7777cc5...
+.555b755.5555....
+..55b5..5555.....
+........5555.....
+
+frame windup anchor=9,10 attach=head:13,9,tail:0,8
+......5..........
+..5.55b55555.....
+.5c777bbbb555....
+.5ccc7bbbb7c555..
+5clllcbbbb77cm55.
+5clllcbbbb77cmm55
+5clll7bbbb777cmm5
+77clc7bbbb777cmm.
+777777bbb7777cmm.
+77777bbbb7777cc8.
+57777bbb77777ccm.
+5777bbbb77997ccm.
+5577bbbb79977cm..
+.577bbbb7797ccm..
+.557bbb77777cc5..
+..55bbb7777cc5...
+...5b75777755....
+.....5.5.555.....
+........5555.....
+........555......
+
+frame strike anchor=5,11 attach=head:14,7,tail:0,11
+..........55.....
+......555555555..
+.....5bbbb7c5m55.
+....57bbbb77cmm55
+..5777bbbb77ccmm5
+.5ccccbbbb777cmmm
+.5cllcbbbb777cmmm
+5clll7bbbb777cc8m
+5clll7bbb7777ccmm
+5cllc7bbb7777ccm5
+77c77bbb77997cmm.
+77777bbb77977cmm.
+77777bbb7997cc55.
+5777bbbb7777c5...
+5777bbb7777cc....
+5577bbb777755....
+.577bbb77755.....
+.555b755.555.....
+..55b5..555......
+........55.......
+
+frame recover anchor=8,10 attach=head:14,9,tail:0,8
+....5.555555.....
+..5775bbbb55.....
+.5ccc7bbbb7c5....
+.5cll7bbbb77555..
+5clllcbbbb77cm55.
+5clllcbbbb77cmm5.
+5cllc7bbbb777cmm5
+77c777bbb7777cmm5
+777777bbb7777cmmm
+77777bbb77777cc8m
+5777bbbb77997ccmm
+5777bbbb79977ccmm
+5577bbbb77977cmm.
+.577bbb77777ccmm.
+.555bbb7777ccc55.
+..55bbb77775c5...
+.....755.5555....
+.....5..5555.....
+........555......
+
+frame hit anchor=10,12 attach=head:14,9,tail:0,13
+........5555.....
+......55bb55.....
+......bbbb7c5....
+....55bbbb77555..
+....77bbbb77cm5..
+..57c7bbbb77cmm5.
+..cclcbbbb777cm5.
+.5cllcbbb7777cmm5
+.5lll7bbb7777cmm5
+5cllc7bb77777ccmm
+5cll77bb77997cc8m
+5cc77bbb79977ccmm
+77777bbb77977cmmm
+7777bbbb7777ccmm.
+7777bbb7777ccc5m.
+5777bbb77775c5.5.
+5777bbb7.5555....
+5577bb555555.....
+.555b7..555......
+.555.5...........
+
+frame faint anchor=8,7 attach=head:14,11,tail:0,10
+........555.......
+.....5..5555......
+.....755.555......
+..55bbb777755.....
+.555bbb7777cc5....
+.577bbb77777cc55..
+5577bbbb7797ccmm5.
+5777bbbb79977cmm55
+5777bbbb77997ccmm.
+77777bbb77777cccc.
+777777bbb7777cccc.
+77c777bbb7777cccc.
+5cllc7bbbb777cmm5.
+5clllcbbbb777cmm..
+5clllcbbbb77cmm5..
+.5cll7bbbb77cm55..
+.5ccc7bbbb7c555...
+..5775bbbb555.....
+....5.555555......
+
+frame alert anchor=8,10 attach=head:14,7,tail:0,9
+......5555555....
+....55bbbb55555..
+..5777bbbb7ccm55.
+.5ccc7bbbb77cmm55
+.5cllcbbbb777cmm5
+5clllcbbbb777cmmm
+5clll7bbbb777cmmm
+5cllc7bbb7777cc8m
+77c777bbb7777ccmm
+77777bbb77777ccm5
+77777bbb77997cmm.
+5777bbbb7997ccmm.
+5777bbbb7797cc55.
+5577bbb77777c5...
+.577bbb7777c5....
+.555bbb77775.....
+..55b755.555.....
+.....5..5555.....
+........555......
+
+part fish/head/butterflyfish/small/v0
+
+frame rest anchor=2,5 attach=eye0:3,5
+...5.....
+...5.....
+...m5....
+..mm5....
+..mmm....
+..c8m5...
+..cmm5...
+..cmm5555
+.cmm55555
+.cmm5....
+.c55.....
+c5.......
+5........
+
+frame approach anchor=2,5 attach=eye0:4,5
+...55.....
+...m5.....
+...mm5....
+..cmm5....
+..cmmm....
+..cc8m5...
+..ccmm5...
+..ccmm5555
+.7cmm55555
+.ccmm5....
+.cc55.....
+cc5.......
+55........
+5.........
+5.........
+
+frame windup anchor=2,5 attach=eye0:4,5
+...55.....
+...m55....
+...mm5....
+..cmmm....
+..cmmm5...
+..cc8m5.55
+..ccmm5555
+..ccm555..
+.7cmm5....
+.ccmm.....
+.cc55.....
+.c5.......
+.5........
+5.........
+5.........
+
+frame strike anchor=2,5 attach=eye0:3,5
+...5......
+...55.....
+...m5.....
+..mmm.....
+..mmm5....
+..c8m5.555
+..cmm5555.
+..cm555...
+.cmm5.....
+.cmm......
+.c55......
+c5........
+c.........
+5.........
+
+frame recover anchor=1,5 attach=eye0:2,5
+..5.....
+..5.....
+..m5....
+.mm5....
+.mmm....
+.c8m....
+.cmm5...
+.cmm5...
+cmm55555
+cmm55555
+..5.....
+
+frame hit anchor=1,4 attach=eye0:2,5
+..5.....
+..5.....
+..m5....
+.mm5....
+.cmm....
+.c8m5...
+.cmm5...
+.mmm5...
+cmm555..
+..m5.555
+..5...55
+
+frame faint anchor=2,6 attach=eye0:3,5
+...5.....
+...m5.555
+...m55555
+..cmm5...
+..ccc5...
+..ccc5...
+..ccc....
+..mm5....
+.cmm5....
+.mm5.....
+.m55.....
+.55......
+5........
+
+frame alert anchor=1,5 attach=eye0:2,5
+..5.....
+..55....
+..m5....
+.mmm....
+.mmm5...
+.c8m5.55
+.cmm5555
+.cm555..
+cmm5....
+cmm.....
+..5.....
+
+part fish/tail/butterflyfish/small/v0
+
+frame rest anchor=5,6
+......5
+......5
+.....5c
+5....5c
+5555.5c
+5595577
+5559577
+5559577
+5595557
+5555.57
+55...55
+......5
+......5
+
+frame approach anchor=5,6
+......5
+......5
+.....5c
+.....5c
+.....5c
+..55.77
+.595577
+.559577
+5559557
+5595557
+5555.55
+55....5
+55....5
+
+frame windup anchor=5,6
+......5
+......5
+55...5c
+5555.5c
+559555c
+5559577
+5559577
+..95577
+...5.57
+.....57
+.....55
+......5
+......5
+
+frame strike anchor=5,6
+......5
+......5
+.....5c
+.....5c
+5....5c
+5555577
+5595577
+5559577
+5559557
+...5.57
+...5.55
+......5
+......5
+
+frame recover anchor=5,6
+......5
+......5
+.....5c
+5..5.5c
+5555.5c
+5559577
+5559577
+5595577
+5555557
+55...57
+.....55
+......5
+......5
+
+frame hit anchor=5,6
+......5
+......5
+.....5c
+.....5c
+5..5.5c
+5555577
+5599577
+5559577
+5555557
+5595.57
+555..55
+55....5
+......5
+
+frame faint anchor=5,6
+......5
+55....5
+5555.55
+5595.57
+5559557
+5559577
+5595577
+5555577
+5....5c
+.....5c
+.....5c
+......5
+......5
+
+frame alert anchor=5,6
+......5
+......5
+.....5c
+.....5c
+5....5c
+5555577
+5595577
+5559577
+5559557
+5595.57
+5555.55
+55....5
+......5
+
+part fish/eyes/butterflyfish/small/v0
+
+frame rest anchor=0,0
+d
+
+frame approach anchor=0,0
+d
+
+frame windup anchor=0,0
+d
+
+frame strike anchor=0,0
+d
+
+frame recover anchor=0,0
+d
+
+frame hit anchor=0,0
+d
+
+frame faint anchor=0,0
+d
+
+frame alert anchor=0,0
+d

@@ -1,0 +1,214 @@
+palette
+colour 204 823b3b
+colour 205 b95344
+colour 206 d97052
+colour 207 f5aa7c
+colour 208 542c38
+colour 209 875765
+colour 210 af7c87
+colour 211 dba0a0
+colour 212 ad755b
+colour 213 cb8f66
+colour 214 efb875
+colour 215 ffdb99
+ramp polychaeteworm 204 205 206 207
+ramp polychaeteworm-accent 208 209 210 211
+ramp polychaeteworm-under 212 213 214 215
+
+species polychaeteworm serpent small legs=0 eyes=0 iris=0 tail=0
+
+scaffold serpent/polychaeteworm/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+
+pose strike contact=40,20
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+
+part serpent/torso/polychaeteworm/small/v0
+
+frame rest anchor=12,0 attach=head:16,4
+.................
+.................
+.................
+...............3.
+......7........33
+...7.433.7..74333
+33334322443343233
+..2237aa332237c..
+..aa7c..77aa7....
+..c.....c..c.....
+
+frame approach anchor=10,0 attach=head:15,4
+................
+................
+................
+......7........3
+...7.43.......33
+...34323.7..7433
+333237a244334333
+3.2a7c.a3322373.
+..c.....77aa7...
+........c..c....
+
+frame windup anchor=12,0 attach=head:12,4
+.............
+.............
+.............
+...7.47.....3
+...34333....3
+..32372247333
+332a7.aa34233
+..c.cc..73a3.
+........c7...
+........c....
+
+frame strike anchor=10,0 attach=head:19,4
+....................
+....................
+....................
+................7...
+........7...7...4433
+....7.33443344333333
+..334422332233227733
+332233aa77aa77ac...3
+..aa77.c...c........
+...c................
+
+frame recover anchor=10,0 attach=head:15,5
+................
+................
+................
+................
+......7..7.....3
+...7.43344..7433
+..33432233334333
+332237aa77223733
+..aa7c..c.aa7.3.
+..c........c....
+
+frame hit anchor=12,0 attach=head:12,4
+.............
+.............
+.............
+............3
+...7........3
+..33447..7333
+3322333..4233
+..aa772343a3.
+..c..ca237...
+.....c.ac....
+
+frame faint anchor=13,0 attach=head:17,6
+..................
+..................
+..................
+..................
+..................
+......7.....7.....
+..3344334433443333
+332233223322332233
+..aa77aa77aa77aa33
+.....c.....c.....3
+
+frame alert anchor=11,0 attach=head:14,4
+...............
+...............
+...............
+...............
+...7..7.....733
+..33443..7..433
+332233234433333
+..aa77a233227..
+..c..c.a77ac...
+........c......
+
+part serpent/head/polychaeteworm/small/v0
+
+frame rest anchor=0,3
+.....88
+..7.47.
+.3433..
+332354.
+33a.acc
+33.....
+
+frame approach anchor=0,3
+.....88
+....47.
+33433..
+332354.
+337.acc
+3......
+
+frame windup anchor=0,2
+...447.
+3343.88
+332344.
+33a.acc
+3......
+
+frame strike anchor=0,2
+.....88
+.3..47.
+33433..
+332354.
+337.acc
+3......
+
+frame recover anchor=0,3
+.....88
+....47.
+33433..
+332354.
+337.acc
+3......
+
+frame hit anchor=0,2
+...447.
+3343.88
+332344.
+33a.acc
+3......
+
+frame faint anchor=0,1
+.3.447.
+3343.88
+332344.
+33a.acc
+3......
+
+frame alert anchor=0,4
+.....88
+....47.
+.3433..
+.32354.
+337.acc
+33.....
+3......

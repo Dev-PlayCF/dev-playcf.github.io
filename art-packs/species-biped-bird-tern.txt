@@ -1,0 +1,577 @@
+palette
+colour 10192 45453e
+colour 10193 757469
+colour 10194 93938b
+colour 10195 9fa19b
+colour 10196 a7a9a3
+colour 10197 b1b5ae
+colour 10198 bcbdb6
+colour 10199 c4c6c0
+colour 10200 cccec9
+colour 10201 d8dbd3
+colour 10202 e5e6df
+colour 10203 f0f1e9
+colour 10204 f17f5f
+colour 10205 c62a2c
+colour 10206 d34117
+colour 10207 3f462f
+ramp tern 10192 10193 10194 10195
+ramp tern-accent 10196 10197 10198 10199
+ramp tern-under 10200 10201 10202 10203
+ramp tern-bone 10204 10205 10206 10207
+
+species tern biped-bird small legs=2 eyes=1 iris=0 tail=1 head=1 template=biped-bird
+
+scaffold biped-bird/tern/small origin=24,16
+
+pose rest
+entry farLimbs 0 rest 0 0
+entry tail 0 rest 0 0
+entry torso 0 rest 3 4
+entry nearWings 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 0 approach 0 0
+entry tail 0 approach 0 0
+entry torso 0 approach 4 4
+entry nearWings 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 0 windup 0 0
+entry tail 0 windup 0 0
+entry torso 0 windup 4 6
+entry nearWings 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=45,23
+entry farLimbs 0 strike 0 0
+entry tail 0 strike 0 0
+entry torso 0 strike 6 5
+entry nearWings 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 0 recover 0 0
+entry tail 0 recover 0 0
+entry torso 0 recover 3 5
+entry nearWings 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 0 hit 0 0
+entry tail 0 hit 0 0
+entry torso 0 hit 3 5
+entry nearWings 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 0 faint 0 0
+entry tail 0 faint 0 0
+entry torso 0 faint 4 7
+entry nearWings 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 0 alert 0 0
+entry tail 0 alert 0 0
+entry torso 0 alert 3 5
+entry nearWings 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part biped-bird/farLimbs/hind-tern/small/v0
+
+frame rest anchor=0,1
+m...
+m...
+m...
+m...
+mm..
+.m..
+.mlm
+
+frame approach anchor=3,1
+...m
+...m
+..m.
+m.m.
+mm..
+m...
+mlm.
+
+frame windup anchor=1,1
+.m.
+.m.
+.m.
+m..
+m..
+mlm
+
+frame strike anchor=2,0
+..m
+..m
+.m.
+m..
+mlm
+
+frame recover anchor=1,1
+.m.
+.m.
+.m.
+m..
+m..
+mlm
+
+frame hit anchor=2,1
+..m
+..m
+..m
+.m.
+m..
+m..
+mlm
+
+frame faint anchor=7,0
+.......m
+.....mm.
+...mm...
+lmmm....
+
+frame alert anchor=0,1
+m..
+m..
+m..
+m..
+m..
+m..
+mlm
+
+part biped-bird/tail/tern/small/v0
+
+frame rest anchor=15,2
+.99999999.........
+......666999999bbb
+.........bbbbbb444
+...bbbbbb444444777
+bbbb.4444...777...
+
+frame approach anchor=15,3
+..9999.............
+.....999999........
+.......666699999...
+.........bbbbbbbbbb
+bbbbbbbbb4444444444
+......444....777777
+
+frame windup anchor=15,5
+..999..............
+....999............
+......99999........
+.......6666999.....
+bbbbbbbbbb.666999..
+......4444bbbbbbbbb
+..........444444444
+.............777777
+
+frame strike anchor=16,7
+..999...............
+....999.............
+......999...........
+.......6699.........
+bbbbb....6699.......
+....bbbbbb.66999....
+......4444bbbbbb99..
+..........444444bbbb
+..............774444
+................7777
+
+frame recover anchor=14,2
+..9999............
+......99999999....
+.......66bbbbbbbbb
+bbbbbbbbb444444444
+.....4444...777777
+
+frame hit anchor=15,1
+..99999999.........
+.......66699999bbbb
+..........bbbbb4444
+...bbbbbbb444447777
+bbbb..4444...77....
+
+frame faint anchor=15,2
+.99999.............
+......99999999.....
+......666bbbbbbbbbb
+bbbbbbbbb4444444444
+......444....777777
+
+frame alert anchor=14,2
+.999999...........
+......9999999.....
+......6666666bbbbb
+.....bbbbbbbb44444
+bbbbb4444444477777
+............7.....
+
+part biped-bird/torso/tern/small/v0
+
+frame rest anchor=10,4 attach=far0:7,7,tail:5,7,wing:8,5,near0:13,6,head:14,3
+.............8899..
+..........7899aabb.
+.........799aabbbcc
+...566778889aabbbcc
+..45667778a9aabbbc.
+.345566778879aabbc.
+233455667777889a...
+....45556667788....
+.....45566.........
+
+frame approach anchor=10,4 attach=far0:7,7,tail:4,6,wing:8,5,near0:13,6,head:15,2
+.............8899..
+..........8899aabb.
+.........7a9aabbbcc
+...56677888aaabbbcc
+..4566777899aabbbc.
+.345566778889aabbc.
+23345566777787aa...
+....45556667788....
+.....45566.........
+
+frame windup anchor=10,4 attach=far0:7,6,tail:4,5,wing:8,4,near0:13,6,head:13,3
+.............8899..
+.........78899aabb.
+...566778899aabbbcc
+..4566777889aabbbcc
+.34556677899aabbbc.
+2334556677889aabbc.
+....4555667788a9...
+.....4556667788....
+
+frame strike anchor=10,3 attach=far0:7,5,tail:4,4,wing:8,4,near0:13,6,head:15,4
+.............7.....
+...56.6778899a899..
+.3455677889aaaabbbc
+2344566778a9aabbbcc
+..34456778899abbbcc
+.....555667788abcc.
+.....45566677899b..
+..............8....
+
+frame recover anchor=10,4 attach=far0:7,7,tail:4,6,wing:8,5,near0:13,6,head:15,3
+.............8899..
+..........8799aabb.
+.........7a9aabbbcc
+...566778889aabbbcc
+..456677789aaabbbc.
+.345566778889aabbc.
+2334556677777899...
+....45556667778....
+.....45566.........
+
+frame hit anchor=10,6 attach=far0:7,8,tail:4,9,wing:8,6,near0:13,7,head:14,1
+................9..
+.............889bb.
+............99aabcc
+.........788aabbbcc
+.......78899aabbbc.
+...566777889aabbbc.
+...5667778999aab...
+..45566677888899...
+.34455656677788....
+233.45556667.......
+.....45............
+
+frame faint anchor=10,3 attach=far0:6,5,tail:4,4,wing:7,3,near0:14,5,head:15,3
+......6778...8799..
+...566778889aaabbbc
+.3455667789aaabbbcc
+2344556778a9aabbbcc
+..34455566899aabcc.
+.....45566778899b..
+..........67788....
+
+frame alert anchor=10,5 attach=far0:7,7,tail:4,8,wing:7,6,near0:13,7,head:14,2
+................9..
+.............889bb.
+.........78799aabcc
+.........899aabbbcc
+....66778889aabbbc.
+...566777899aabbbc.
+..45566777889aab...
+.345556676778899...
+233445556667788....
+.....4556..........
+
+part biped-bird/nearWings/tern/small/v0
+
+frame rest anchor=11,4
+.............778.
+...........778998
+..........8899aa9
+.........79988766
+7777566778887665.
+...455667777554..
+..3445556655555..
+....34455555.....
+
+frame approach anchor=12,4
+..............778.
+............778998
+...........8899aa9
+777777777779988766
+...66566778887665.
+....455667777554..
+...3445556655555..
+.....344555.......
+
+frame windup anchor=13,3
+...............778.
+.............778998
+77777777.7778899aa9
+...6665667789988766
+.....4556677887665.
+....3445556677555..
+......344555555....
+
+frame strike anchor=13,3
+777................
+...777777....77778.
+...6665667778898998
+.....45567789989aa9
+....344566778878766
+......345566775665.
+........45555555...
+
+frame recover anchor=12,4
+..............778.
+............778998
+...........8899aa9
+777777777779988766
+...66566778887665.
+....455667777554..
+...3445556655555..
+.....344555.......
+
+frame hit anchor=13,5
+.................8.
+...............7798
+.............7789a9
+.............899a66
+...........7898875.
+..........7898766..
+.....756677787554..
+77777655666675555..
+...664455555555....
+....343445.........
+
+frame faint anchor=12,2
+...........7...778.
+7777777767888899aa9
+...6665667789999988
+....344555669988766
+......344555775565.
+............555....
+
+frame alert anchor=9,5
+.............78.
+............7998
+..........778aa9
+........78899766
+.......78998865.
+77776677788764..
+..655667677555..
+..4555565555....
+.3444455........
+...3............
+
+part biped-bird/nearLimbs/hind-tern/small/v0
+
+frame rest anchor=0,0
+n...
+n...
+n...
+n...
+nn..
+.n..
+.nln
+
+frame approach anchor=0,0
+n....
+n....
+.n...
+.n...
+.nn..
+..nln
+
+frame windup anchor=0,1
+n..
+n..
+n..
+n..
+n..
+nln
+
+frame strike anchor=0,1
+n.....
+n.....
+.n....
+..n...
+..nn..
+...nln
+
+frame recover anchor=0,0
+n....
+n....
+.n...
+.n...
+.nn..
+..nln
+
+frame hit anchor=0,0
+n..
+n..
+n..
+n..
+n..
+nln
+
+frame faint anchor=0,0
+n......
+.n.....
+.nn....
+..nnnnl
+
+frame alert anchor=0,1
+n...
+n...
+n...
+n...
+nn..
+.n..
+.nln
+
+part biped-bird/head/tern/small/v0
+
+frame rest anchor=4,4 attach=eye0:6,2
+...11222.....
+..1111122....
+.211111122l..
+489bbbcccnnl.
+7abbbcccc..nn
+.abbcccc.....
+..abcbc......
+..abb........
+
+frame approach anchor=4,4 attach=eye0:6,2
+...11222.....
+..1111122....
+.111111122l..
+489bbbcccnnl.
+7abbbcccc..nn
+.9bbcccc.....
+..abccc......
+..abb........
+
+frame windup anchor=5,4 attach=eye0:6,2
+...11222.....
+..1111122....
+.111111122l..
+489bbbcccnnl.
+8abbbcccc..nn
+.abbcccc.....
+..abccb......
+..abb........
+
+frame strike anchor=4,4 attach=eye0:6,2
+...212.......
+..211122.....
+.11111122....
+389bbb1122l..
+8abbbccccnnl.
+.abbccccc..nn
+..abcccc.....
+..abb.c......
+
+frame recover anchor=4,4 attach=eye0:6,2
+...11222.....
+..1111122....
+.211111122l..
+389bbbcccnnl.
+7abbbcccc..nn
+.9bbcccc.....
+..abccc......
+..abb........
+
+frame hit anchor=4,6 attach=eye0:6,2
+...11222.....
+..1111122....
+.111111122l..
+489bbbcccnnl.
+8abbbcccc..nn
+.9bbcccc.....
+..abcbc......
+..abb........
+
+frame faint anchor=4,2 attach=eye0:4,3
+...21111.....
+.b22222bb2l..
+3cbbcccccnnl.
+8cccccccc..nn
+.ccccccc.....
+..ccc........
+
+frame alert anchor=4,7 attach=eye0:6,3
+......22.....
+...112122....
+..11111122l..
+.11111cccnnl.
+489bbbccc..nn
+8abbbccc.....
+.abbccc......
+..abcc.......
+..abb........
+
+part biped-bird/eyes/tern/small/v0
+
+frame rest anchor=0,0
+ed
+
+frame approach anchor=0,0
+ed
+
+frame windup anchor=0,0
+ed
+
+frame strike anchor=0,0
+ed
+
+frame recover anchor=0,0
+ed
+
+frame hit anchor=0,0
+d
+
+frame faint anchor=1,1
+d..d
+.dd.
+
+frame alert anchor=0,0
+ed

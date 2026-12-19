@@ -1,0 +1,1152 @@
+palette
+colour 4348 2f2016
+colour 4349 4f3626
+colour 4350 7a523c
+colour 4351 a7795e
+colour 4352 533727
+colour 4353 855841
+colour 4354 b38262
+colour 4355 cfa888
+colour 4356 453730
+colour 4357 6c584b
+colour 4358 8f7463
+colour 4359 ba8055
+ramp tarantula 4348 4349 4350 4351
+ramp tarantula-accent 4352 4353 4354 4355
+ramp tarantula-under 4356 4357 4358 4355
+ramp tarantula-bone 4359 4359 4359 4359
+
+species tarantula insect small legs=8 eyes=8 iris=0 tail=0 head=0 eyeHighlight=82
+
+scaffold insect/tarantula/small origin=24,16
+
+pose rest
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry farLimbs 3 restb 0 0
+entry torso 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 3 restb 0 0
+entry eyes 0 rest0 0 0
+entry eyes 1 rest1 0 0
+entry eyes 2 rest2 0 0
+entry eyes 3 rest3 0 0
+entry eyes 4 rest4 0 0
+entry eyes 5 rest5 0 0
+entry eyes 6 rest6 0 0
+entry eyes 7 rest7 0 0
+
+pose approach
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry farLimbs 2 approach 0 0
+entry farLimbs 3 approachb 0 0
+entry torso 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 2 approach 0 0
+entry nearLimbs 3 approachb 0 0
+entry eyes 0 approach0 0 0
+entry eyes 1 approach1 0 0
+entry eyes 2 approach2 0 0
+entry eyes 3 approach3 0 0
+entry eyes 4 approach4 0 0
+entry eyes 5 approach5 0 0
+entry eyes 6 approach6 0 0
+entry eyes 7 approach7 0 0
+
+pose windup
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry farLimbs 3 windupb 0 0
+entry torso 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry nearLimbs 3 windupb 0 0
+entry eyes 0 windup0 0 0
+entry eyes 1 windup1 0 0
+entry eyes 2 windup2 0 0
+entry eyes 3 windup3 0 0
+entry eyes 4 windup4 0 0
+entry eyes 5 windup5 0 0
+entry eyes 6 windup6 0 0
+entry eyes 7 windup7 0 0
+
+pose strike contact=41,17
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry farLimbs 3 strikeb 0 0
+entry torso 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry nearLimbs 3 strikeb 0 0
+entry eyes 0 strike0 0 0
+entry eyes 1 strike1 0 0
+entry eyes 2 strike2 0 0
+entry eyes 3 strike3 0 0
+entry eyes 4 strike4 0 0
+entry eyes 5 strike5 0 0
+entry eyes 6 strike6 0 0
+entry eyes 7 strike7 0 0
+
+pose recover
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry farLimbs 3 recoverb 0 0
+entry torso 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry nearLimbs 3 recoverb 0 0
+entry eyes 0 recover0 0 0
+entry eyes 1 recover1 0 0
+entry eyes 2 recover2 0 0
+entry eyes 3 recover3 0 0
+entry eyes 4 recover4 0 0
+entry eyes 5 recover5 0 0
+entry eyes 6 recover6 0 0
+entry eyes 7 recover7 0 0
+
+pose hit
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry farLimbs 2 hit 0 0
+entry farLimbs 3 hitb 0 0
+entry torso 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 2 hit 0 0
+entry nearLimbs 3 hitb 0 0
+entry eyes 0 hit0 0 0
+entry eyes 1 hit1 0 0
+entry eyes 2 hit2 0 0
+entry eyes 3 hit3 0 0
+entry eyes 4 hit4 0 0
+entry eyes 5 hit5 0 0
+entry eyes 6 hit6 0 0
+entry eyes 7 hit7 0 0
+
+pose faint
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry farLimbs 3 faintb 0 0
+entry torso 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry nearLimbs 3 faintb 0 0
+entry eyes 0 faint0 0 0
+entry eyes 1 faint1 0 0
+entry eyes 2 faint2 0 0
+entry eyes 3 faint3 0 0
+entry eyes 4 faint4 0 0
+entry eyes 5 faint5 0 0
+entry eyes 6 faint6 0 0
+entry eyes 7 faint7 0 0
+
+pose alert
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry farLimbs 2 alert 0 0
+entry farLimbs 3 alertb 0 0
+entry torso 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 2 alert 0 0
+entry nearLimbs 3 alertb 0 0
+entry eyes 0 alert0 0 0
+entry eyes 1 alert1 0 0
+entry eyes 2 alert2 0 0
+entry eyes 3 alert3 0 0
+entry eyes 4 alert4 0 0
+entry eyes 5 alert5 0 0
+entry eyes 6 alert6 0 0
+entry eyes 7 alert7 0 0
+
+part insect/farLimbs/fore-tarantula/small/v0
+frame rest anchor=0,0
+...
+.6.
+.66
+.28
+..2
+..2
+..2
+..2
+..2
+..2
+..2
+..2
+
+frame approach anchor=0,0
+......
+.66...
+.266..
+..28..
+...2..
+...2..
+...2..
+...22.
+....22
+.....2
+.....2
+.....2
+
+frame windup anchor=2,0
+.....
+...66
+...28
+...22
+...22
+...2.
+..22.
+..22.
+222..
+22...
+2....
+
+frame strike anchor=0,0
+........
+.66.....
+.266....
+..28....
+...22...
+...22...
+....22..
+.....22.
+.....22.
+......2.
+......2.
+......22
+......22
+.......2
+
+frame recover anchor=0,0
+....
+.6..
+.66.
+.28.
+..2.
+..2.
+..22
+..22
+...2
+...2
+...2
+...2
+
+frame hit anchor=0,0
+..
+.6
+.6
+8.
+2.
+2.
+22
+22
+22
+2.
+
+frame faint anchor=0,0
+....22222
+..8222...
+
+frame alert anchor=0,0
+......
+.66...
+.28...
+..22..
+..22..
+...22.
+....2.
+....22
+....22
+.....2
+
+part insect/farLimbs/hind-tarantula/small/v0
+frame rest anchor=0,3
+....8..
+...662.
+...6222
+..22.22
+......2
+
+frame approach anchor=0,3
+..8..
+...62
+...22
+..2.2
+
+frame windup anchor=0,4
+.....8
+....66
+...622
+...222
+..2..2
+.....2
+
+frame strike anchor=0,3
+..82...
+..62...
+..222..
+..2.222
+.....22
+
+frame recover anchor=0,3
+....8.
+...66.
+...622
+..2222
+.....2
+
+frame hit anchor=0,3
+.....82....
+...66622...
+...6222222.
+..22...2222
+.........22
+
+frame faint anchor=3,0
+.....
+.....
+...2.
+.6622
+8622.
+
+frame alert anchor=0,4
+....8...
+...662..
+...622..
+...2.22.
+..2..22.
+.......2
+
+part insect/farLimbs/mid-tarantula/small/v0
+frame rest anchor=0,0
+.666.....
+..26682..
+...2222..
+......22.
+......22.
+.......22
+.......22
+
+frame restb anchor=0,0
+.6....
+.666..
+.228..
+...22.
+...22.
+....2.
+....2.
+....22
+....22
+.....2
+
+frame approach anchor=0,0
+.666.......
+..266682...
+...222222..
+.......22..
+........22.
+........222
+.........22
+
+frame approachb anchor=0,0
+.6..
+.66.
+.28.
+..2.
+..22
+..22
+...2
+...2
+...2
+
+frame windup anchor=0,0
+.66668
+..2222
+.....2
+.....2
+.....2
+.....2
+.....2
+
+frame windupb anchor=0,0
+.66..
+.268.
+..22.
+...2.
+...2.
+...22
+...22
+....2
+....2
+....2
+
+frame strike anchor=0,0
+.666.........
+..266682.....
+...222222....
+.......2222..
+........2222.
+..........222
+...........22
+
+frame strikeb anchor=0,0
+.6.....
+.66....
+.28....
+..22...
+..22...
+...22..
+...22..
+....22.
+.....22
+......2
+
+frame recover anchor=0,0
+.666......
+..26682...
+...22222..
+......22..
+.......22.
+.......222
+........22
+
+frame recoverb anchor=0,0
+.6...
+.666.
+.228.
+...2.
+...2.
+...22
+...22
+....2
+....2
+....2
+
+frame hit anchor=0,0
+.66.....
+.6682...
+..2222..
+.....2..
+......2.
+......22
+.......2
+
+frame hitb anchor=0,0
+.6.......
+.6666....
+.22282...
+....22...
+.....22..
+....222..
+.....222.
+......22.
+.......22
+.......22
+
+frame faint anchor=0,0
+......
+......
+2.....
+62....
+82....
+.2222.
+...222
+
+frame faintb anchor=0,0
+.........
+662......
+.62.22222
+.68222...
+
+frame alert anchor=0,0
+.666682....
+..222222...
+......222..
+.......22..
+........22.
+........222
+.........22
+
+frame alertb anchor=0,0
+.66....
+.268...
+..22...
+...22..
+...22..
+....2..
+....22.
+.....22
+......2
+......2
+
+part insect/torso/tarantula/small/v0
+frame rest anchor=5,13 attach=far0:6,13,far1:7,7,far2:7,9,far3:8,11,near0:2,13,near1:1,7,near2:1,9,near3:0,11,eye0:1,11,eye1:3,11,eye2:5,11,eye3:7,11,eye4:0,13,eye5:2,13,eye6:5,13,eye7:7,13
+..7777....
+.7633777..
+633443367.
+6333773366
+3376663326
+3366222326
+.322222326
+..2222226.
+.24433226.
+..443377..
+.33666337.
+..2.2.2.6.
+333333336.
+...22.2...
+..26562...
+..66166...
+..6...6...
+..6...6...
+
+frame approach anchor=5,13 attach=far0:7,13,far1:8,7,far2:8,9,far3:9,11,near0:3,13,near1:2,7,near2:2,9,near3:1,11,eye0:2,11,eye1:4,11,eye2:6,11,eye3:8,11,eye4:1,13,eye5:3,13,eye6:6,13,eye7:8,13
+..7777.....
+.7633777...
+633443367..
+6333773366.
+3376663326.
+..366222326
+...22222326
+...2222226.
+.324433226.
+...443377..
+..33666337.
+...2.2.2.6.
+.333333336.
+....22.2...
+...26562...
+...66166...
+...6...6...
+...6...6...
+
+frame windup anchor=6,13 attach=far0:6,13,far1:7,7,far2:7,9,far3:8,11,near0:2,13,near1:1,7,near2:1,9,near3:0,11,eye0:1,11,eye1:3,11,eye2:5,11,eye3:7,11,eye4:0,13,eye5:2,13,eye6:5,13,eye7:7,13
+...7777....
+..7633777..
+.633443367.
+.6333773366
+.3376663326
+.366222326.
+.322222326.
+..2222226..
+.24433226..
+..443377...
+.33666337..
+..2.2.2.6..
+333333336..
+...22.2....
+..26562....
+..66166....
+..6...6....
+..6...6....
+
+frame strike anchor=5,13 attach=far0:7,13,far1:8,7,far2:8,9,far3:9,11,near0:3,13,near1:2,7,near2:2,9,near3:1,11,eye0:2,11,eye1:4,11,eye2:6,11,eye3:8,11,eye4:1,13,eye5:3,13,eye6:6,13,eye7:8,13
+..7777....
+.7633777..
+633443367.
+6333773366
+3376663326
+.366222326
+..22222326
+...2222226
+.324433226
+...443377.
+..33666337
+...2.2.2.6
+.333333336
+....22.2..
+...26562..
+...66166..
+...6...6..
+...6...6..
+
+frame recover anchor=5,13 attach=far0:6,13,far1:7,7,far2:7,9,far3:8,11,near0:2,13,near1:1,7,near2:1,9,near3:0,11,eye0:1,11,eye1:3,11,eye2:5,11,eye3:7,11,eye4:0,13,eye5:2,13,eye6:5,13,eye7:7,13
+..7777....
+.7633777..
+633443367.
+6333773366
+3376663326
+3366222326
+.322222326
+..2222226.
+.24433226.
+..443377..
+.33666337.
+..2.2.2.6.
+333333336.
+...22.2...
+..26562...
+..66166...
+..6...6...
+..6...6...
+
+frame hit anchor=6,13 attach=far0:6,13,far1:8,7,far2:8,9,far3:8,11,near0:2,13,near1:2,7,near2:2,9,near3:0,11,eye0:1,11,eye1:3,11,eye2:5,11,eye3:7,11,eye4:0,13,eye5:2,13,eye6:5,13,eye7:7,13
+....7777....
+...7633777..
+..633443367.
+..6333773366
+63376663326.
+.3366222326.
+..322222326.
+...2222226..
+..24433226..
+...443377...
+.33666337...
+..2.2.2.6...
+333333336...
+.3.22.2.....
+...6562.....
+...6166.....
+.6...6......
+.6...6......
+
+frame faint anchor=11,4 attach=far0:11,5,far1:6,5,far2:8,5,far3:9,6,near0:11,2,near1:6,1,near2:8,1,near3:9,0,eye0:9,1,eye1:9,2,eye2:9,4,eye3:9,5,eye4:11,0,eye5:11,2,eye6:11,4,eye7:11,5
+..633.....2....
+.73333.2..2....
+733662242.2.266
+73762223222221.
+777622232.2.26.
+.73333222.2.266
+..622266222....
+..6666.........
+
+frame alert anchor=6,13 attach=far0:7,13,far1:7,7,far2:8,9,far3:9,11,near0:3,13,near1:1,7,near2:2,9,near3:1,11,eye0:2,11,eye1:4,11,eye2:6,11,eye3:8,11,eye4:1,13,eye5:3,13,eye6:6,13,eye7:8,13
+..7777....
+.7633777..
+633443367.
+6333773366
+3376663326
+.366222326
+.322222326
+..2222226.
+..24433226
+...443377.
+..33666337
+...2.2.2.6
+.333333336
+....22.2..
+...26562..
+...66166..
+...6...6..
+...6...6..
+
+part insect/nearLimbs/fore-tarantula/small/v0
+frame rest anchor=3,0
+..6.
+..6.
+.66.
+.82.
+.3..
+.3..
+33..
+32..
+3...
+3...
+3...
+
+frame approach anchor=5,0
+....6.
+...66.
+..662.
+..82..
+.33...
+.32...
+.3....
+33....
+.32...
+.3....
+
+frame windup anchor=2,0
+.6.
+66.
+82.
+33.
+23.
+.3.
+.3.
+.33
+23.
+.3.
+
+frame strike anchor=6,0
+.....6.
+....66.
+...662.
+...82..
+..33...
+..32...
+..33...
+..32...
+.33....
+.32....
+33.....
+32.....
+3......
+
+frame recover anchor=4,0
+...6.
+...6.
+..66.
+..82.
+.33..
+.32..
+.3...
+.3...
+33...
+32...
+3....
+
+frame hit anchor=4,0
+.....
+...66
+...62
+..8..
+.33..
+.32..
+33...
+32...
+3....
+
+frame faint anchor=0,2
+..833333
+662.....
+........
+
+frame alert anchor=4,0
+...6.
+..66.
+.382.
+.32..
+.3...
+.33..
+332..
+32...
+3....
+
+part insect/nearLimbs/hind-tarantula/small/v0
+frame rest anchor=4,4
+.8...
+366..
+326..
+3.66.
+3.266
+...2.
+
+frame approach anchor=3,4
+8...
+6...
+.66.
+.366
+.326
+
+frame windup anchor=3,5
+.8..
+.66.
+.36.
+366.
+326.
+3.66
+..2.
+
+frame strike anchor=5,4
+..8...
+.36...
+3366..
+32266.
+.3..26
+
+frame recover anchor=3,4
+8...
+66..
+36..
+366.
+3266
+..2.
+
+frame hit anchor=8,4
+....38...
+..3366...
+.332266..
+332..266.
+32....266
+.......2.
+
+frame faint anchor=4,3
+862...
+36662.
+...662
+....6.
+
+frame alert anchor=4,5
+.8...
+.66..
+336..
+3266.
+3.26.
+3..66
+....2
+
+part insect/nearLimbs/mid-tarantula/small/v0
+frame rest anchor=8,0
+..3866666
+..322222.
+..3......
+.33......
+332......
+32.......
+3........
+
+frame restb anchor=6,0
+.....66
+..6666.
+..8222.
+.33....
+.32....
+.3.....
+.3.....
+33.....
+32.....
+3......
+
+frame approach anchor=10,0
+...38666666
+..33222222.
+..32.......
+.33........
+332........
+32.........
+
+frame approachb anchor=4,0
+...66
+.666.
+.822.
+.3...
+.3...
+33...
+32...
+3....
+3....
+3....
+
+frame windup anchor=5,1
+866...
+326666
+3.222.
+3.....
+
+frame windupb anchor=5,0
+...666
+.8662.
+.322..
+.3....
+33....
+32....
+3.....
+3.....
+3.....
+3.....
+
+frame strike anchor=12,0
+.....38666666
+....33222222.
+...332.......
+..332........
+.332.........
+332..........
+32...........
+
+frame strikeb anchor=6,0
+.....66
+...666.
+...822.
+..33...
+..32...
+.33....
+.32....
+33.....
+.32....
+.3.....
+
+frame recover anchor=9,0
+...3866666
+...322222.
+..33......
+.332......
+.32.......
+33........
+32........
+
+frame recoverb anchor=5,0
+....66
+.6666.
+.8222.
+.3....
+.3....
+33....
+32....
+3.....
+3.....
+3.....
+
+frame hit anchor=9,0
+....386666
+...32222..
+..33......
+.33.......
+..........
+3.........
+
+frame hitb anchor=11,0
+.........666
+.......6662.
+.....38622..
+.....322....
+....33......
+..332.......
+.332........
+.32.........
+33..........
+32..........
+
+frame faint anchor=0,6
+...333
+33332.
+32....
+2.....
+2.....
+2.....
+6.....
+
+frame faintb anchor=0,3
+.68332...
+.62.33333
+662......
+6........
+
+frame alert anchor=10,1
+....3866...
+....3226666
+...33..222.
+..332......
+.332.......
+.32........
+33.........
+32.........
+
+frame alertb anchor=5,0
+...666
+.8662.
+3322..
+32....
+3.....
+3.....
+3.....
+33....
+32....
+3.....
+
+part insect/eyes/tarantula/small/v0
+frame rest0 anchor=0,0
+d
+
+frame rest1 anchor=0,0
+d
+
+frame rest2 anchor=0,0
+d
+
+frame rest3 anchor=0,0
+d
+
+frame rest4 anchor=0,0
+d
+
+frame rest5 anchor=0,0
+d
+
+frame rest6 anchor=0,0
+d
+
+frame rest7 anchor=0,0
+d
+
+frame approach0 anchor=0,0
+d
+
+frame approach1 anchor=0,0
+d
+
+frame approach2 anchor=0,0
+d
+
+frame approach3 anchor=0,0
+d
+
+frame approach4 anchor=0,0
+d
+
+frame approach5 anchor=0,0
+d
+
+frame approach6 anchor=0,0
+d
+
+frame approach7 anchor=0,0
+d
+
+frame windup0 anchor=0,0
+d
+
+frame windup1 anchor=0,0
+d
+
+frame windup2 anchor=0,0
+d
+
+frame windup3 anchor=0,0
+d
+
+frame windup4 anchor=0,0
+d
+
+frame windup5 anchor=0,0
+d
+
+frame windup6 anchor=0,0
+d
+
+frame windup7 anchor=0,0
+d
+
+frame strike0 anchor=0,0
+d
+
+frame strike1 anchor=0,0
+d
+
+frame strike2 anchor=0,0
+d
+
+frame strike3 anchor=0,0
+d
+
+frame strike4 anchor=0,0
+d
+
+frame strike5 anchor=0,0
+d
+
+frame strike6 anchor=0,0
+d
+
+frame strike7 anchor=0,0
+d
+
+frame recover0 anchor=0,0
+d
+
+frame recover1 anchor=0,0
+d
+
+frame recover2 anchor=0,0
+d
+
+frame recover3 anchor=0,0
+d
+
+frame recover4 anchor=0,0
+d
+
+frame recover5 anchor=0,0
+d
+
+frame recover6 anchor=0,0
+d
+
+frame recover7 anchor=0,0
+d
+
+frame hit0 anchor=0,0
+d
+
+frame hit1 anchor=0,0
+d
+
+frame hit2 anchor=0,0
+d
+
+frame hit3 anchor=0,0
+d
+
+frame hit4 anchor=0,0
+d
+
+frame hit5 anchor=0,0
+d
+
+frame hit6 anchor=0,0
+d
+
+frame hit7 anchor=0,0
+d
+
+frame faint0 anchor=0,0
+e
+
+frame faint1 anchor=0,0
+e
+
+frame faint2 anchor=0,0
+e
+
+frame faint3 anchor=0,0
+e
+
+frame faint4 anchor=0,0
+e
+
+frame faint5 anchor=0,0
+e
+
+frame faint6 anchor=0,0
+e
+
+frame faint7 anchor=0,0
+e
+
+frame alert0 anchor=0,0
+d
+
+frame alert1 anchor=0,0
+d
+
+frame alert2 anchor=0,0
+d
+
+frame alert3 anchor=0,0
+d
+
+frame alert4 anchor=0,0
+d
+
+frame alert5 anchor=0,0
+d
+
+frame alert6 anchor=0,0
+d
+
+frame alert7 anchor=0,0
+d

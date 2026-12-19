@@ -1,0 +1,716 @@
+palette
+colour 2912 686332
+colour 2913 7f7a41
+colour 2914 948e4e
+colour 2915 aba45c
+colour 2916 694e30
+colour 2917 7f613b
+colour 2918 937245
+colour 2919 a98450
+colour 2920 8a8961
+colour 2921 a4a077
+colour 2922 bbb58b
+colour 2923 d4cba0
+ramp mantis 2912 2913 2914 2915
+ramp mantis-accent 2916 2917 2918 2919
+ramp mantis-under 2920 2921 2922 2923
+
+species mantis earth-insect small legs=6 eyes=1 iris=0 tail=0 template=insect
+
+scaffold earth-insect/mantis/small origin=24,16
+
+pose rest
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry torso 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry farLimbs 2 approach 0 0
+entry torso 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 2 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry torso 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=46,17
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry torso 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry torso 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry farLimbs 2 hit 0 0
+entry torso 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 2 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry torso 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry farLimbs 2 alert 0 0
+entry torso 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 2 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part earth-insect/farLimbs/fore-mantis/small/v0
+frame rest anchor=0,1
+....8.
+2.7887
+2288.7
+..8...
+
+frame approach anchor=0,1
+....8.
+2..887
+2288.7
+..8...
+
+frame windup anchor=3,2
+.....8.
+.....87
+7772887
+....8..
+....8..
+
+frame strike anchor=0,5
+.....88777.
+....88...77
+...88......
+..88.......
+228........
+2..........
+
+frame recover anchor=0,1
+....87.
+2.78887
+2288...
+..8....
+
+frame hit anchor=3,1
+.....8..
+77728877
+....8...
+....8...
+
+frame faint anchor=0,0
+2228...
+...8877
+
+frame alert anchor=0,1
+...87.
+2.8887
+228..7
+.8...7
+.....7
+
+part earth-insect/farLimbs/hind-mantis/small/v0
+frame rest anchor=6,0
+......2
+......2
+.....22
+.....2.
+777777.
+
+frame approach anchor=1,0
+.2..
+.2..
+22..
+2...
+7777
+
+frame windup anchor=8,0
+........2
+........2
+.......22
+.....772.
+777777...
+
+frame strike anchor=1,0
+.2..
+.2..
+22..
+27..
+.777
+
+frame recover anchor=2,0
+..2..
+..2..
+.22..
+.2...
+77777
+
+frame hit anchor=7,0
+.......2
+.......2
+......22
+.....72.
+777777..
+
+frame faint anchor=2,3
+7777
+.2..
+.22.
+..2.
+
+frame alert anchor=6,0
+......2
+......2
+.....22
+.....2.
+777777.
+
+part earth-insect/farLimbs/mid-mantis/small/v0
+frame rest anchor=2,0
+..2
+.22
+.2.
+22.
+7..
+77.
+
+frame approach anchor=4,0
+....2
+...22
+...2.
+..22.
+.77..
+77...
+
+frame windup anchor=2,0
+..2.
+.22.
+22..
+22..
+.77.
+..77
+
+frame strike anchor=4,0
+....2
+...22
+...2.
+..22.
+.77..
+77...
+
+frame recover anchor=2,0
+..2
+.22
+.2.
+22.
+7..
+77.
+
+frame hit anchor=2,0
+..2.
+.22.
+22..
+22..
+.77.
+..77
+
+frame faint anchor=2,4
+..77
+777.
+22..
+.22.
+..2.
+
+frame alert anchor=3,0
+...2
+..22
+..2.
+.22.
+.7..
+77..
+
+part earth-insect/torso/mantis/small/v0
+frame rest anchor=15,2 attach=far0:16,2,far1:8,7,far2:13,5,near0:16,3,near1:9,8,near2:14,5,head:19,0
+.................432
+................432.
+................42..
+..........4433.432..
+........443bb3432...
+.....4433a633422....
+...443a6663322......
+.443337733221.......
+33222332211.........
+.11115551...........
+
+frame approach anchor=15,3 attach=far0:18,2,far1:8,8,far2:13,6,near0:18,3,near1:9,9,near2:14,6,head:21,0
+...................432
+..................432.
+.................432..
+................432...
+..........4433.432....
+........443bb3432.....
+.....4433a633422......
+...443a6663322........
+.443337733221.........
+33222332211...........
+.11115551.............
+
+frame windup anchor=15,2 attach=far0:14,2,far1:8,7,far2:13,5,near0:14,3,near1:9,8,near2:14,5,head:17,0
+...............432
+...............432
+...............4.2
+..........4433.42.
+........443bb3432.
+.....4433a633422..
+...443a6663322....
+.443337733221.....
+33222332211.......
+.11115551.........
+
+frame strike anchor=15,0 attach=far0:22,3,far1:8,5,far2:13,3,near0:22,4,near1:9,6,near2:14,3,head:25,1
+..........................
+..........4433.44444444422
+........443bb34322222.....
+.....4433a633422..........
+...443a6663322............
+.443337733221.............
+33222332211...............
+.11115551.................
+
+frame recover anchor=15,1 attach=far0:18,2,far1:8,6,far2:13,4,near0:18,3,near1:9,7,near2:14,4,head:21,0
+...................432
+................44422.
+..........4433.4322...
+........443bb3432.....
+.....4433a633422......
+...443a6663322........
+.443337733221.........
+33222332211...........
+.11115551.............
+
+frame hit anchor=15,4 attach=far0:14,2,far1:8,9,far2:13,7,near0:14,3,near1:9,10,near2:14,7,head:17,0
+...............432
+...............432
+...............432
+...............4.2
+...............42.
+..........4433.42.
+........443bb3432.
+.....4433a633422..
+...443a6663322....
+.443337733221.....
+33222332211.......
+.11115551.........
+
+frame faint anchor=15,0 attach=far0:18,7,far1:8,4,far2:13,6,near0:18,6,near1:9,4,near2:14,6,head:21,8
+......................
+......................
+......................
+.11115551.............
+3322233221121.........
+...443a6663322........
+.....4433a633422......
+........443bb34322....
+..........4433.4444222
+
+frame alert anchor=15,5 attach=far0:16,2,far1:8,10,far2:13,8,near0:16,3,near1:9,11,near2:14,8,head:19,0
+.................432
+.................432
+................432.
+................432.
+................42..
+...............432..
+..........4433.42...
+........443bb3432...
+.....4433a633422....
+...443a6663322......
+.443337733221.......
+33222332211.........
+.11115551...........
+
+part earth-insect/nearLimbs/fore-mantis/small/v0
+frame rest anchor=0,1
+....38..
+3..3886.
+33.38.66
+.338...6
+.338...6
+.38....6
+.......6
+
+frame approach anchor=0,1
+.....38..
+3...38866
+3...38..6
+33.38..66
+.338...6.
+..38...6.
+.38....6.
+
+frame windup anchor=0,3
+...38..
+...3866
+..38..6
+3.38..6
+333886.
+.38..6.
+.38..6.
+
+frame strike anchor=0,3
+.............6
+......33866666
+.....38.......
+333338........
+.38...........
+
+frame recover anchor=0,1
+....38...
+3..38866.
+33.38..66
+.338....6
+.338...66
+.38....6.
+.......6.
+
+frame hit anchor=0,2
+....38...
+...38866.
+3..38..6.
+3.38...66
+338....6.
+.38....6.
+38.......
+
+frame faint anchor=0,2
+.38...66
+3338..66
+3..3..6.
+...3886.
+....38..
+
+frame alert anchor=0,2
+.....38..
+....38866
+3..38...6
+3..3....6
+3338....6
+.38.....6
+38.......
+
+part earth-insect/nearLimbs/hind-mantis/small/v0
+frame rest anchor=9,0
+.........3
+.......333
+......33..
+.....66...
+...666....
+6666......
+
+frame approach anchor=7,0
+.......3
+.....333
+....33..
+...66...
+...6....
+6666....
+
+frame windup anchor=11,0
+...........3
+.........333
+.......633..
+......66....
+...6666.....
+6666........
+
+frame strike anchor=7,0
+.......3
+.....333
+....33..
+...66...
+...6....
+6666....
+
+frame recover anchor=9,0
+.........3
+.......333
+......33..
+.....66...
+...666....
+6666......
+
+frame hit anchor=11,0
+...........3
+.........333
+.......633..
+......66....
+...6666.....
+6666........
+
+frame faint anchor=11,4
+6666666.....
+......66....
+.......633..
+.........333
+...........3
+
+frame alert anchor=8,0
+........3
+......333
+.....33..
+....66...
+...66....
+6666.....
+
+part earth-insect/nearLimbs/mid-mantis/small/v0
+frame rest anchor=0,0
+3....
+3....
+3....
+3....
+3....
+33...
+.6...
+.66..
+..666
+
+frame approach anchor=0,0
+3......
+3......
+3......
+3......
+3......
+33.....
+.66....
+..666..
+....666
+
+frame windup anchor=0,0
+3...
+3...
+3...
+3...
+3...
+3...
+66..
+.6..
+.666
+
+frame strike anchor=0,0
+3.......
+3.......
+3.......
+3.......
+3.......
+33......
+.666....
+...666..
+.....666
+
+frame recover anchor=0,0
+3.....
+3.....
+3.....
+3.....
+3.....
+33....
+.66...
+..66..
+...666
+
+frame hit anchor=0,0
+3..
+3..
+3..
+3..
+3..
+3..
+6..
+6..
+666
+
+frame faint anchor=0,6
+..6666
+.66...
+33....
+3.....
+3.....
+3.....
+3.....
+
+frame alert anchor=0,0
+3....
+3....
+3....
+3....
+3....
+33...
+.6...
+.66..
+..666
+
+part earth-insect/head/mantis/small/v0
+frame rest anchor=1,7 attach=eye0:2,6
+......aaa..
+.....aa....
+....aa...77
+...aaa7777.
+...aa7.....
+34aa7......
+8877.......
+.776.......
+..6........
+
+frame approach anchor=1,8 attach=eye0:2,7
+.........a
+......aaaa
+.....aa...
+....aa..77
+...aaa777.
+...aa7....
+34aa7.....
+8877......
+.776......
+..6.......
+
+frame windup anchor=1,8 attach=eye0:2,7
+.....aa...
+....aa....
+...aa.....
+..aa....77
+..a...777.
+..a..77...
+34aa77....
+8877......
+.776......
+..6.......
+
+frame strike anchor=1,5 attach=eye0:2,4
+......aa77
+.....a77..
+...aa7....
+34aa7.....
+6877......
+.776......
+..6.......
+
+frame recover anchor=1,6 attach=eye0:2,5
+.......aaa
+.....aaa77
+....aa77..
+...aa7....
+34aa7.....
+8877......
+.776......
+..6.......
+
+frame hit anchor=1,8 attach=eye0:2,7
+.......aa.
+.....aaa..
+....aa....
+....a...77
+...aaa777.
+...aa7....
+34aa7.....
+8877......
+.776......
+..6.......
+
+frame faint anchor=1,0 attach=eye0:2,1
+.555......
+5555......
+55555.....
+...555....
+.....a7777
+
+frame alert anchor=1,8 attach=eye0:2,7
+......a...
+.....aa...
+....aa....
+...aa...77
+...a..777.
+..aaa77...
+34aa7.....
+8877......
+.776......
+..6.......
+
+part earth-insect/eyes/mantis/small/v0
+frame rest anchor=0,1
+e
+d
+
+frame approach anchor=0,1
+e
+d
+
+frame windup anchor=0,1
+e
+d
+
+frame strike anchor=0,1
+e
+d
+
+frame recover anchor=0,1
+e
+d
+
+frame hit anchor=0,1
+e
+d
+
+frame faint anchor=1,0
+ccd
+
+frame alert anchor=0,1
+e
+d

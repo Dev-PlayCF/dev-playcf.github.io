@@ -1,0 +1,614 @@
+palette
+colour 59080 801b12
+colour 59081 b32c18
+colour 59082 e64522
+colour 59083 ff8156
+colour 59084 171c22
+colour 59085 303437
+colour 59086 535756
+colour 59087 87867c
+colour 59088 696351
+colour 59089 a49a7f
+colour 59090 cec19c
+colour 59091 f3e8c8
+ramp ladybug 59080 59081 59082 59083
+ramp ladybug-accent 59084 59085 59086 59087
+ramp ladybug-under 59088 59089 59090 59091
+
+species ladybug insect small legs=6 eyes=1 iris=0 tail=0
+
+scaffold insect/ladybug/small origin=24,16
+
+pose rest
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry torso 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry farLimbs 2 approach 0 0
+entry torso 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 2 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry torso 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=40,20
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry torso 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry torso 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry farLimbs 2 hit 0 0
+entry torso 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 2 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry torso 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry farLimbs 2 alert 0 0
+entry torso 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 2 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part insect/farLimbs/fore-ladybug/small/v0
+frame rest anchor=0,0
+66.....
+.666...
+...66..
+....66.
+.....66
+
+frame approach anchor=0,0
+666....
+..66...
+...66..
+....66.
+.....66
+
+frame windup anchor=0,0
+.....
+.....
+...6.
+...6.
+....6
+
+frame strike anchor=0,0
+666...
+..66..
+...6..
+...66.
+....66
+
+frame recover anchor=1,0
+..
+..
+..
+6.
+66
+
+frame hit anchor=0,0
+66...
+.66..
+..6..
+..66.
+...66
+
+frame faint anchor=0,4
+....6
+...6.
+..6..
+.....
+.....
+
+frame alert anchor=0,0
+666....
+..66...
+...666.
+.....66
+
+part insect/farLimbs/hind-ladybug/small/v0
+frame rest anchor=5,0
+......
+......
+66....
+6.....
+
+frame approach anchor=2,0
+...
+...
+.6.
+66.
+
+frame windup anchor=5,0
+......
+......
+66....
+6.....
+
+frame strike anchor=2,0
+...
+...
+...
+.6.
+66.
+
+frame recover anchor=5,0
+......
+......
+66....
+6.....
+
+frame hit anchor=5,0
+......
+......
+......
+66....
+6.....
+
+frame faint anchor=5,3
+66....
+.66...
+..66..
+...666
+
+frame alert anchor=2,0
+.66
+.6.
+.6.
+.6.
+.6.
+66.
+
+part insect/farLimbs/mid-ladybug/small/v0
+frame rest anchor=1,0
+66
+6.
+66
+66
+
+frame approach anchor=1,0
+..
+..
+.6
+66
+
+frame windup anchor=1,0
+66.
+66.
+.66
+.66
+
+frame strike anchor=2,0
+...
+...
+.6.
+66.
+
+frame recover anchor=1,0
+66.
+66.
+.66
+.66
+
+frame hit anchor=1,0
+66.
+666
+.66
+.6.
+
+frame faint anchor=2,3
+66.
+.6.
+...
+...
+
+frame alert anchor=1,0
+..
+..
+.6
+66
+
+part insect/torso/ladybug/small/v0
+frame rest anchor=10,0 attach=head:14,6,far0:13,6,far1:5,7,far2:10,7,near0:13,7,near1:6,7,near2:9,7
+...............
+.....443332....
+...443355333...
+.344333553332..
+.3cc3333335533.
+33335533335533.
+233355333332232
+222333332222556
+1222222255555..
+
+frame approach anchor=9,0 attach=head:15,5,far0:13,5,far1:5,7,far2:10,7,near0:13,6,near1:6,7,near2:9,7
+................
+.....443332.....
+...443355333....
+.3443335533323..
+.3cc3333335533..
+333355333355323.
+233355333332255.
+2223333322225...
+1222222255555...
+
+frame windup anchor=11,0 attach=head:13,6,far0:13,6,far1:5,6,far2:10,6,near0:13,7,near1:6,6,near2:9,6
+.....443332....
+...443355333...
+.344333553332..
+.3cc333333553..
+33335533335733.
+23335533333233.
+222333332222622
+122222225555565
+
+frame strike anchor=8,0 attach=head:16,5,far0:13,5,far1:5,7,far2:10,7,near0:13,6,near1:6,7,near2:9,7
+.................
+.....443332......
+...443355333.....
+.3443335533323...
+.3cc3333335533...
+3333553333553ccac
+233355333332255..
+2223333322225....
+1222222255555....
+
+frame recover anchor=10,0 attach=head:14,7,far0:13,6,far1:5,7,far2:10,7,near0:13,7,near1:6,7,near2:9,7
+...............
+.....443332....
+...443355333...
+.344333553332..
+.3cc3333335533.
+33335533335533.
+233355333332322
+222333332222575
+1222222255555..
+
+frame hit anchor=11,1 attach=head:13,3,far0:13,4,far1:5,7,far2:10,6,near0:13,5,near1:6,7,near2:9,6
+.......33323...
+.....44553333..
+....4335533733.
+...433333355332
+.34433333352226
+.3cc5533333255.
+3333553322255..
+23333332555....
+2223222........
+1222...........
+
+frame faint anchor=10,0 attach=head:14,6,far0:13,6,far1:5,5,far2:10,5,near0:13,5,near1:6,5,near2:9,5
+...............
+...............
+...............
+...............
+1222222255555..
+222333332222556
+233355333332232
+33335533335533.
+.3cc3333335533.
+.344333553332..
+...443355333...
+.....443332....
+
+frame alert anchor=10,1 attach=head:14,4,far0:13,5,far1:5,7,far2:10,6,near0:13,6,near1:6,7,near2:9,6
+.........32....
+.....4433333...
+...4433553332..
+..443335535533.
+.3cc3333335533.
+.33355333332222
+333355333222555
+2323333325555..
+222222225......
+12.............
+
+part insect/nearLimbs/fore-ladybug/small/v0
+frame rest anchor=0,0
+7.....
+77....
+.77...
+..777.
+....77
+
+frame approach anchor=0,0
+7.......
+77......
+.777....
+...777..
+.....777
+
+frame windup anchor=0,0
+7...
+77..
+.77.
+..7.
+..77
+
+frame strike anchor=0,0
+7.......
+77......
+.777....
+...777..
+.....777
+
+frame recover anchor=0,0
+7.....
+77....
+.77...
+..777.
+....77
+
+frame hit anchor=0,1
+.7..
+777.
+..77
+
+frame faint anchor=0,4
+...77
+..77.
+.77..
+77...
+7....
+
+frame alert anchor=0,0
+7......
+77.7...
+.7777..
+....777
+
+part insect/nearLimbs/hind-ladybug/small/v0
+frame rest anchor=7,0
+......77
+......7.
+....777.
+..777...
+777.....
+
+frame approach anchor=8,0
+.......77
+.....777.
+..7777...
+777......
+
+frame windup anchor=6,0
+.....77
+.....7.
+...777.
+..77...
+777....
+
+frame strike anchor=8,0
+.......77
+.......7.
+.....777.
+..7777...
+777......
+
+frame recover anchor=6,0
+.....77
+.....7.
+...777.
+..77...
+777....
+
+frame hit anchor=6,0
+.....77
+.....7.
+....77.
+...77..
+..77...
+777....
+
+frame faint anchor=5,4
+77....
+.777..
+...77.
+....7.
+....77
+
+frame alert anchor=8,0
+.......77
+.......7.
+.....777.
+....77...
+..777....
+777......
+
+part insect/nearLimbs/mid-ladybug/small/v0
+frame rest anchor=3,0
+...7
+..77
+.77.
+.7..
+77..
+
+frame approach anchor=2,0
+..7
+.77
+.7.
+.7.
+77.
+
+frame windup anchor=4,0
+....7
+...77
+..77.
+.77..
+77...
+
+frame strike anchor=3,0
+...7
+..77
+.77.
+.7..
+77..
+
+frame recover anchor=3,0
+...7
+..77
+.77.
+.7..
+77..
+
+frame hit anchor=2,0
+..7
+.77
+.7.
+.7.
+77.
+
+frame faint anchor=3,4
+77..
+.7..
+.77.
+..77
+...7
+
+frame alert anchor=4,0
+....7
+....7
+...77
+..77.
+.77..
+77...
+
+part insect/head/ladybug/small/v0
+frame rest anchor=1,2 attach=eye0:3,2
+.b755..
+bc65777
+.65775.
+..67777
+......7
+
+frame approach anchor=1,2 attach=eye0:3,2
+.c755..
+bc65777
+.65775.
+..67777
+......7
+
+frame windup anchor=1,2 attach=eye0:3,2
+bc755.
+.b6577
+.65777
+..6777
+.....7
+.....7
+
+frame strike anchor=1,2 attach=eye0:3,2
+.c755...
+bc657777
+.65775..
+..677777
+.......7
+
+frame recover anchor=1,2 attach=eye0:3,2
+.b755..
+bc65777
+.657757
+..67777
+......7
+......7
+
+frame hit anchor=1,3 attach=eye0:3,2
+..7557
+.b6577
+bc5775
+.66777
+
+frame faint anchor=1,3 attach=eye0:3,3
+......7
+......7
+..67777
+.657757
+bc65777
+.b755..
+
+frame alert anchor=1,4 attach=eye0:3,3
+......7
+...55.7
+.c75777
+bc67757
+.657777
+..6....
+
+part insect/eyes/ladybug/small/v0
+frame rest anchor=0,0
+d
+
+frame approach anchor=0,0
+d
+
+frame windup anchor=0,0
+d
+
+frame strike anchor=0,0
+d
+
+frame recover anchor=0,0
+d
+
+frame hit anchor=0,0
+d
+
+frame faint anchor=1,0
+cc
+
+frame alert anchor=0,0
+d

@@ -1,0 +1,616 @@
+palette
+colour 508140 493630
+colour 508141 584640
+colour 508142 664e45
+colour 508143 705243
+colour 508144 7f5442
+colour 508145 776158
+colour 508146 836658
+colour 508147 9b6653
+colour 508148 897669
+colour 508149 a27666
+colour 508150 9d8371
+colour 508151 b29682
+ramp insecteatingbat 508140 508141 508142 508143
+ramp insecteatingbat-accent 508144 508145 508146 508147
+ramp insecteatingbat-under 508148 508149 508150 508151
+
+species insecteatingbat biped-bird small legs=2 eyes=1 iris=0 tail=0 head=1 template=biped-bird
+
+scaffold biped-bird/insecteatingbat/small origin=24,16
+
+pose rest
+entry farWings 0 rest 0 0
+entry farLimbs 0 rest 0 0
+entry torso 0 rest 0 0
+entry nearWings 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farWings 0 approach 0 0
+entry farLimbs 0 approach 0 0
+entry torso 0 approach 0 0
+entry nearWings 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farWings 0 windup 0 0
+entry farLimbs 0 windup 0 0
+entry torso 0 windup 0 0
+entry nearWings 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=36,13
+entry farWings 0 strike 0 0
+entry farLimbs 0 strike 0 0
+entry torso 0 strike 0 0
+entry nearWings 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farWings 0 recover 0 0
+entry farLimbs 0 recover 0 0
+entry torso 0 recover 0 0
+entry nearWings 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farWings 0 hit 0 0
+entry farLimbs 0 hit 0 0
+entry torso 0 hit 0 0
+entry nearWings 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farWings 0 faint 0 0
+entry farLimbs 0 faint 0 0
+entry torso 0 faint 0 4
+entry nearWings 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farWings 0 alert 0 0
+entry farLimbs 0 alert 0 0
+entry torso 0 alert 0 0
+entry nearWings 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part biped-bird/farWings/insecteatingbat/small/v0
+
+frame rest anchor=16,10
+777777............
+.999997...........
+..bbbb97..........
+....bb997.........
+...9b99977........
+...99997737.......
+...979994337......
+..77999243337.....
+......744333377...
+......744333333777
+......44443333333.
+......4..433333...
+.........43333....
+..........333.....
+..........3.......
+
+frame approach anchor=17,9
+....77.............
+..779977...........
+7799999977.........
+..9bbbb9997........
+....9bb97737.......
+.....99794337......
+....9799242337.....
+....77..44433377...
+........44433333777
+.......44443333333.
+.......4...333333..
+...........4333....
+............33.....
+............3......
+
+frame windup anchor=14,14
+77..............
+.977............
+.9997...........
+..bb7...........
+..9bb7..........
+...bb97.........
+..99997.........
+.7779977........
+...999237.......
+....994337......
+.....443337.....
+.....44333377...
+....2443333337..
+....444433333377
+.......43333333.
+.......433333...
+.......43333....
+........333.....
+........3.......
+
+frame strike anchor=20,7
+.....777..............
+...77999777...........
+.7799bb997277.........
+799bbbb9774337........
+.....b7992433377......
+....979994443333777...
+...9779.74442333333777
+...77....44.43333333..
+.........44..33333....
+.........4....33......
+
+frame recover anchor=16,10
+...777............
+7779997...........
+.9999997..........
+..bbbb997.........
+....bb9977........
+...99779737.......
+...779994337......
+.......243337.....
+.......443333777..
+......744433333377
+......44.43333333.
+......4..433333...
+.........4333.....
+..........3.......
+
+frame hit anchor=15,14
+77..............
+997.............
+.9977...........
+..b97...........
+..9b97..........
+..9bb97.........
+..9bb97.........
+.777447.........
+..799977........
+....79437.......
+....794337......
+....7243337.....
+....74433337....
+....4443333377..
+....44433333337.
+......43333333..
+.......33333....
+.......333......
+.......3........
+
+frame faint anchor=15,3
+.....77.............
+...77997............
+.779bb99777.........
+79bbbb977337........
+....99994333777.....
+...97979443333377...
+...777.7443333333777
+.......44.33333.....
+.......4............
+
+frame alert anchor=15,11
+77777............
+.99997...........
+..bbbb77.........
+...bb9997........
+....bb9977.......
+...99997237......
+...979994337.....
+..77999743337....
+......74433337...
+......7443333377.
+......44433333337
+......4.43333333.
+........433333...
+.........3333....
+.........333.....
+.........3.......
+
+part biped-bird/farLimbs/hind-insecteatingbat/small/v0
+
+frame rest anchor=4,0
+....4
+....4
+..444
+774..
+
+frame approach anchor=4,0
+....4
+...44
+...4.
+.444.
+74...
+
+frame windup anchor=4,0
+....4
+....4
+77444
+8....
+
+frame strike anchor=4,0
+....4
+....4
+..444
+744..
+
+frame recover anchor=4,0
+....4
+....4
+..444
+774..
+
+frame hit anchor=4,0
+....4
+....4
+...44
+.444.
+74...
+
+frame faint anchor=5,0
+.....4
+.....4
+..4444
+744...
+
+frame alert anchor=4,0
+....4
+....4
+..444
+774..
+
+part biped-bird/torso/insecteatingbat/small/v0
+
+frame rest anchor=6,2 attach=wing:7,5,far0:2,8,near0:5,8,head:8,0
+......434..
+....449944.
+....499bb94
+...449bbbb4
+...499bbb44
+..4499bb44.
+..499bb444.
+.499bbb44..
+.499bbb4...
+49999b4....
+.44444.....
+
+frame approach anchor=5,2 attach=wing:6,5,far0:2,8,near0:5,8,head:7,0
+.....344..
+...439944.
+...449bb94
+...499bbb4
+..449bbb43
+..499bb44.
+..499bb44.
+.499bb44..
+.499bb44..
+49999b4...
+.44444....
+
+frame windup anchor=6,0 attach=wing:7,5,far0:2,8,near0:5,8,head:8,0
+......444..
+....439944.
+....499bb94
+...449bbbb3
+...499bbb44
+..4499bb44.
+..499bb444.
+.499bbb44..
+.499bbb4...
+49999b4....
+.44444.....
+
+frame strike anchor=4,3 attach=wing:7,5,far0:2,6,near0:5,6,head:8,0
+.......44..
+....449944.
+...4499b994
+...499bbbb4
+..4999bbb44
+.4999bbb44.
+.499bbb444.
+49999b444..
+.44444.....
+
+frame recover anchor=6,1 attach=wing:7,5,far0:2,7,near0:5,7,head:8,0
+.......34..
+....449944.
+....499b994
+...499bbbb4
+..4499bbb44
+..499bbb44.
+.4999bb444.
+.499bbb44..
+49999b4....
+.44444.....
+
+frame hit anchor=8,0 attach=wing:9,4,far0:2,7,near0:5,7,head:8,0
+......444..
+....449944.
+....499bb94
+...499bbbb3
+..4499bbb44
+..499bbb44.
+.4999bb444.
+.499bbb44..
+49999b44...
+.44444.....
+
+frame faint anchor=8,0 attach=wing:6,1,far0:2,4,near0:5,4,head:10,0
+........444..
+.....4999944.
+..499999bbb94
+.49999bbbbbb4
+.499bbbbbbb33
+49999bbbbb44.
+.44444444444.
+
+frame alert anchor=6,2 attach=wing:7,5,far0:2,8,near0:5,8,head:8,0
+......344..
+....449944.
+....499bb93
+...449bbbb4
+...499bbb44
+..4499bb44.
+..499bb444.
+.499bbb44..
+.499bbb4...
+49999b4....
+.44444.....
+
+part biped-bird/nearWings/insecteatingbat/small/v0
+
+frame rest anchor=2,0
+..777777777.....
+.333333334777...
+.33333344999b7..
+.3334.44797bb7..
+33....47.97b.b7.
+..........7..b7.
+..............97
+...............7
+
+frame approach anchor=1,1
+.......7777.....
+.777777339477...
+.3333334497bb77.
+33333.44..7...97
+3332..4.........
+3...............
+
+frame windup anchor=2,1
+.......777777...
+..777773394bb77.
+.3333334997..997
+.3333.44........
+.332..4.........
+3...............
+
+frame strike anchor=2,0
+..77...........
+.333777........
+333333377......
+...4444477.....
+...44499947....
+...47...97b7...
+........77bb7..
+.........7..b7.
+.............7.
+.............57
+
+frame recover anchor=2,0
+..7777777........
+.33333333777.....
+.3333333449477...
+333444442997b97..
+......42..77.bb7.
+...............57
+
+frame hit anchor=4,2
+.........777777...
+........7379bbb7..
+....777744979b.977
+..7733444..77.....
+.33334.44.........
+.33....4..........
+34................
+
+frame faint anchor=10,1
+...........77.
+..........737.
+.......7774337
+......74923337
+....7779243337
+...7.77.433337
+.77.7..4......
+7.............
+
+frame alert anchor=2,1
+........7777....
+..777777347977..
+.33333334994b7..
+.3333.47..97bb7.
+.333......77.b97
+3..........7...7
+
+part biped-bird/nearLimbs/hind-insecteatingbat/small/v0
+
+frame rest anchor=1,0
+.7
+75
+7.
+7.
+5a
+
+frame approach anchor=1,0
+.7
+.7
+75
+7.
+57
+.a
+
+frame windup anchor=1,0
+.7
+75
+7.
+7.
+5a
+
+frame strike anchor=1,0
+.7
+75
+7.
+7.
+a.
+
+frame recover anchor=1,0
+.7.
+75.
+77.
+.5a
+
+frame hit anchor=1,0
+.7
+75
+7.
+7.
+a.
+
+frame faint anchor=2,0
+..7
+.75
+.7.
+.7.
+a5.
+
+frame alert anchor=1,0
+.7
+75
+7.
+5a
+
+part biped-bird/head/insecteatingbat/small/v0
+
+frame rest anchor=2,3 attach=eye0:4,5
+..7...7.
+..a7..8.
+..a57.a.
+..a5777.
+.677788.
+277bba85
+.7bbba51
+..bb99..
+
+frame approach anchor=2,4 attach=eye0:4,5
+..7...7.
+..a7..8.
+..a57.a.
+..a5777.
+.777788.
+277bba85
+.6bbba51
+..bba9..
+
+frame windup anchor=3,5 attach=eye0:4,5
+..7...7.
+..a7..8.
+..a57.a.
+..a5777.
+.777788.
+477bba85
+.6bbba51
+..abaa..
+
+frame strike anchor=1,5 attach=eye0:4,5
+..7...7.
+..a7..8.
+..a57.a.
+..a5777.
+.777788.
+277bba85
+.6bbba51
+..ab99.8
+
+frame recover anchor=2,3 attach=eye0:4,5
+..7...7.
+..a7..8.
+..a57.a.
+..a5777.
+.677788.
+277bba85
+.7bbba51
+..bb99..
+
+frame hit anchor=2,5 attach=eye0:4,5
+..7...7.
+..a7..8.
+..a57.a.
+..a5777.
+.777788.
+277bba85
+.6bbba51
+..bba9..
+
+frame faint anchor=2,3 attach=eye0:4,4
+...8..8
+..b8..a
+..a5777
+.8777a7
+.6aaa85
+2abbb88
+.bbaa9.
+
+frame alert anchor=2,7 attach=eye0:4,6
+..a.....
+..7...8.
+..a7..7.
+..a57.a.
+..a5777.
+.777788.
+477bba85
+.6bbba51
+..aaa9..
+
+part biped-bird/eyes/insecteatingbat/small/v0
+
+frame rest anchor=0,0
+ed
+
+frame approach anchor=0,0
+ed
+
+frame windup anchor=0,0
+ed
+
+frame strike anchor=0,0
+ed
+
+frame recover anchor=0,0
+ed
+
+frame hit anchor=0,0
+ed
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,0
+ed

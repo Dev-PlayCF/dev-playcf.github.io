@@ -1,0 +1,499 @@
+palette
+colour 5070300 222013
+colour 5070301 312c1c
+colour 5070302 3c3723
+colour 5070303 493e21
+colour 5070304 4e432a
+colour 5070305 555139
+colour 5070306 6d5625
+colour 5070307 736434
+colour 5070308 807244
+colour 5070309 a88224
+colour 5070310 d0ab38
+colour 5070311 f8d349
+colour 5070312 fff0bf
+ramp salamander 5070300 5070301 5070302 5070303
+ramp salamander-accent 5070304 5070305 5070306 5070307
+ramp salamander-under 5070308 5070309 5070310 5070311
+
+species salamander quadruped small legs=4 eyes=1 iris=0 tail=1 eyeHighlight=5070312
+
+scaffold quadruped/salamander/small origin=24,19
+
+pose rest
+entry farLimbs 1 rest 0 0
+entry farLimbs 0 rest 0 0
+entry tail 0 rest 0 0
+entry torso 0 rest 2 3
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 1 approach 0 0
+entry farLimbs 0 approach 0 0
+entry tail 0 approach 0 0
+entry torso 0 approach 3 3
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 1 windup 0 0
+entry farLimbs 0 windup 0 0
+entry tail 0 windup 0 0
+entry torso 0 windup -1 2
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=42,18
+entry farLimbs 1 strike 0 0
+entry farLimbs 0 strike 0 0
+entry tail 0 strike 0 0
+entry torso 0 strike 4 2
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 1 recover 0 0
+entry farLimbs 0 recover 0 0
+entry tail 0 recover 0 0
+entry torso 0 recover 2 4
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 1 hit 0 0
+entry farLimbs 0 hit 0 0
+entry tail 0 hit 0 0
+entry torso 0 hit -1 3
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 1 faint 0 0
+entry farLimbs 0 faint 0 0
+entry tail 0 faint 0 0
+entry torso 0 faint 1 7
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 1 alert 0 0
+entry farLimbs 0 alert 0 0
+entry tail 0 alert 0 0
+entry torso 0 alert 2 2
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part quadruped/farLimbs/hind-salamander/small/v0
+
+frame rest anchor=7,1
+........4
+...444444
+5555.....
+
+frame approach anchor=7,1
+........4
+...444444
+5555.....
+
+frame windup anchor=8,1
+.........4
+...4444444
+5555......
+
+frame strike anchor=9,1
+..........4
+...44444444
+5555.......
+
+frame recover anchor=6,1
+.......4
+...44444
+5555....
+
+frame hit anchor=1,1
+.4..
+44..
+444.
+..44
+5555
+
+frame faint anchor=8,1
+.........4
+...4444444
+5555......
+
+frame alert anchor=7,1
+........4
+...444444
+5555.....
+
+part quadruped/farLimbs/fore-salamander/small/v0
+
+frame rest anchor=1,1
+4........
+444......
+..4444...
+.....5555
+
+frame approach anchor=1,1
+4..........
+4444.......
+...44444...
+.......5555
+
+frame windup anchor=0,1
+4........
+444444...
+.....5555
+
+frame strike anchor=1,1
+4..........
+4444.......
+...44444...
+.......5555
+
+frame recover anchor=1,1
+4.........
+4444......
+...4444...
+......5555
+
+frame hit anchor=1,1
+4........
+44.......
+.444.....
+...444...
+.....5555
+
+frame faint anchor=0,0
+4...444...
+44444.5555
+
+frame alert anchor=1,1
+4........
+44.......
+.44......
+..444....
+....44...
+.....5555
+
+part quadruped/tail/salamander/small/v0
+
+frame rest anchor=12,1
+.....666666666
+..6663bb222222
+.3333.........
+33............
+3.............
+33............
+
+frame approach anchor=13,1
+...666666666666
+..33333bb332222
+333............
+3..............
+3..............
+
+frame windup anchor=10,4
+33..........
+633.........
+36..........
+.36666666666
+..22bb222222
+
+frame strike anchor=14,1
+........66666666
+....6666bb332222
+...33333........
+.333............
+.3..............
+33..............
+3...............
+
+frame recover anchor=13,1
+....66666666666
+.333333bb332222
+.3.............
+33.............
+
+frame hit anchor=10,5
+33..........
+6...........
+36..........
+.366666.....
+..2222266666
+....bb.22222
+
+frame faint anchor=12,3
+...33.........
+.333..........
+33666666666666
+333333bb332222
+
+frame alert anchor=12,1
+.......6666666
+...666bb333222
+..33333.......
+333...........
+3.............
+33............
+
+part quadruped/torso/salamander/small/v0
+
+frame rest anchor=7,2 attach=head:11,1,tail:2,2,far1:3,4,far0:10,3,near1:3,4,near0:9,3
+...33bb332b33.
+.33bc3112bc322
+33a31112ba1122
+.321112222222.
+.1122211222...
+
+frame approach anchor=7,2 attach=head:11,1,tail:2,2,far1:3,4,far0:10,3,near1:2,4,near0:9,3
+...33bb332b33.
+.33bc3112bc322
+33a31112ba1122
+.321112222222.
+.1122211222...
+
+frame windup anchor=6,2 attach=head:9,2,tail:2,2,far1:3,4,far0:7,4,near1:2,4,near0:7,4
+...3bb32b33.
+.33bc112bc22
+33a3112ba122
+.3211222222.
+.11221122...
+
+frame strike anchor=8,2 attach=head:13,1,tail:2,2,far1:3,4,far0:12,3,near1:2,4,near0:11,3
+....33bb332b333.
+.333bc3112bb3222
+33a331112ba11222
+.32211122222222.
+.112221122222...
+
+frame recover anchor=7,2 attach=head:11,1,tail:2,2,far1:3,4,far0:10,3,near1:3,4,near0:9,3
+...33bb332b33.
+.33bc3112bc322
+33a31112ba1122
+.321112222222.
+.1122211222...
+
+frame hit anchor=6,2 attach=head:9,1,tail:2,2,far1:4,4,far0:8,2,near1:2,4,near0:8,2
+...3bb32b33.
+.33bc112bc22
+33a3112ba122
+.3211222222.
+.11221122...
+
+frame faint anchor=7,2 attach=head:12,1,tail:2,2,far1:3,3,far0:10,3,near1:3,3,near0:10,3
+....3bb332b33..
+.33bc3112bc322.
+33a31112ba11222
+.2222211222222.
+
+frame alert anchor=7,3 attach=head:11,1,tail:2,4,far1:3,6,far0:10,3,near1:3,6,near0:10,3
+..........3b3.
+........32bc22
+...33bb31ba122
+.33bc31122222.
+33a3111122222.
+.321112222....
+.1122211......
+
+part quadruped/nearLimbs/hind-salamander/small/v0
+
+frame rest anchor=5,1
+.....7
+....77
+..777.
+999...
+
+frame approach anchor=5,1
+......7
+....777
+..777..
+999....
+
+frame windup anchor=5,1
+......7
+....777
+..777..
+999....
+
+frame strike anchor=6,1
+.......7
+.....777
+..7777..
+999.....
+
+frame recover anchor=5,1
+.....7
+....77
+..777.
+999...
+
+frame hit anchor=6,1
+.......7
+.....777
+..7777..
+999.....
+
+frame faint anchor=5,1
+.....7
+....77
+..777.
+999...
+
+frame alert anchor=5,1
+.....7
+....77
+..777.
+999...
+
+part quadruped/nearLimbs/fore-salamander/small/v0
+
+frame rest anchor=0,1
+7.....
+77....
+.77...
+..77..
+...999
+
+frame approach anchor=0,1
+7.......
+77......
+.777....
+...777..
+.....999
+
+frame windup anchor=0,1
+7....
+77...
+.77..
+..999
+
+frame strike anchor=0,1
+7.......
+77......
+.777....
+...777..
+.....999
+
+frame recover anchor=0,1
+7......
+77.....
+.777...
+...77..
+....999
+
+frame hit anchor=1,1
+7....
+77...
+.7...
+.77..
+..7..
+..999
+
+frame faint anchor=0,0
+7......
+77777..
+....999
+
+frame alert anchor=1,1
+7.....
+77....
+.77...
+..7...
+..77..
+...7..
+...999
+
+part quadruped/head/salamander/small/v0
+
+frame rest anchor=1,2 attach=eye0:4,1
+.333bc33
+332b33bb
+22ac3323
+222222..
+
+frame approach anchor=1,2 attach=eye0:4,1
+.333bc33
+332b33bb
+22ac3323
+222222..
+
+frame windup anchor=1,2 attach=eye0:4,1
+.333bc33
+332b33bb
+22ac3323
+222222..
+
+frame strike anchor=1,2 attach=eye0:4,1
+.333bc333
+332b33bbb
+22ac33223
+2222222..
+
+frame recover anchor=1,2 attach=eye0:4,1
+.333bc33
+332b33bb
+22ac3323
+222222..
+
+frame hit anchor=1,3 attach=eye0:4,1
+.333bc33
+332b33bb
+22ac3323
+222222..
+
+frame faint anchor=1,1 attach=eye0:5,1
+.333bc33
+332233bb
+2222222.
+
+frame alert anchor=1,2 attach=eye0:4,1
+..33bc33
+.32b33bc
+22ac3322
+222222..
+.22.....
+
+part quadruped/eyes/salamander/small/v0
+
+frame rest anchor=0,0
+ed
+
+frame approach anchor=0,0
+ed
+
+frame windup anchor=0,0
+ed
+
+frame strike anchor=0,0
+ed
+
+frame recover anchor=0,0
+ed
+
+frame hit anchor=0,0
+ed
+
+frame faint anchor=1,0
+ccd
+
+frame alert anchor=0,0
+ed

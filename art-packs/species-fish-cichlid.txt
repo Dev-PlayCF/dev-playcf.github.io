@@ -1,0 +1,476 @@
+palette
+colour 24080 2d3034
+colour 24081 3f4245
+colour 24082 43535d
+colour 24083 555651
+colour 24084 66554b
+colour 24085 516475
+colour 24086 646765
+colour 24087 706956
+colour 24088 5e747f
+colour 24089 80786b
+colour 24090 608697
+colour 24091 84928a
+colour 24092 6c6349
+colour 24093 92a994
+colour 24094 0f0e0e
+colour 24095 828b53
+ramp cichlid 24080 24081 24082 24083
+ramp cichlid-accent 24084 24085 24086 24087
+ramp cichlid-under 24088 24089 24090 24091
+ramp cichlid-bone 24092 24093 24094 24095
+
+species cichlid fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/cichlid/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=42,12
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/cichlid/small/v0
+
+frame rest anchor=8,8 attach=head:14,7,tail:0,8
+.............6...
+.........6699966.
+.666669999966696.
+..699966662266696
+..66bb22bb22b22b6
+...22b22bb22b22bb
+66b22b22b222b22b7
+6bb22222b22b822b7
+6622222bb88822bb7
+6622bb2bb888b2b77
+...26bbbb8bbbbb7.
+..66666666b66666.
+.666666666996666.
+....6....6966....
+........6966.....
+........666......
+
+frame approach anchor=7,8 attach=head:13,6,tail:0,8
+.........66..6...
+.....69999999966.
+.666696666266696.
+..699b22bb2266696
+..66bb22bb22b22b6
+...22b22b222b22b.
+66b22222b222b22b.
+6bb2222bb88b822b.
+66222b2bb88822bb.
+6622bbbbb8b8b2b7.
+...2666666bbbbb..
+..6666666696666..
+.6666....699666..
+....6...69666....
+........6666.....
+
+frame windup anchor=9,7 attach=head:13,6,tail:0,6
+.66..........6...
+..66669..6699966.
+..699969999666966
+...6bb26662266696
+66b22b22bb22b22b.
+6bb22b22bb22b22b.
+66222222b222b22b.
+66222222b22b822b.
+...2bb2bb88822bb.
+..626bbbb888b2b..
+.666666bb8bbbbb..
+...6666666b6666..
+....6..6669966...
+.........6966....
+........6966.....
+........666......
+
+frame strike anchor=5,10 attach=head:14,7,tail:0,11
+.............6...
+.............966.
+..........6996966
+.........69666696
+.....6999922622bb
+.66669666622b22b7
+..699b22bb22b22b7
+..66bb22bb22b22b7
+...22b22b22b82bb7
+66b22222b28822b7.
+6bb2222bb888bbb7.
+66222b2bb8bbb666.
+6622bbbbb8b6666..
+...2666666996....
+..66666666966....
+.6666....666.....
+....6...696......
+........66.......
+
+frame recover anchor=8,7 attach=head:14,7,tail:0,6
+.6666....669.6...
+..69969999969966.
+..66b96666226696.
+...22b22bb2266696
+66b22b22bb22b22b6
+6bb22b22b222b22bb
+66222222b22bb22b7
+6622b22bb888822b7
+...26b2bb88822bb7
+..666bbbb8bbb2b77
+.666666666b6bbb77
+....666666996666.
+.........6966666.
+........69666....
+........666......
+
+frame hit anchor=10,9 attach=head:14,7,tail:0,11
+.........669.6...
+........9996996..
+......9966226696.
+....6666bb226666.
+..669922bb22b2296
+.669bb22b222b22b6
+..662b22b22bb22bb
+...22b22b888822b7
+..b2222bb88822bb7
+66b2222bb8bbb2bb7
+6b22bbbb66b6bbb77
+66226b6666996667.
+66.26666.6966666.
+..6666..69666..6.
+.6666...666......
+.6...............
+
+frame faint anchor=8,5 attach=head:14,9,tail:0,9
+........666.......
+........6966......
+.........6966.....
+....6666669966666.
+.666666666b6666666
+..666bbbb8bbbbb777
+...26b2bb888b2b77.
+6622b22bb88822bbc.
+66222222b22b822bc.
+6bb22b22b222b22bc.
+66b22b22bb22b22bb.
+...22b22bb22b22b..
+..66b96666226669..
+..69969999966696..
+.6666....669996...
+.............6....
+
+frame alert anchor=8,9 attach=head:14,7,tail:0,9
+.............6...
+............9966.
+.........66966966
+.6666699999666696
+..6999666622b22bb
+..66bb22bb22b22b7
+...22b22bb22b22b7
+66b22b22b222822b7
+6bb22222b22b22bb7
+6622222bb888b2b7.
+6622bb2bb888bbb7.
+...26bbbb8bb6666.
+..66666666b6666..
+.666666666996....
+....6....696.....
+........6966.....
+........666......
+
+part fish/head/cichlid/small/v0
+
+frame rest anchor=2,5 attach=eye0:5,5
+...6.....
+...96....
+...b6....
+..2bb6...
+..2b7b66.
+..2b7876.
+..bb77777
+..b77777.
+.bb77776.
+.66666...
+.6666....
+6........
+
+frame approach anchor=2,5 attach=eye0:6,6
+....6.....
+...96.....
+...696....
+...2b6....
+..22bb6...
+..22b7b66.
+...2b7876.
+..2bb77777
+..2b77777.
+.bbb77776.
+.666666...
+.66666....
+66........
+6.........
+
+frame windup anchor=2,5 attach=eye0:6,5
+...66.....
+...966....
+...696....
+..22bb6.6.
+..22b7b66.
+..22b78777
+...2b7777.
+..2bb7776.
+.b2b7777..
+.bbb766...
+.66666....
+96666.....
+66........
+6.........
+
+frame strike anchor=2,6 attach=eye0:5,5
+...6......
+...66.....
+...96.....
+..2bb6.6..
+..2b7b66..
+..2b787777
+..2b7777..
+..bb7776..
+.2b7777...
+.bb766....
+.6666.....
+6666......
+6.........
+6.........
+
+frame recover anchor=1,4 attach=eye0:4,5
+..96....
+..b6....
+..bb....
+.2b76...
+.2b7b66.
+.bb7876.
+.b777777
+.b77777.
+6666776.
+66666...
+
+frame hit anchor=1,4 attach=eye0:4,5
+..6.....
+..96....
+..b6....
+.2bb6...
+.2b7b...
+.bb786..
+.bb7776.
+.b77776.
+66777777
+6666677.
+..66..6.
+
+frame faint anchor=2,6 attach=eye0:5,5
+...66....
+...66676.
+...77777.
+..b777777
+..bbccc6.
+..2bccc6.
+..2bcc...
+..2bb6...
+.22b6....
+.6696....
+.696.....
+9966.....
+.6.......
+
+frame alert anchor=2,6 attach=eye0:5,5
+...6.....
+...66....
+...96....
+..2bb6.6.
+..2b7b66.
+..2b78777
+..2b7777.
+..bb7776.
+.2b7777..
+.bb766...
+.6666....
+6666.....
+6........
+
+part fish/tail/cichlid/small/v0
+
+frame rest anchor=5,6
+......6
+6......
+6666...
+.6366..
+.663666
+.66636b
+.663666
+.663666
+6636...
+666....
+6.....6
+
+frame approach anchor=5,6
+......6
+.......
+.......
+..66...
+.636666
+.66366b
+.666366
+.663666
+.6636..
+.636...
+666...6
+66.....
+6......
+
+frame windup anchor=5,6
+......6
+...6...
+.6.66..
+.6636..
+.666366
+.66366b
+6663666
+..36.66
+.......
+.......
+......6
+
+frame strike anchor=5,6
+......6
+.......
+6......
+66666..
+.636666
+.66336b
+.666666
+.663666
+.663...
+...6...
+......6
+
+frame recover anchor=5,6
+......6
+6..6...
+6666...
+.6336..
+.666666
+.66336b
+.663666
+6636666
+666....
+6......
+......6
+
+frame hit anchor=5,6
+......6
+.......
+6..6...
+66666..
+.633666
+.66636b
+.663666
+.663666
+.666...
+663...6
+666...6
+6......
+
+frame faint anchor=5,6
+6......
+666...6
+6636...
+.663...
+.663666
+.666666
+.66336b
+.636666
+66666..
+6......
+.......
+......6
+
+frame alert anchor=5,6
+......6
+.......
+6......
+66666..
+.636666
+.66336b
+.666666
+.663666
+.663...
+6636...
+666...6
+6......
+
+part fish/eyes/cichlid/small/v0
+
+frame rest anchor=0,0
+d
+
+frame approach anchor=0,0
+d
+
+frame windup anchor=0,0
+d
+
+frame strike anchor=0,0
+d
+
+frame recover anchor=0,0
+d
+
+frame hit anchor=0,0
+d
+
+frame faint anchor=0,0
+d
+
+frame alert anchor=0,0
+d

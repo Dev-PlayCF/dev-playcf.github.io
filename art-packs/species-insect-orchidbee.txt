@@ -1,0 +1,893 @@
+palette
+colour 581100 154845
+colour 581101 267563
+colour 581102 42a575
+colour 581103 94ce76
+colour 581104 5d371c
+colour 581105 966329
+colour 581106 c99643
+colour 581107 e5c57b
+colour 581108 675c58
+colour 581109 9a8c7c
+colour 581110 c2bdae
+colour 581111 e4e0ce
+colour 581112 fff0bf
+ramp orchidbee 581100 581101 581102 581103
+ramp orchidbee-accent 581104 581105 581106 581107
+ramp orchidbee-under 581108 581109 581110 581111
+
+species orchidbee insect small legs=6 eyes=1 iris=0 tail=1 eyeHighlight=581112
+
+scaffold insect/orchidbee/small origin=24,16
+
+pose rest
+entry farWings 0 rest 0 0
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry tail 0 rest 0 0
+entry torso 0 rest 0 0
+entry nearWings 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farWings 0 approach 0 0
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry farLimbs 2 approach 0 0
+entry tail 0 approach 0 0
+entry torso 0 approach 0 0
+entry nearWings 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 2 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farWings 0 windup 0 0
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry tail 0 windup 0 0
+entry torso 0 windup 0 0
+entry nearWings 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=39,14
+entry farWings 0 strike 0 0
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry tail 0 strike 0 0
+entry torso 0 strike 0 0
+entry nearWings 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farWings 0 recover 0 0
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry tail 0 recover 0 0
+entry torso 0 recover 0 0
+entry nearWings 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farWings 0 hit 0 0
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry farLimbs 2 hit 0 0
+entry tail 0 hit 0 0
+entry torso 0 hit 0 0
+entry nearWings 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 2 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farWings 0 faint 0 0
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry tail 0 faint 0 0
+entry torso 0 faint 0 0
+entry nearWings 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farWings 0 alert 0 0
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry farLimbs 2 alert 0 0
+entry tail 0 alert 0 0
+entry torso 0 alert 0 0
+entry nearWings 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 2 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part insect/farWings/orchidbee/small/v0
+frame rest anchor=14,3
+...7777777.....
+.7766666666666.
+666655566655566
+..............6
+
+frame approach anchor=14,6
+....77.........
+.7.766777......
+6676556667.....
+..66..5666666..
+.........65566.
+.............66
+..............6
+
+frame windup anchor=14,8
+.7.7...........
+667677.........
+..6666777......
+....556667.....
+......56666....
+.........6566..
+...........566.
+.............66
+..............6
+
+frame strike anchor=14,5
+...777.........
+.776667777.....
+666655666666...
+......56665566.
+............566
+..............6
+
+frame recover anchor=14,5
+...77..........
+.776677777.....
+66665666666....
+.....556665666.
+...........5566
+..............6
+
+frame hit anchor=14,5
+.77777..77.....
+.666667766.....
+66.6556666666..
+......56..5566.
+.............66
+..............6
+
+frame faint anchor=14,0
+..............6
+....55566655566
+66666666666666.
+.776777777.....
+...7...........
+
+frame alert anchor=14,7
+...7...........
+6776777........
+.666666777.....
+....555666.....
+.......666666..
+..........5566.
+.............66
+..............6
+
+part insect/farLimbs/fore-orchidbee/small/v0
+frame rest anchor=0,0
+55.
+.55
+..5
+..5
+.55
+
+frame approach anchor=0,0
+5...
+55..
+.5..
+.55.
+..5.
+..55
+
+frame windup anchor=0,0
+5.
+55
+.5
+.5
+55
+55
+
+frame strike anchor=0,0
+5....
+55...
+.5...
+.55..
+..55.
+...55
+
+frame recover anchor=0,0
+5..
+55.
+.5.
+.5.
+.5.
+.55
+
+frame hit anchor=0,0
+5..
+55.
+.5.
+.5.
+.5.
+.55
+.5.
+
+frame faint anchor=0,5
+..55
+..5.
+.55.
+.5..
+55..
+5...
+
+frame alert anchor=0,0
+5...
+55..
+.5..
+.55.
+..5.
+..55
+
+part insect/farLimbs/hind-orchidbee/small/v0
+frame rest anchor=8,0
+........5
+.......55
+.....555.
+....55...
+55555....
+
+frame approach anchor=10,0
+..........5
+........555
+......555..
+......5....
+....555....
+..555......
+555........
+
+frame windup anchor=7,0
+.......5
+.....555
+...555..
+..55....
+..5.....
+555.....
+
+frame strike anchor=9,0
+.........5
+.......555
+.....555..
+....55....
+..555.....
+555.......
+
+frame recover anchor=9,0
+.........5
+.......555
+.....555..
+....55....
+..555.....
+555.......
+
+frame hit anchor=10,0
+..........5
+..........5
+........555
+......555..
+....555....
+...55......
+..55.......
+555........
+
+frame faint anchor=8,5
+555......
+..55.....
+...55....
+....555..
+......555
+........5
+
+frame alert anchor=9,0
+.........5
+.......555
+.....555..
+....55....
+..555.....
+555.......
+
+part insect/farLimbs/mid-orchidbee/small/v0
+frame rest anchor=3,0
+...5
+..55
+.55.
+.5..
+55..
+
+frame approach anchor=2,0
+..5
+.55
+.5.
+55.
+.5.
+55.
+
+frame windup anchor=5,0
+.....5
+....55
+....5.
+...55.
+..55..
+555...
+
+frame strike anchor=5,0
+.....5
+....55
+....5.
+...55.
+..55..
+555...
+
+frame recover anchor=3,0
+...5
+..55
+..5.
+.55.
+.5..
+55..
+
+frame hit anchor=6,0
+......5
+.....55
+.....5.
+....55.
+..555..
+..5....
+555....
+
+frame faint anchor=5,5
+555...
+..55..
+...55.
+....5.
+....55
+.....5
+
+frame alert anchor=5,0
+.....5
+....55
+....5.
+...55.
+..55..
+555...
+
+part insect/tail/orchidbee/small/v0
+frame rest anchor=10,1
+...33333322.
+.33422233222
+443322111222
+32221111221.
+22111222....
+.1122.......
+
+frame approach anchor=10,1
+...33333322.
+...422233222
+.33322111222
+44321111221.
+32211222....
+22122.......
+.11.........
+
+frame windup anchor=10,1
+...33333322.
+.33422233222
+443322111222
+32221111221.
+22111222....
+.1122.......
+
+frame strike anchor=10,1
+...33333322.
+.33422233222
+443322111222
+32221111221.
+22111222....
+.1122.......
+
+frame recover anchor=10,1
+...33333322.
+.33422233222
+443322111222
+32221111221.
+22111222....
+.1122.......
+
+frame hit anchor=10,1
+.......3322.
+...333333222
+.33422211222
+44332211221.
+32221112....
+2211122.....
+.1122.......
+
+frame faint anchor=10,4
+.1122.......
+22111222....
+32221111221.
+443322111222
+.33422233222
+...33333322.
+
+frame alert anchor=10,1
+...33333322.
+.33422233222
+443322111222
+32221111221.
+22111222....
+.1122.......
+
+part insect/torso/orchidbee/small/v0
+frame rest anchor=3,0 attach=far0:7,6,far1:0,6,far2:4,6,near0:8,6,near1:2,6,near2:6,7,head:9,4,tail:3,5,wing:6,3
+...........
+...344443..
+..33433377.
+.2333422776
+.2233227226
+..226676661
+..11666611.
+....11661..
+
+frame approach anchor=2,0 attach=far0:7,5,far1:0,5,far2:4,5,near0:8,5,near1:2,5,near2:6,6,head:10,2,tail:3,4,wing:6,2
+...344443..
+..33433377.
+.2333422722
+.2233227226
+..226676661
+..11666611.
+....11661..
+
+frame windup anchor=4,1 attach=far0:7,5,far1:0,5,far2:4,5,near0:8,5,near1:2,5,near2:6,6,head:8,2,tail:3,4,wing:6,2
+...344443..
+..33433377.
+.2333422276
+.2233227266
+..226676661
+..11666611.
+....11661..
+
+frame strike anchor=1,3 attach=far0:7,5,far1:0,5,far2:4,5,near0:8,5,near1:2,5,near2:6,6,head:10,4,tail:3,4,wing:6,2
+...344443..
+..33433377.
+.2333422776
+.2233227226
+..226676622
+..11666611.
+....11661..
+
+frame recover anchor=3,0 attach=far0:7,6,far1:0,6,far2:4,6,near0:8,6,near1:2,6,near2:6,7,head:9,4,tail:3,5,wing:6,3
+...........
+...344443..
+..33433377.
+.2333422776
+.2233227226
+..226676661
+..11666611.
+....11661..
+
+frame hit anchor=4,0 attach=far0:7,5,far1:0,5,far2:4,5,near0:8,5,near1:2,5,near2:6,6,head:8,3,tail:3,4,wing:6,2
+...3444437.
+..334333776
+.2333422766
+.2233227261
+..22667661.
+..1166661..
+....11661..
+
+frame faint anchor=3,0 attach=far0:7,4,far1:0,4,far2:4,4,near0:8,4,near1:2,4,near2:6,3,head:9,6,tail:3,5,wing:6,7
+...........
+...........
+...........
+....11661..
+..11666611.
+..226676661
+.2233227226
+.2333422776
+..33433377.
+...344443..
+
+frame alert anchor=3,0 attach=far0:7,6,far1:0,6,far2:4,6,near0:8,6,near1:2,6,near2:6,7,head:10,2,tail:3,5,wing:6,3
+...........
+...344443..
+..334333772
+.2333422722
+.2233227226
+..226676661
+..11666611.
+....11661..
+
+part insect/nearWings/orchidbee/small/v0
+frame rest anchor=14,2
+...8888887777..
+.8877777776677.
+88777766666667.
+.7766666655....
+
+frame approach anchor=14,4
+...88888.......
+.88777778777...
+8877776677667..
+.7766666666677.
+........655.67.
+
+frame windup anchor=14,6
+.8888..........
+88777888.......
+.7777777877....
+...6676677677..
+.....66666667..
+........655667.
+.............7.
+
+frame strike anchor=14,3
+.8.8888887.....
+8887777777777..
+.7777766666677.
+..766666656667.
+..........5....
+
+frame recover anchor=14,3
+...888888......
+.887777777777..
+88777766676677.
+.7766666666667.
+.........55....
+
+frame hit anchor=14,4
+...8....8......
+.88788887777...
+8877777767667..
+.7767766666677.
+....6666.55.67.
+
+frame faint anchor=14,1
+.7766666655....
+88777766666667.
+.8877777776677.
+...8888887777..
+
+frame alert anchor=14,5
+.8.888.........
+888777888......
+.777777777777..
+..76666667667..
+......66666667.
+.........55..7.
+
+part insect/nearLimbs/fore-orchidbee/small/v0
+frame rest anchor=0,0
+77....
+.776..
+...6..
+...66.
+....6.
+....66
+
+frame approach anchor=0,0
+77.....
+.7.....
+.776...
+..7666.
+.....66
+
+frame windup anchor=0,0
+77..
+.7..
+.77.
+..7.
+..6.
+..66
+
+frame strike anchor=0,0
+77.......
+.7.......
+.77......
+..7666666
+
+frame recover anchor=0,0
+77.....
+.7.....
+.77....
+..76...
+...666.
+.....66
+
+frame hit anchor=0,1
+.7......
+77......
+.77.....
+..76....
+...666..
+.....666
+
+frame faint anchor=0,5
+.....66
+...666.
+..76...
+.77....
+.7.....
+77.....
+
+frame alert anchor=0,0
+77.....
+.7.....
+.77....
+..766..
+....666
+
+part insect/nearLimbs/hind-orchidbee/small/v0
+frame rest anchor=5,0
+.....7
+.34777
+.443..
+.322..
+.21...
+66....
+
+frame approach anchor=5,0
+.....7
+.34.77
+.4437.
+.322..
+.21...
+66....
+
+frame windup anchor=5,0
+.....7
+.34.77
+.4437.
+.322..
+.21...
+66....
+
+frame strike anchor=5,0
+.....7
+.34.77
+.4437.
+.322..
+.21...
+66....
+
+frame recover anchor=6,0
+......7
+..34.77
+..4437.
+..322..
+..21...
+666....
+
+frame hit anchor=6,0
+......7
+.....77
+..3437.
+..442..
+..32...
+..21...
+666....
+
+frame faint anchor=7,5
+666.....
+..621...
+...322..
+...4437.
+...34.77
+.......7
+
+frame alert anchor=6,0
+......7
+..34.77
+..4437.
+..322..
+..21...
+666....
+
+part insect/nearLimbs/mid-orchidbee/small/v0
+frame rest anchor=1,0
+.7
+.7
+66
+6.
+66
+
+frame approach anchor=1,0
+.7
+77
+7.
+6.
+66
+
+frame windup anchor=1,0
+.7
+77
+7.
+6.
+66
+
+frame strike anchor=1,0
+.7
+77
+7.
+6.
+66
+
+frame recover anchor=1,0
+.7
+77
+7.
+6.
+66
+
+frame hit anchor=1,0
+.7..
+77..
+76..
+.66.
+..66
+
+frame faint anchor=1,4
+..66
+.66.
+76..
+77..
+.7..
+
+frame alert anchor=1,0
+.7..
+77..
+76..
+.66.
+..66
+
+part insect/head/orchidbee/small/v0
+frame rest anchor=2,3 attach=eye0:3,2
+.....55
+..42755
+.33355.
+732332.
+633322.
+.6322..
+..66...
+
+frame approach anchor=2,4 attach=eye0:3,2
+.....55
+...2755
+..4355.
+.43332.
+732322.
+63322..
+.636...
+..6....
+
+frame windup anchor=2,3 attach=eye0:3,2
+.....55
+..42755
+.43355.
+732332.
+633322.
+.6322..
+..66...
+
+frame strike anchor=2,3 attach=eye0:3,2
+.....55
+..42755
+.33355.
+732332.
+633322.
+.6322..
+..66...
+
+frame recover anchor=2,3 attach=eye0:3,2
+.....55
+..42755
+.33355.
+732332.
+633322.
+.6322..
+..66...
+
+frame hit anchor=2,4 attach=eye0:3,2
+.....55
+...2755
+..4355.
+.33332.
+732322.
+63322..
+.636...
+..6....
+
+frame faint anchor=2,3 attach=eye0:3,4
+..66...
+.6322..
+633322.
+732332.
+.33355.
+..42755
+.....55
+
+frame alert anchor=2,3 attach=eye0:3,2
+.....55
+..42755
+.43355.
+732332.
+633322.
+.6322..
+..66...
+
+part insect/eyes/orchidbee/small/v0
+frame rest anchor=0,0
+e.
+dd
+
+frame approach anchor=0,0
+e.
+dd
+
+frame windup anchor=0,0
+e.
+dd
+
+frame strike anchor=0,0
+e.
+dd
+
+frame recover anchor=0,0
+e.
+dd
+
+frame hit anchor=0,0
+e.
+dd
+
+frame faint anchor=0,0
+ee
+
+frame alert anchor=0,0
+e.
+dd

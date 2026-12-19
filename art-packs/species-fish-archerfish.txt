@@ -1,0 +1,366 @@
+palette
+colour 13020 2f2c2c
+colour 13021 484646
+colour 13022 64615b
+colour 13023 7a776d
+colour 13024 8d8879
+colour 13025 9c978b
+colour 13026 a5a7a2
+colour 13027 afa998
+colour 13028 aeb3ae
+colour 13029 bcb6a7
+colour 13030 c7c5b7
+colour 13031 d6d5c7
+ramp archerfish 13020 13021 13022 13023
+ramp archerfish-accent 13024 13025 13026 13027
+ramp archerfish-under 13028 13029 13030 13031
+
+species archerfish fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/archerfish/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=42,8
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/archerfish/small/v0
+
+frame rest anchor=8,6 attach=head:14,5,tail:0,5
+......6..........
+.....26111666....
+...22261116b11666
+...222bb11bb11bb3
+666b22bb11bbb11b3
+4bbb22bb111bb11bb
+66bbbb2bbb1bb8bb.
+..66bbbbbbbb8b66.
+...6666b666866...
+....666666.8.....
+.....6...........
+
+frame approach anchor=7,7 attach=head:13,6,tail:0,6
+......6.........
+.....261116.....
+.....26111666...
+...222bb11bb1166
+...222bb11bb11bb
+666b22bb111bb11b
+4bbb2b2bbb1bb11b
+66bbbbbbbbbbb8b.
+..66b66b666b8b6.
+...6666666.866..
+....66.....8....
+
+frame windup anchor=8,6 attach=head:13,6,tail:0,4
+.....6..........
+....26..........
+..2226111666...6
+66222b1116b11663
+bbb22bb11bb11bb3
+6bb22bb11bbb11bb
+.6bbb2b111bb11b.
+..6bbbbbb1bb8bb.
+..6666bbbbb8b66.
+...666b666866...
+....6.666.8.....
+
+frame strike anchor=5,7 attach=head:14,4,tail:0,7
+................6
+......6...6661663
+.....261116b11bb3
+.....26111bb111bb
+...222bb11bbb11b.
+...222bb111bb8bb.
+666b22bb111bbb66.
+4bbb2b2bbbbb86...
+66bbbbbbbb686....
+..66b66b66.8.....
+...6666666.......
+....66...........
+
+frame recover anchor=8,6 attach=head:14,6,tail:0,4
+......6..........
+...222611166.....
+...22261116b6....
+666b22bb11bb11666
+4bbb22bb11bb11bb3
+66bbb2bb111bb11b3
+..66bb2bbb1bb11bb
+...66bbbbbbbb8bb6
+....666b66688b66.
+.....66666.866...
+.....6...........
+
+frame hit anchor=10,7 attach=head:14,5,tail:0,8
+......6.1166.....
+......61116b6....
+.....26111bb116..
+....22bb11bb11b66
+...222bb111bb11b3
+...222bbbb1bb11b3
+..6b222bbbbbb8bbb
+66bbbbbb66688b6b.
+4bbbbb6b66.866.6.
+66666666.........
+...666...........
+.....6...........
+
+frame faint anchor=8,3 attach=head:14,6,tail:0,6
+.....6...........
+.....66666.8.....
+....666b666866...
+...66bbbbbbb8b66.
+..66bb2bbb1bb8bb6
+66bbb2bb111bb11bb
+4bbb22bb11bbb11bc
+666b22bb11bb11bbc
+...22261116b1166c
+...2226111666....
+......6..........
+
+frame alert anchor=8,6 attach=head:14,4,tail:0,5
+......6.....6...6
+.....261116611663
+...22261116b11bb3
+...222bb11bbb11bb
+666b22bb11bbb11b.
+4bbb22bb111bb8bb.
+66bbbb2bbb1b8b66.
+..66bbbbbbbb66...
+...6666b6668.....
+....666666.8.....
+.....6...........
+
+part fish/head/archerfish/small/v0
+
+frame rest anchor=1,3 attach=eye0:4,1
+.666666b
+1bb38bb.
+.1b3bb6.
+.1bbb6..
+.bb6....
+b66.....
+6.......
+
+frame approach anchor=2,3 attach=eye0:6,1
+..1666666b
+..1bb38bb.
+...1b3bb6.
+.b11bbb6..
+.b8bb6....
+..b66.....
+..6.......
+8.........
+
+frame windup anchor=1,5 attach=eye0:4,2
+......6b
+...666b.
+.6638b6.
+1bb3bb..
+.1bbb6..
+.1b6....
+.bb.....
+b66.....
+6.......
+
+frame strike anchor=1,5 attach=eye0:4,2
+......6bb
+...666b..
+.6638b6..
+1bb3bb...
+.1bbb6...
+.1b6.....
+.bb......
+b66......
+
+frame recover anchor=1,3 attach=eye0:4,2
+.666....
+1bb3666b
+.1b38bb.
+.1bbbb6.
+.bb6b6..
+b66.....
+6.......
+
+frame hit anchor=1,3 attach=eye0:4,2
+.6......
+1b666...
+.1b386..
+.1b3bb6b
+.bbbbbb.
+b6b6.66.
+6.6.....
+
+frame faint anchor=1,3 attach=eye0:4,4
+..6.....
+.bb6.6..
+.1bbbb6.
+.1bcccb.
+1bbccc6b
+.66cc...
+
+frame alert anchor=1,5 attach=eye0:4,2
+......6b
+...666b.
+.6638b6.
+1bb3bb..
+.1bbb6..
+.1b6....
+.bb.....
+b66.....
+6.......
+
+part fish/tail/archerfish/small/v0
+
+frame rest anchor=5,4
+6......
+4666...
+.4466..
+.664666
+.66644b
+.666666
+.666...
+66.....
+6......
+
+frame approach anchor=5,2
+..66...
+.646666
+.46464b
+.666466
+.6666..
+.666...
+.6.....
+66.....
+6......
+
+frame windup anchor=5,4
+4.6....
+6466...
+6646...
+6664666
+66664bb
+.66.66b
+......6
+
+frame strike anchor=5,3
+6......
+46666..
+.446666
+.66444b
+.666666
+.666...
+...6...
+
+frame recover anchor=5,4
+6..6...
+4666...
+.4446..
+.666666
+.66644b
+.666666
+66.....
+6......
+
+frame hit anchor=5,3
+6..6...
+46666..
+.444666
+.66644b
+.666666
+.666...
+.66....
+66.....
+6......
+
+frame faint anchor=5,5
+6......
+66.....
+.666...
+.666...
+.666666
+.66444b
+.446666
+46666..
+6......
+
+frame alert anchor=5,3
+6......
+46666..
+.446666
+.66444b
+.666666
+.666...
+.666...
+66.....
+6......
+
+part fish/eyes/archerfish/small/v0
+
+frame rest anchor=0,0
+d
+
+frame approach anchor=0,0
+d
+
+frame windup anchor=0,0
+d
+
+frame strike anchor=0,0
+d
+
+frame recover anchor=0,0
+d
+
+frame hit anchor=0,0
+d
+
+frame faint anchor=0,0
+d
+
+frame alert anchor=0,0
+d

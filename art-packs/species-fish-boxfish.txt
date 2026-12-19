@@ -1,0 +1,430 @@
+palette
+colour 20620 5f4c26
+colour 20621 967029
+colour 20622 ad8a52
+colour 20623 c88c0f
+colour 20624 c7895e
+colour 20625 c29a54
+colour 20626 e1a312
+colour 20627 d9a540
+colour 20628 eab321
+colour 20629 dcb253
+colour 20630 efc03b
+colour 20631 f8ce50
+colour 20632 28282f
+colour 20633 232428
+colour 20634 090705
+colour 20635 080512
+ramp boxfish 20620 20621 20622 20623
+ramp boxfish-accent 20624 20625 20626 20627
+ramp boxfish-under 20628 20629 20630 20631
+ramp boxfish-bone 20632 20633 20634 20635
+
+species boxfish fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/boxfish/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=42,14
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/boxfish/small/v0
+
+frame rest anchor=10,6 attach=head:16,6,tail:0,6
+......888..........
+......888.....77777
+.....8888877777bbbb
+.....877bbbbbblbbbb
+....77bbbblbbbbbblb
+8877bblbbbbbbbbbb8b
+88877bbbbbbbbb8888.
+888777bbbbbblb888b.
+....5777lbbbb8888b.
+....55597bbbbb8b7..
+...55577999l99999..
+.....5.777777777...
+
+frame approach anchor=10,6 attach=head:16,5,tail:0,7
+......888.....77777
+......888....77bbbb
+......8888777blbbbb
+.....877bbbbbbbbblb
+.....8bbbblbbbbbb8b
+....77lbbbbbbb8888.
+8877bbbbbbbbbb888b.
+88877bbbbbbbl8888b.
+88877777lbbbbb8b7..
+....57597bbbb9999..
+....5577999l9777...
+...555.777777......
+.....5.............
+
+frame windup anchor=10,5 attach=head:16,6,tail:0,3
+......88..........7
+8....8888.....7777b
+8....8888....77bbbb
+a87.777788777blbbbb
+8887bbbbbbbbbbbbbbb
+.8877blbbblbbbbbbb.
+...777bbbbbbbb888b.
+....57bbbbbbbb888b.
+....5577bbbbl8888..
+...55559lbbbbb8b7..
+.....5777bbbb9999..
+.......7999l9777...
+........77777......
+
+frame strike anchor=10,7 attach=head:18,5,tail:0,8
+........88.....777777
+.......888....77bbbbb
+.......8888777blbbbbb
+......887bbbbbbbbbblb
+......87bbblbbbbbbb8b
+.....77bbbbbbbb88888.
+....7bblbbbbbbb8888b.
+887777bbbbbbbl88888b.
+8888777b7lbbbbb8b77..
+8888.57797bbbb99999..
+.....5557999l9777....
+....5557777777.......
+......5..............
+
+frame recover anchor=10,7 attach=head:16,7,tail:0,7
+......888..........
+......888..........
+......8888777.77777
+.....877bbbbb77bbbb
+.....8bbbblbbblbbbb
+....77lbbbbbbbbbblb
+8877bbbbbbbbbbbbb8b
+88877bbbbbbblb8888.
+88877777lbbbbb888b.
+....57597bbbb8888b.
+....5577999l9b8b7..
+...555.7777779999..
+.....5.......777...
+
+frame hit anchor=9,10 attach=head:15,8,tail:0,9
+........8.........
+......888.........
+......88877..7....
+.....888bbb777777.
+.....877blbbblbbb7
+.....7bbbbbbbbbbbb
+....7blbbbbbbbbblb
+...7bbbbbbbbb8bb8b
+887777bblbblb8888b
+888777777bbb8888b.
+888.555999lbb888b.
+....5577777999b77.
+...555.7...77799..
+..............7...
+
+frame faint anchor=10,5 attach=head:16,7,tail:0,5
+.....5..............
+...555.777777777....
+....5577999l99999977
+....57597bbbbb8b7799
+88877777lbbbb8888bl7
+88877bbbbbbblb888bbb
+8877bbbbbbbbbb8888b.
+....77lbbbbbbbbbb8b.
+.....8bbbblbbbbbblb.
+.....877bbbbbblbbbb.
+......888877777bbbb.
+......888.....7777..
+......888...........
+
+frame alert anchor=10,7 attach=head:16,5,tail:0,8
+...............7777
+......888.....7bbbb
+......888..7777bbbb
+......88887bbblbblb
+.....877bbbbbbbbb8.
+.....8bbbblbbbb888.
+....77lbbbbbbb888b.
+8877bbbbbbbblb888..
+88877bbbbbbbb88b7..
+88877777lbbbbb899..
+....57597bbl9997...
+....55779997777....
+...555.7777........
+.....5.............
+
+part fish/head/boxfish/small/v0
+
+frame rest anchor=2,5 attach=eye0:6,2
+..77777....
+..bbbbb7...
+..bbbb8b7..
+..blbb8bb..
+..b8bbbb7..
+.888bblb777
+.88bbbb7333
+.88bl777...
+8b77997....
+999977.....
+77.........
+
+frame approach anchor=2,5 attach=eye0:6,2
+..77777....
+..bbbbb7...
+..bbbb8b7..
+..blbb8bb..
+..b8bbbb7..
+.888bblb777
+.88bbbb7333
+.88bl777...
+8b77997....
+999977.....
+77.........
+
+frame windup anchor=2,6 attach=eye0:5,2
+....777...
+..77bbb7..
+..bbb8bb..
+..bbb8b777
+..bbbbb733
+.bbbbl73..
+.88bbb7...
+.88b77....
+888l97....
+8b797.....
+9997......
+77........
+
+frame strike anchor=2,5 attach=eye0:6,2
+..77777....
+..bbbbb7...
+..bbbb8b7..
+..blbb8bb..
+..b8bbbb7..
+.888bblb777
+.88bbbb....
+.88bl777333
+b7779977...
+999977.....
+7..........
+
+frame recover anchor=2,5 attach=eye0:6,2
+..77777....
+..bbbbb....
+..bbbb87...
+..blbb8b7..
+..b8bbbbb..
+.888bblb7..
+.88bbbbb777
+.88bl777333
+8b779977...
+999977.....
+77.........
+
+frame hit anchor=2,5 attach=eye0:6,3
+...7.......
+..bb777....
+..bbbbb....
+..blbb87...
+..b8bb8b7..
+..88bbbbb..
+.88bbblb7..
+888bbbbb7..
+9b77l777377
+79999977.33
+.7..77.....
+
+frame faint anchor=1,5 attach=eye0:4,6
+..977.....
+..7997....
+..bl77....
+..bbbb7...
+.88bbl7333
+.b8bbbb777
+.blbccb7..
+.bbbbbbb..
+.bbbbbb7..
+7777777...
+
+frame alert anchor=2,6 attach=eye0:6,2
+.....77....
+..777bb7...
+..bbbb8b7..
+..bbbb8bb..
+..blbbbb777
+.bb8bblb733
+.888bbb73..
+.88bb777...
+888bl97....
+8b7797.....
+89997......
+97.........
+7..........
+
+part fish/tail/boxfish/small/v0
+
+frame rest anchor=6,4
+888.....
+8888....
+8a8888..
+88aa8888
+8888aa88
+888aa888
+8aa88...
+8888....
+.8......
+
+frame approach anchor=6,3
+888.....
+888888..
+8a888888
+88aaaa88
+8888a888
+888a8...
+8aa8....
+8888....
+.8......
+
+frame windup anchor=5,6
+88.....
+888....
+8a88...
+8888...
+88aa88.
+888888.
+8a8aaa8
+88a8a88
+.8888.8
+
+frame strike anchor=6,3
+..8.....
+8888....
+88888888
+8aaa8888
+8888aa88
+888aa8..
+88a88...
+8a88....
+88......
+.8......
+
+frame recover anchor=6,3
+..8.....
+8888....
+88888888
+8aaa8888
+8888aa88
+888aa8..
+88a88...
+8a88....
+88......
+.8......
+
+frame hit anchor=6,2
+..8.....
+88888888
+88888888
+8aaaaa88
+8888a8..
+888a8...
+88a8....
+8a88....
+88......
+.8......
+
+frame faint anchor=6,5
+.8......
+8888....
+8aa8....
+888a8...
+8888a888
+88aaaa88
+8a888888
+888888..
+888.....
+
+frame alert anchor=6,4
+888.....
+8888....
+8a8888..
+88aa8888
+8888aa88
+888aa888
+8aa88...
+8888....
+.8......
+
+part fish/eyes/boxfish/small/v0
+
+frame rest anchor=0,0
+e
+d
+
+frame approach anchor=0,0
+e
+d
+
+frame windup anchor=0,0
+e
+d
+
+frame strike anchor=0,0
+e
+d
+
+frame recover anchor=0,0
+e
+d
+
+frame hit anchor=0,0
+e
+d
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,0
+e
+d

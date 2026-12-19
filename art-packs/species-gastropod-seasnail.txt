@@ -1,0 +1,368 @@
+# Sea Snail. Creeping foot, banded shell, head, paired tentacles and basal eye.
+palette
+colour 640 514027
+colour 641 76603b
+colour 642 9e8255
+colour 643 c0a36d
+colour 644 34382a
+colour 645 53513a
+colour 646 696747
+colour 647 86815d
+colour 648 8f7753
+colour 649 b09b75
+colour 650 d2c09a
+colour 651 eee1bd
+colour 652 514527
+colour 653 897038
+colour 654 c99e50
+colour 655 eac575
+colour 656 fff1cf
+ramp seasnail 640 641 642 643
+ramp seasnail-accent 644 645 646 647
+ramp seasnail-under 648 649 650 651
+ramp seasnail-iris 652 653 654 655
+
+species seasnail gastropod small legs=0 eyes=1 iris=0 tail=0 head=1 template=gastropod eyeHighlight=656
+
+scaffold gastropod/seasnail/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry back 0 rest 0 0
+entry head 0 rest 0 0
+entry headFeature 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry back 0 approach 0 0
+entry head 0 approach 0 0
+entry headFeature 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry back 0 recover 0 0
+entry head 0 recover 0 0
+entry headFeature 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry back 0 hit 0 0
+entry head 0 hit 0 0
+entry headFeature 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry back 0 faint 0 0
+entry head 0 faint 0 0
+entry headFeature 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry back 0 alert 0 0
+entry head 0 alert 0 0
+entry headFeature 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part gastropod/torso/seasnail/small/v0
+
+frame rest anchor=16,-8 attach=head:21,0,back:14,1
+...........aabbbbbaaaaa
+.....bb44ba9abbbabbbaa.
+...bbaabb99bbccbabbbbb.
+aabbaa99aaabbbabbbbbaa.
+....a99aaa.aaa9abbbba..
+
+frame approach anchor=17,-8 attach=head:24,-1,back:15,1
+............abbaaaabbbbbba
+......bb43bba99bbbaaababbb
+...bbbbaabbbbabccbbbaaabba
+aabbaa9abbbbaaabbba9abbba.
+..a999aaa..aa99a..aabba...
+
+frame recover anchor=13,-8 attach=head:18,0,back:11,1
+.......baabbaaaabbbba..
+....bba43999bcbbbaabb..
+..bbbba999abbba9bbbcba.
+aabbaaa9bbba9abbbaabbba
+...aaa99aaa9abbaaabba..
+
+frame hit anchor=11,-9 attach=head:12,0,back:9,0
+........abbbabbb.
+...abba99babbbba.
+.bbba999abbbabbba
+aaa99aa9aa9abbb..
+
+frame faint anchor=8,-10 attach=head:10,0,back:6,-1
+...aabbaaaa..
+.bb99aabbbba.
+aaa9aa999aaaa
+
+frame alert anchor=16,-8 attach=head:21,-1,back:14,1
+..........aabbbaabbbba
+.....ba43bbaaaabbbabb.
+..bbbaabb999bbccbaabba
+aabbaa99aabbbbaaabba..
+....a99aaa.aa99abbb...
+
+part gastropod/back/seasnail/small/v0
+
+frame rest anchor=12,12
+...........8888........
+.........88bb8877......
+.......aa877bb8887.....
+.....b778b758888ba7....
+....b8877a758bbb8877...
+..ca877bbb76577888b86..
+cb768bba877677bb888776.
+.b76a887877677888877766
+..56877777765bba8877665
+...55888776657888776655
+....558877655788877655.
+.....5776655a88766555..
+......65555a87765559...
+.......555a7766555.....
+.........a66655........
+
+frame approach anchor=11,13
+...........8888........
+.........88bb8877......
+.......aa877bb8887.....
+.....b778b758888ba7....
+....b8877a758bbb8877...
+..ca877bbb76577888b86..
+cb768bba877677bb888776.
+.b76a887877677888877766
+..56877777765bba8877665
+...55888776657888776655
+....558877655788877655.
+.....5776655a88766555..
+......65555a87765559...
+.......555a7766555.....
+.........a66655........
+
+frame recover anchor=12,12
+...........8888........
+.........88bb8877......
+.......aa877bb8887.....
+.....b778b758888ba7....
+....b8877a758bbb8877...
+..ca877bbb76577888b86..
+cb768bba877677bb888776.
+.b76a887877677888877766
+..56877777765bba8877665
+...55888776657888776655
+....558877655788877655.
+.....5776655a88766555..
+......65555a87765559...
+.......555a7766555.....
+.........a66655........
+
+frame hit anchor=12,10
+...........8888.......
+.........88bb8877.....
+.......aa877bb8887....
+.....b778b758888ba7...
+....b8877a758bbb8877..
+..ca877bbb76577888b86.
+cb768bba877677bb888776
+b76a887877677888877766
+.56877777765bba8877665
+..55888776657888776655
+...558877655788877655.
+....5776655a88766555..
+.....65555a87765559...
+......555a7766555.....
+........a66655........
+
+frame faint anchor=8,11
+...........8888.......
+.........88bb8877.....
+.......aa877bb8887....
+.....b778b758888ba7...
+....b8877a758bbb8877..
+..ca877bbb76577888b86.
+cb768bba877677bb888776
+b76a887877677888877766
+.56877777765bba8877665
+..55888776657888776655
+...558877655788877655.
+....5776655a88766555..
+.....65555a87765559...
+......555a7766555.....
+........a66655........
+
+frame alert anchor=12,12
+...........8888........
+.........88bb8877......
+.......aa877bb8887.....
+.....b778b758888ba7....
+....b8877a758bbb8877...
+..ca877bbb76577888b86..
+cb768bba877677bb888776.
+.b76a887877677888877766
+..56877777765bba8877665
+...55888776657888776655
+....558877655788877655.
+.....5776655a88766555..
+......65555a87765559...
+.......555a7766555.....
+.........a66655........
+
+part gastropod/head/seasnail/small/v0
+
+frame rest anchor=0,2 attach=feature:3,-3,eye0:2,1
+..abb
+.bbbc
+abbbc
+abbaa
+.aa9.
+
+frame approach anchor=0,2 attach=feature:3,-2,eye0:2,1
+..abb
+.bbbc
+abb4c
+babba
+.baa9
+
+frame recover anchor=0,2 attach=feature:2,-3,eye0:2,1
+..bbb
+.abbc
+abbbc
+babba
+.aaa.
+
+frame hit anchor=0,2 attach=feature:2,0,eye0:2,1
+..bb
+.bbb
+abba
+.aaa
+
+frame faint anchor=0,2 attach=feature:3,1,eye0:2,2
+..bb.
+.bccb
+abbcb
+abbbc
+.bba.
+
+frame alert anchor=0,3 attach=feature:3,-4,eye0:2,1
+...bc
+..abc
+.bbbc
+ab4bc
+bbbba
+abba9
+
+part gastropod/headFeature/seasnail/small/v0
+
+frame rest anchor=0,2
+.a....
+.a...b
+aa..bb
+a..bb.
+a.bb..
+a.b...
+abb...
+
+frame approach anchor=0,2
+.a....b
+.a..bbb
+aa.bb..
+a.bb...
+a.b....
+abb....
+
+frame recover anchor=0,0
+a....bb
+a...bb.
+a..bb..
+a..b...
+aabb...
+
+frame hit anchor=0,1
+.bb
+abb
+bbb
+
+frame faint anchor=0,1
+.bb
+ab.
+bb.
+bb.
+
+frame alert anchor=0,2
+.a....
+.a....
+aa...b
+a...bb
+a..bb.
+a..b..
+a.bb..
+a.b...
+abb...
+
+part gastropod/eyes/seasnail/small/v0
+
+frame rest anchor=0,0
+ed
+
+frame approach anchor=0,0
+ed
+
+frame recover anchor=0,0
+ed
+
+frame hit anchor=0,0
+d
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,0
+ed
+
+part gastropod/torso/fallback/medium/v0
+frame rest anchor=26,18
+.......................56666667cc2....................
+....................5777777bbbbb7cc25.................
+..................b77777777bbbbb667cc25...............
+.................5777c555888888888822ba25.............
+................566667ca258888aaaaa2222a25............
+...............566aa887ba25888abbbbaa22ba25...........
+.............566aaaa887ba258888bbbb8a887ba25..........
+...........56668aa888887ba258888888888878a656.........
+..........b2558888888887ba258888888aaaaa7ba256........
+.........57ca258887777887ba25888aaabbbaa8b82656.......
+.......a687ba258777777887ba25666abb8bb8887ba2566......
+.....58bbb87ba2577bbb6667ba256666bbb6668878a85666.....
+....58888b87ba25bb6bb6666b62656666666aaaaa7ba2566.....
+..bc255887887ba2bbb6666667ba2566666aaaaaaa7ba25666....
+667ba25777887ba25666aaa677ba25666aaaa666667ba25666....
+.887ba7778887ba256aaaaa777ba25666a888666666b626566....
+..88ba7566667ba25aaa677777ba2566888886667777ba25666...
+....ba2566667ba25a66777777ba2568886666777777ba25666...
+....b25777677ba25667777777ba256866667777aa77ba257666..
+.....25777677ba2577777777b62656666677aaaaa77b777766666
+.....87777777ba2577777777ba255566667a7aa777b727566666c
+......7776777ba2567777777ba255555aaaaa77559277556966c2
+......877677ba25666777557ba25555a7a7775557ba2555aac412
+.......86677ba25555755557ba25555aa777755575ba22ab41323
+........767ba255555555557ba25555777775555553aaab23223.
+.........57ba25555555557ba25555555775555566233ab3222..
+.........ca2555555555557ba255555555555556622344432....
+..........2555555555557ba255555555555556622311d432....
+..........6555555555557ba25555555555555522344ddd32....
+...........65555555557ba2555555555555541234444332.....
+............6655555557ba255555555555512226343322......
+..............555557ba255555555555541222666322255.....
+..............55557ba255555555555c122222222266655.....
+.............99157ba25555555555545566622222222665.....
+...................55555555553555662222333222226......
+.........................1223556662233332233..........
+..........................23336622233322..............
+
+fallback gastropod gastropod/torso/fallback/medium/v0

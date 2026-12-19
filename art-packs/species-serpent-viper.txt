@@ -1,0 +1,274 @@
+palette
+colour 12820 483d2f
+colour 12821 564a38
+colour 12822 61523e
+colour 12823 6a5a43
+colour 12824 706148
+colour 12825 78694e
+colour 12826 817054
+colour 12827 897659
+colour 12828 937e5f
+colour 12829 9b8565
+colour 12830 a38f6d
+colour 12831 b3a07b
+ramp viper 12820 12821 12822 12823
+ramp viper-accent 12824 12825 12826 12827
+ramp viper-under 12828 12829 12830 12831
+
+species viper earth-serpent small legs=0 eyes=1 iris=0 tail=0 head=1 template=serpent eyeHighlight=82
+
+scaffold earth-serpent/viper/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=45,18
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part earth-serpent/torso/viper/small/v0
+
+frame rest anchor=19,0 attach=head:33,8
+..................................
+..................................
+..................................
+..................................
+..................................
+..................................
+..................................
+..................................
+.............bbbbb1b............bb
+..........bb111b11b1bb......bb1b1b
+.bbbbb..bb11baa1aaaa1bbb1bbb11b1a1
+1b.b111b1baaa.......a111b11baaaa..
+......b1a1............aaaaa1......
+
+frame approach anchor=18,0 attach=head:33,6
+..................................
+..................................
+..................................
+..................................
+..................................
+..................................
+...........b1...................bb
+.........bb1bbbb.............b1b1b
+........bb1aa11bbb.........bb1b1a1
+.......b11a..aa1111bb...1bbb1aaa..
+.....b11a.......aab11bbbb111a.....
+.bbbb1b...........aaab11aaa.......
+1b.b1................1aa..........
+
+frame windup anchor=19,4 attach=head:28,0
+............................b
+..........................bb1
+..........................bba
+.........................b2..
+.........................1b..
+.........................a1..
+..........................a..
+..........................a..
+..........................1..
+.........................ba..
+.........bb............bb1...
+........bb1b1b.......bbbba...
+.......b11a1b1b......111.....
+......11a..aaa1bbb1bba.......
+1b..bbba......ab11b1.........
+.bbb11.........1aaaa.........
+...b.........................
+
+frame strike anchor=19,0 attach=head:34,1
+...................................
+..................................b
+................................bb1
+..............................1b1ba
+............................bbb1a1.
+..........................bb11aa...
+.........................b1baa.....
+..........bb1...........11a1.......
+........bb11bbb.......bbba.........
+.......b1baaa11bbb..bb11a..........
+.....b11a1...aab111b1baa...........
+1bbbb1b........1aab1a1.............
+....1.............aa...............
+
+frame recover anchor=19,0 attach=head:33,5
+..................................
+..................................
+..................................
+..................................
+..................................
+...........b1................b1bbb
+..........b1bbbb...........bb1b21b
+........bb1aa11bb.........bb1aaaa1
+........1ba..aa11b......1b11a.....
+.......ba1......a11bb..bb1a.......
+.....b11.........ab11bb1aa........
+1bbbb1b...........aaab1a..........
+...b1................1a...........
+
+frame hit anchor=19,0 attach=head:30,2
+...............................
+..........................bbb..
+.........................b1b1b1
+.......................b11a1a1b
+.......................1ba...aa
+......................baa......
+.....................b1........
+.bbbb..b............bba........
+1b.b1b11bb.........b11.........
+.....1ba1bbb......11a..........
+........a1111bbbbbba...........
+..........aab11b11a............
+............aaa1aa.............
+
+frame faint anchor=19,0 attach=head:31,10
+.................................
+.................................
+.................................
+.................................
+.................................
+...........b1....................
+.........bb1bbb..................
+........bb1aa11bb................
+........11a..aab1b...............
+.......ba......1a11b.......bbb1..
+1b...b11.........ab1bbbb1bbb11bbb
+.bbbb1b...........aa1b11b111aaa11
+...b1...............a1aaaaa....aa
+
+frame alert anchor=19,0 attach=head:31,1
+................................
+...............................b
+..............................11
+.............................bba
+...........................bb2a.
+..........................bb1a..
+..........bb1............b11a...
+........bb11bbb.........11a.....
+.......b1baaa11bb.....bbba......
+.......1a1...aab1b1bbb11a.......
+1b...b1a.......1a1b11baa........
+.bbbb1b..........aaaa1..........
+...b1...........................
+
+part earth-serpent/head/viper/small/v0
+
+frame rest anchor=2,0 attach=eye0:4,1
+..653..
+.873..6
+7826aba
+.9aab..
+
+frame approach anchor=2,0 attach=eye0:4,1
+..653..
+.873..6
+7826aba
+.9aab..
+
+frame windup anchor=2,0 attach=eye0:4,1
+..653..
+.873..6
+7826aba
+.9aab..
+
+frame strike anchor=2,0 attach=eye0:4,1
+..653..
+.873..6
+7826bb.
+.9a..b.
+
+frame recover anchor=2,0 attach=eye0:4,1
+..653..
+.773..6
+7826aba
+.9aab..
+
+frame hit anchor=2,0 attach=eye0:4,1
+..653..
+.773..6
+7826aba
+.9aab..
+
+frame faint anchor=1,0 attach=eye0:4,1
+.762b..
+7872..b
+.9922ba
+
+frame alert anchor=2,0 attach=eye0:4,1
+..653..
+.873..6
+7826aba
+.9aab..
+
+part earth-serpent/eyes/viper/small/v0
+
+frame rest anchor=0,0
+ed
+
+frame approach anchor=0,0
+ed
+
+frame windup anchor=0,0
+ed
+
+frame strike anchor=0,0
+ed
+
+frame recover anchor=0,0
+ed
+
+frame hit anchor=0,0
+ed
+
+frame faint anchor=1,0
+ddd
+
+frame alert anchor=0,0
+ed
+
+part earth-serpent/torso/fallback/small/v0
+frame rest anchor=13,6
+....................434333
+...................43332aa
+...................33a....
+...................333a...
+........4444........333a..
+.....44433333434...4433a..
+33333332222b3333333332a...
+.222aaa.....aabbbbbba.....
+
+fallback earth-serpent earth-serpent/torso/fallback/small/v0

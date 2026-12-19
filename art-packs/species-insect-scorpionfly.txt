@@ -1,0 +1,769 @@
+palette
+colour 581200 975b30
+colour 581201 b17945
+colour 581202 c89358
+colour 581203 e2b06d
+colour 581204 513d35
+colour 581205 684c40
+colour 581206 7d5a49
+colour 581207 946953
+colour 581208 9b826d
+colour 581209 b59a7f
+colour 581210 ccb08f
+colour 581211 e5c8a0
+ramp scorpionfly 581200 581201 581202 581203
+ramp scorpionfly-accent 581204 581205 581206 581207
+ramp scorpionfly-under 581208 581209 581210 581211
+
+species scorpionfly insect small legs=6 eyes=1 iris=0 tail=1
+
+scaffold insect/scorpionfly/small origin=24,16
+
+pose rest
+entry farWings 0 rest 0 0
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry tail 0 rest 0 0
+entry torso 0 rest 0 0
+entry nearWings 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest0 0 0
+
+pose approach
+entry farWings 0 approach 0 0
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry farLimbs 2 approach 0 0
+entry tail 0 approach 0 0
+entry torso 0 approach 0 0
+entry nearWings 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 2 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach0 0 0
+
+pose windup
+entry farWings 0 windup 0 0
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry tail 0 windup 0 0
+entry torso 0 windup 0 0
+entry nearWings 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup0 0 0
+
+pose strike contact=38,27
+entry farWings 0 strike 0 0
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry tail 0 strike 0 0
+entry torso 0 strike 0 0
+entry nearWings 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike0 0 0
+
+pose recover
+entry farWings 0 recover 0 0
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry tail 0 recover 0 0
+entry torso 0 recover 0 0
+entry nearWings 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover0 0 0
+
+pose hit
+entry farWings 0 hit 0 0
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry farLimbs 2 hit 0 0
+entry tail 0 hit 0 0
+entry torso 0 hit 0 0
+entry nearWings 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 2 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit0 0 0
+
+pose faint
+entry farWings 0 faint 0 0
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry tail 0 faint 0 0
+entry torso 0 faint 0 0
+entry nearWings 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 closed 0 0
+
+pose alert
+entry farWings 0 alert 0 0
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry farLimbs 2 alert 0 0
+entry tail 0 alert 0 0
+entry torso 0 alert 0 0
+entry nearWings 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 2 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert0 0 0
+
+part insect/farWings/scorpionfly/small/v0
+frame rest anchor=9,5
+cb55b......
+.cb55cb....
+...bc5cc...
+......c5cb.
+........b9a
+...........
+
+frame approach anchor=9,6
+cb55b......
+.cb55c.....
+...bc5b....
+......cc...
+......c5cb.
+........b9a
+...........
+
+frame windup anchor=9,6
+cb55b......
+.cb55cb....
+...bc5c....
+......cc...
+.......5cb.
+........b9a
+...........
+
+frame strike anchor=9,5
+cb5........
+.cb5b.b....
+...55ccc...
+...bc5c5cb.
+........b9a
+...........
+
+frame recover anchor=9,5
+cb55b......
+.cb55cb....
+...bc5cc...
+......c5cb.
+........b9a
+...........
+
+frame hit anchor=9,6
+cb55b......
+.cb55cb....
+...bc5cc...
+......c5...
+........cb.
+........b9a
+...........
+
+frame faint anchor=9,0
+...........
+........b9a
+......c5cb.
+...bc5cc...
+.cb55cb....
+cb55b......
+
+frame alert anchor=9,6
+cc55b......
+.bb55cb....
+.c.bc5c....
+......cc...
+.......5cb.
+........b9a
+...........
+
+part insect/farLimbs/fore-scorpionfly/small/v0
+frame rest anchor=1,0
+..
+6.
+
+frame approach anchor=0,0
+.6
+
+frame windup anchor=0,0
+...
+..6
+
+frame strike anchor=1,0
+..
+6.
+
+frame recover anchor=1,0
+..
+6.
+
+frame hit anchor=1,0
+..
+6.
+
+frame faint anchor=0,0
+....
+...6
+
+frame alert anchor=0,0
+.6.
+..6
+
+part insect/farLimbs/hind-scorpionfly/small/v0
+frame rest anchor=0,0
+..
+..
+.6
+
+frame approach anchor=2,0
+...
+...
+6..
+
+frame windup anchor=0,0
+..
+..
+.6
+
+frame strike anchor=0,0
+..
+..
+.6
+
+frame recover anchor=0,0
+..
+..
+.6
+
+frame hit anchor=0,0
+..
+..
+.6
+
+frame faint anchor=3,0
+....
+....
+6...
+
+frame alert anchor=3,0
+....
+....
+6...
+
+part insect/farLimbs/mid-scorpionfly/small/v0
+frame rest anchor=0,0
+..
+.6
+
+frame approach anchor=0,0
+..
+.6
+
+frame windup anchor=0,0
+..
+.6
+
+frame strike anchor=0,0
+..
+.6
+
+frame recover anchor=0,0
+..
+.6
+
+frame hit anchor=0,0
+..
+.6
+
+frame faint anchor=0,0
+.
+
+frame alert anchor=0,0
+..
+.6
+
+part insect/tail/scorpionfly/small/v0
+frame rest anchor=5,5
+..44..
+.42...
+32....
+23....
+.2334.
+..3222
+
+frame approach anchor=5,5
+..44..
+.42...
+.2....
+33....
+22334.
+..3222
+
+frame windup anchor=5,5
+..44..
+.42...
+32....
+23....
+.2334.
+..3222
+
+frame strike anchor=5,5
+..44..
+.42...
+32....
+23....
+.2334.
+..3222
+
+frame recover anchor=5,5
+..44..
+.42...
+32....
+23....
+.2334.
+..3222
+
+frame hit anchor=5,5
+..44..
+.42...
+32....
+23....
+.2334.
+..3222
+
+frame faint anchor=5,0
+..3222
+.2334.
+23....
+32....
+.42...
+..44..
+
+frame alert anchor=5,4
+..44..
+.42...
+32....
+23....
+.23342
+..322.
+
+part insect/torso/scorpionfly/small/v0
+frame rest anchor=6,0 attach=tail:1,8,wing:8,7,head:9,7,far0:10,8,far1:3,8,far2:6,8,near0:10,8,near1:3,8,near2:6,8
+...........
+...........
+...........
+...........
+...........
+...........
+...3333433.
+..334322233
+3332222111.
+.22111.....
+
+frame approach anchor=5,0 attach=tail:1,8,wing:8,7,head:10,7,far0:10,8,far1:3,8,far2:6,8,near0:10,8,near1:3,8,near2:6,8
+...........
+...........
+...........
+...........
+...........
+...........
+...3333443.
+..334322233
+3332222111.
+.22111.....
+
+frame windup anchor=7,0 attach=tail:1,8,wing:8,6,head:8,6,far0:10,7,far1:3,7,far2:6,7,near0:10,7,near1:3,7,near2:6,7
+...........
+...........
+...........
+...........
+...........
+...3333343.
+..334322233
+..32222112.
+332111.....
+.2.........
+
+frame strike anchor=4,0 attach=tail:1,7,wing:8,7,head:10,7,far0:10,8,far1:3,8,far2:6,8,near0:10,8,near1:3,8,near2:6,8
+...........
+...........
+...........
+...........
+...........
+...........
+...3333443.
+33334322233
+.232222111.
+..2111.....
+
+frame recover anchor=6,0 attach=tail:1,8,wing:8,7,head:9,7,far0:10,8,far1:3,8,far2:6,8,near0:10,8,near1:3,8,near2:6,8
+...........
+...........
+...........
+...........
+...........
+...........
+...3333433.
+..334322233
+3332222111.
+.22111.....
+
+frame hit anchor=7,0 attach=tail:1,8,wing:8,6,head:8,6,far0:10,7,far1:3,7,far2:6,7,near0:10,7,near1:3,7,near2:6,7
+...........
+...........
+...........
+...........
+...........
+...3333343.
+...34322233
+..32222112.
+333111.....
+.22........
+
+frame faint anchor=6,0 attach=tail:1,5,wing:8,6,head:9,6,far0:10,5,far1:3,5,far2:6,5,near0:10,5,near1:3,5,near2:6,5
+...........
+...........
+...........
+...........
+.22111.....
+3332222111.
+..334322233
+...3333433.
+
+frame alert anchor=6,0 attach=tail:1,7,wing:8,6,head:9,5,far0:10,7,far1:3,7,far2:6,7,near0:10,7,near1:3,7,near2:6,7
+...........
+...........
+...........
+...........
+...........
+...3333443.
+..334322233
+.332222111.
+322111.....
+
+part insect/nearWings/scorpionfly/small/v0
+frame rest anchor=10,2
+....b5cb...
+...bc5bcb..
+.cb55bc65b.
+9cb55b95...
+
+frame approach anchor=10,2
+....b5cb...
+...bc5bcb..
+.cb55bc65b.
+9cb55b95...
+
+frame windup anchor=10,2
+....b5cb...
+...bc5bcb..
+.cb55bc65b.
+9cb55b95...
+
+frame strike anchor=10,2
+.......b...
+...bb5ccb..
+.c.5c5b65b.
+9cb.5bc5...
+
+frame recover anchor=10,2
+....b5cb...
+...bc5bcb..
+.cb55bc65b.
+9cb55b95...
+
+frame hit anchor=10,3
+.....5.....
+....b5cb...
+...bcbbcb..
+.cb55bc65b.
+9cb55.95...
+
+frame faint anchor=10,1
+9cb55b955..
+.cb5.bc65b.
+...bc......
+....b5cb...
+
+frame alert anchor=10,3
+....b......
+...bc5cb...
+...555bcb..
+.cb55bc65b.
+9cb..b95...
+
+part insect/nearLimbs/fore-scorpionfly/small/v0
+frame rest anchor=0,0
+3....
+33...
+.333.
+...33
+
+frame approach anchor=0,0
+3.....
+33....
+.3333.
+....33
+
+frame windup anchor=0,0
+3...
+33.3
+.333
+
+frame strike anchor=0,0
+33.....
+.33....
+...33..
+....333
+
+frame recover anchor=0,0
+3.....
+33....
+.3333.
+....33
+
+frame hit anchor=0,0
+..3.
+..33
+
+frame faint anchor=0,3
+...33
+.333.
+33...
+3....
+
+frame alert anchor=0,0
+3.....
+33..3.
+.33333
+
+part insect/nearLimbs/hind-scorpionfly/small/v0
+frame rest anchor=4,0
+...33
+...3.
+.333.
+33...
+
+frame approach anchor=5,0
+....33
+..333.
+333...
+
+frame windup anchor=3,0
+..33
+..3.
+..3.
+33..
+3...
+
+frame strike anchor=5,0
+....33
+.3333.
+33..3.
+
+frame recover anchor=4,0
+...33
+...3.
+.333.
+33...
+
+frame hit anchor=3,0
+...3
+..3.
+..3.
+333.
+3...
+
+frame faint anchor=3,3
+3...
+333.
+..3.
+..33
+
+frame alert anchor=5,0
+....33
+....3.
+...33.
+.33...
+33....
+
+part insect/nearLimbs/mid-scorpionfly/small/v0
+frame rest anchor=1,0
+.3.
+33.
+333
+..3
+
+frame approach anchor=1,0
+.3..
+33..
+333.
+..33
+
+frame windup anchor=1,0
+.3
+33
+33
+.3
+
+frame strike anchor=1,0
+.3.
+33.
+333
+..3
+
+frame recover anchor=1,0
+.3
+33
+33
+.3
+
+frame hit anchor=1,0
+.3..
+33..
+333.
+..33
+
+frame faint anchor=1,3
+.3
+33
+33
+.3
+
+frame alert anchor=1,0
+.3.
+33.
+333
+..3
+
+part insect/head/scorpionfly/small/v0
+frame rest anchor=0,5 attach=eye0:2,4
+.....3
+....33
+...33.
+.433..
+33332.
+.322..
+..22..
+...2..
+
+frame approach anchor=0,5 attach=eye0:2,4
+.....3
+....33
+...33.
+.433..
+33332.
+.322..
+..22..
+...2..
+
+frame windup anchor=0,6 attach=eye0:2,5
+.....3
+....33
+....3.
+...33.
+.433..
+33332.
+.322..
+..22..
+...2..
+
+frame strike anchor=0,4 attach=eye0:2,3
+.....3
+....33
+.4333.
+3333..
+.3232.
+..22..
+...2..
+...2..
+
+frame recover anchor=0,5 attach=eye0:2,4
+.....3
+....33
+...33.
+.433..
+33332.
+.322..
+..22..
+...2..
+
+frame hit anchor=0,6 attach=eye0:2,5
+.....3
+....33
+...33.
+...3..
+.4332.
+3333..
+.322..
+..22..
+...2..
+
+frame faint anchor=0,2 attach=eye0:2,3
+...2..
+..22..
+.666..
+66662.
+.666..
+...33.
+....33
+.....3
+
+frame alert anchor=0,6 attach=eye0:2,5
+.....3
+....33
+....3.
+...33.
+.433..
+33332.
+.322..
+..22..
+...2..
+
+part insect/eyes/scorpionfly/small/v0
+frame rest0 anchor=0,0
+d
+
+frame approach0 anchor=0,0
+d
+
+frame windup0 anchor=0,0
+d
+
+frame strike0 anchor=0,0
+d
+
+frame recover0 anchor=0,0
+d
+
+frame hit0 anchor=0,0
+d
+
+frame closed anchor=1,0
+ee
+
+frame alert0 anchor=0,0
+d

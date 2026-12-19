@@ -1,0 +1,638 @@
+palette
+colour 515064 553822
+colour 515065 6c4f33
+colour 515066 855232
+colour 515067 82603e
+colour 515068 98613b
+colour 515069 946c4a
+colour 515070 ac7246
+colour 515071 b07950
+colour 515072 ac875f
+colour 515073 c6895a
+colour 515074 c4986c
+colour 515075 d4ac83
+ramp toad 515064 515065 515066 515067
+ramp toad-accent 515068 515069 515070 515071
+ramp toad-under 515072 515073 515074 515075
+
+species toad quadruped small legs=4 eyes=1 iris=0 tail=0
+
+scaffold quadruped/toad/small origin=24,16
+
+pose rest
+entry farLimbs 1 rest 0 0
+entry farLimbs 0 rest 0 0
+entry torso 0 rest -4 1
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 1 approach 0 0
+entry farLimbs 0 approach 0 0
+entry torso 0 approach -3 1
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 1 windup 0 0
+entry farLimbs 0 windup 0 0
+entry torso 0 windup -4 3
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=40,12
+entry farLimbs 1 strike 0 0
+entry farLimbs 0 strike 0 0
+entry torso 0 strike -2 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 1 recover 0 0
+entry farLimbs 0 recover 0 0
+entry torso 0 recover -3 3
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 1 hit 0 0
+entry farLimbs 0 hit 0 0
+entry torso 0 hit -5 2
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 1 faint 0 0
+entry farLimbs 0 faint 0 0
+entry torso 0 faint -4 5
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 1 alert 0 0
+entry farLimbs 0 alert 0 0
+entry torso 0 alert -4 1
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part quadruped/farLimbs/hind-toad/small/v0
+
+frame rest anchor=2,1
+.544...
+4434...
+.344...
+..455..
+...5544
+.....5.
+
+frame approach anchor=2,1
+.544...
+4434...
+.344...
+..455..
+...5544
+.....5.
+
+frame windup anchor=2,1
+.544...
+4434...
+.344...
+..455..
+...5544
+.....5.
+
+frame strike anchor=2,1
+.544...
+4434...
+.344...
+..455..
+...5544
+.....5.
+
+frame recover anchor=2,1
+.544...
+4434...
+.344...
+..455..
+...5544
+.....5.
+
+frame hit anchor=2,1
+.544...
+4434...
+.344...
+..455..
+...5544
+.....5.
+
+frame faint anchor=3,2
+.544...
+4434...
+.344...
+..455..
+...5544
+.....5.
+
+frame alert anchor=2,1
+.544...
+4434...
+.344...
+..455..
+...5544
+.....5.
+
+part quadruped/farLimbs/fore-toad/small/v0
+
+frame rest anchor=0,0
+.54....
+.43....
+..44...
+..345..
+...555.
+....555
+
+frame approach anchor=0,0
+54....
+43....
+.44...
+.345..
+..555.
+...555
+
+frame windup anchor=0,0
+54....
+43....
+.44...
+.345..
+..555.
+...555
+
+frame strike anchor=0,1
+.54....
+.43....
+..44...
+..345..
+...555.
+....555
+
+frame recover anchor=0,0
+54....
+43....
+.44...
+.345..
+..555.
+...555
+
+frame hit anchor=0,0
+.54....
+.43....
+..44...
+..345..
+...555.
+....555
+
+frame faint anchor=0,0
+..54....
+..43....
+...44...
+...345..
+....555.
+.....555
+
+frame alert anchor=0,0
+.54....
+.43....
+..44...
+..345..
+...555.
+....555
+
+part quadruped/torso/toad/small/v0
+
+frame rest anchor=9,6 attach=head:15,4,near1:5,9,near0:15,8,far1:9,11,far0:17,7
+.........8558.....
+......877556577...
+....665548755446..
+...88533453388445.
+..773366655333445.
+.55337753665643346
+.43884553887544445
+.43884553887544445
+443554433554333399
+433454333433324999
+.2333444333324999.
+..22334444424999..
+....2222342999....
+
+frame approach anchor=9,6 attach=head:15,4,near1:4,8,near0:16,8,far1:9,11,far0:18,6
+.........88568.....
+......8776565577...
+....6655488755446..
+...885334553388445.
+..7733666556333445.
+.553377533666543346
+.438845533887644445
+4435544335554333499
+4334543334433323999
+.23334443333324999.
+..223344444424999..
+....22223442999....
+
+frame windup anchor=9,5 attach=head:15,4,near1:5,7,near0:15,8,far1:9,8,far0:18,6
+.........88568.....
+......8776565577...
+....6655488755446..
+...885334553388445.
+..7733666555333445.
+.553377533665643346
+4435544335554333499
+4334543334433323999
+.23334443333324999.
+..223344444424999..
+....22223442999....
+
+frame strike anchor=10,6 attach=head:16,4,near1:4,8,near0:16,7,far1:7,9,far0:19,5
+.........888568.....
+......87766555577...
+....66554888765446..
+...8853345553388445.
+..77336665555333445.
+.5533775333665543346
+.4388455333887544445
+44355443355554333399
+43345433344433324999
+.233344433333324999.
+..2233444444424999..
+....222234442999....
+
+frame recover anchor=9,6 attach=head:14,4,near1:4,8,near0:14,8,far1:8,9,far0:17,6
+.........8568.....
+......877565577...
+....665548755446..
+...88533453388445.
+..773366656333445.
+.55337753666543346
+.43884553887644445
+443554433554333499
+433454333433323999
+.2333444333324999.
+..22334444424999..
+....2222342999....
+
+frame hit anchor=9,6 attach=head:15,3,near1:5,9,near0:14,8,far1:10,10,far0:17,5
+.........8558.....
+......877556577...
+....665548756446..
+...88533453388445.
+..773366655333445.
+.55337753665543346
+.43884553887544345
+.43884553887544435
+443554433554333499
+433454333433324999
+.2333444333324999.
+..22334444424999..
+....2222342999....
+
+frame faint anchor=9,5 attach=head:16,6,near1:5,6,near0:15,8,far1:2,7,far0:18,6
+.........88558.....
+......8776555577...
+...885334553388445.
+..7733666555333445.
+.553377533665543346
+.438845533887644445
+4435544335553333499
+.23334443333324999.
+..223344444424999..
+....2222344299a....
+
+frame alert anchor=9,6 attach=head:16,3,near1:5,9,near0:16,8,far1:9,11,far0:18,6
+.........88558.....
+......8776556577...
+....6655488756446..
+...885334553388445.
+..7733666555333445.
+.553377533665543346
+.438845533887544345
+.438845533887544435
+4435544335554333499
+4334543334433324999
+.23334443333324999.
+..223344444424999..
+....22223442999....
+
+part quadruped/nearLimbs/hind-toad/small/v0
+
+frame rest anchor=4,3
+..88554...
+.7734555..
+664334554.
+447aa3345.
+488554344.
+.222444...
+344455....
+44558889..
+..55555999
+......8999
+
+frame approach anchor=6,2
+...88554....
+.777345555..
+66643345554.
+4447aa33445.
+48885543444.
+.2222444....
+3444455.....
+4445588899..
+...555559999
+.......89999
+
+frame windup anchor=5,3
+..885554...
+.77344555..
+447aaa3345.
+4885554344.
+344433444..
+.2224444...
+3444555....
+..555555999
+.......8999
+
+frame strike anchor=6,2
+..885554...
+.77344555..
+447aaa3345.
+4885554344.
+344433444..
+.2224444...
+3444555....
+..555555999
+.......8999
+
+frame recover anchor=4,3
+..88554...
+.7734555..
+447aa3345.
+488554344.
+34443444..
+.222444...
+344455....
+..55555999
+......8999
+
+frame hit anchor=4,3
+..88554...
+.7734555..
+447aa3345.
+488554344.
+34443444..
+.222444...
+344455....
+..55555999
+......8999
+
+frame faint anchor=4,3
+..88554...
+664334554.
+447aa3345.
+488554344.
+.222444...
+344455....
+44558889..
+......8999
+
+frame alert anchor=4,3
+..88554...
+.7734555..
+664334554.
+447aa3345.
+488554344.
+.222444...
+344455....
+44558889..
+..55555999
+......8999
+
+part quadruped/nearLimbs/fore-toad/small/v0
+
+frame rest anchor=2,2
+885.....
+7754....
+.543....
+.455....
+.345....
+.345....
+.344....
+..455...
+...5888.
+....5999
+
+frame approach anchor=2,2
+8885......
+77754.....
+.5543.....
+.4455.....
+.3345.....
+.3344.....
+...455....
+....58888.
+.....59999
+
+frame windup anchor=2,2
+885......
+77544....
+.4555....
+.3455....
+.3444....
+...55888.
+.....5999
+
+frame strike anchor=2,2
+8885......
+77754.....
+.5543.....
+.4455.....
+.3345.....
+.3344.....
+...455....
+....58888.
+.....59999
+
+frame recover anchor=1,2
+885....
+775....
+.54....
+.45....
+.34....
+..45...
+...888.
+...5999
+
+frame hit anchor=1,3
+885....
+775....
+.54....
+.45....
+.34....
+.34....
+.34....
+..45...
+...888.
+...5999
+
+frame faint anchor=2,1
+7754...
+.455...
+.344...
+...5888
+
+frame alert anchor=2,3
+885.....
+7754....
+.543....
+.543....
+.455....
+.345....
+.344....
+..455...
+..455...
+...5888.
+....5999
+
+part quadruped/head/toad/small/v0
+
+frame rest anchor=3,5 attach=eye0:8,2
+.....7755....
+.887789a85...
+7aa88755557..
+588544657758.
+3522267755577
+3522267755577
+.35225554111.
+..33559bbb9..
+...499bb9....
+....a99......
+
+frame approach anchor=3,5 attach=eye0:8,2
+.....7755....
+.787789a85...
+7aa88755557..
+688544657758.
+3522267755577
+3522267755577
+.35225554111.
+..33559bbb9..
+...499bb9....
+....a99......
+
+frame windup anchor=3,5 attach=eye0:8,2
+.....7755....
+.787789a85...
+7aa88755557..
+688544657758.
+3522267755577
+.35225554111.
+..33559bbb9..
+...499bb9....
+....a99......
+
+frame strike anchor=2,6 attach=eye0:8,2
+.....7755....
+.887789a85...
+7aa88755557..
+588544657758.
+3522267755577
+3522267755577
+.45225554111.
+..33559bbb9..
+...499bb9....
+....a99......
+
+frame recover anchor=3,5 attach=eye0:8,2
+.....7755....
+.787789a85...
+7aa88755557..
+688544657758.
+3522267755577
+3522267755577
+.35225554111.
+..33559bbb9..
+...499bb9....
+....a99......
+
+frame hit anchor=3,7 attach=eye0:6,2
+.....755....
+.88778a85...
+7aa8875557..
+7aa8875557..
+58854457758.
+352226755577
+.3522554111.
+..3355bbb9..
+..3355bbb9..
+...499b9....
+....a9......
+
+frame faint anchor=3,2 attach=eye0:6,2
+.....755....
+.78778a85...
+68854457758.
+352226755577
+.3522554111.
+...499b9....
+....99......
+
+frame alert anchor=3,7 attach=eye0:7,2
+.....755....
+.88778a85...
+7aa8875557..
+7aa8875557..
+58854457758.
+352226755577
+.3522554111.
+..3355bbb9..
+..3355bbb9..
+...499b9....
+....a9......
+
+part quadruped/eyes/toad/small/v0
+
+frame rest anchor=1,0
+edd
+
+frame approach anchor=1,0
+edd
+
+frame windup anchor=1,0
+edd
+
+frame strike anchor=1,0
+edd
+
+frame recover anchor=1,0
+edd
+
+frame hit anchor=0,0
+dd
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=1,0
+edd

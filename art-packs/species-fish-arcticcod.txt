@@ -1,0 +1,352 @@
+palette
+colour 10016 4f4c41
+colour 10017 5f5c52
+colour 10018 6a6050
+colour 10019 736c5f
+colour 10020 83745f
+colour 10021 877d6d
+colour 10022 918877
+colour 10023 9a9586
+colour 10024 a59a85
+colour 10025 b1a998
+colour 10026 c0bbab
+colour 10027 d1cdc4
+ramp arcticcod 10016 10017 10018 10019
+ramp arcticcod-accent 10020 10021 10022 10023
+ramp arcticcod-under 10024 10025 10026 10027
+
+species arcticcod fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/arcticcod/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=41,16
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/arcticcod/small/v0
+
+frame rest anchor=10,4 attach=head:16,3,tail:0,5
+................6..
+..........66...686.
+.....44..9966.68646
+....444444777777777
+7777777555884488337
+4444aaaaaaaaaaaaaa7
+....5555444ccccc44.
+.....5.....747...6.
+...........7.....6.
+
+frame approach anchor=9,4 attach=head:16,3,tail:0,5
+................6..
+..........66...6866
+.....44..9966.68647
+....444444777777777
+7777777555884488337
+4444aaaaaaaaaaaaaa.
+....5555444ccccc44.
+.....5.....747...6.
+...........7.......
+
+frame windup anchor=10,4 attach=head:16,3,tail:0,4
+................66.
+................846
+...........6...6677
+7....4....666.68737
+47..444..99777773a7
+.477774444784488a4.
+..44aa75558aaaaa46.
+....55aaaaaccccc.6.
+.....555444747.....
+...........7.......
+
+frame strike anchor=10,3 attach=head:17,3,tail:0,3
+.................6..
+......4....66...686.
+7...444.499966.68646
+47777474544777777777
+.444a7a5a55884488337
+....5a5a4aaaaaaaaaa7
+.....5.5.444ccccc44.
+.....5......747...6.
+............7.....6.
+
+frame recover anchor=8,4 attach=head:15,3,tail:0,4
+...............6..
+.........66...686.
+.....44..966..8646
+7...44444777767777
+477777755884478337
+.444aaaaaaaaa8aaa7
+....555544cccac44.
+.....5....747c..6.
+..........7.....6.
+
+frame hit anchor=10,5 attach=head:16,3,tail:0,7
+................6..
+..........66...686.
+......4..9966.68646
+.....44444777777777
+....447555884488337
+...777aaaaaaaaaaaa7
+7774aa55444ccccc444
+444.55.....747...6.
+.....5.....7.....6.
+
+frame faint anchor=10,2 attach=head:16,5,tail:0,5
+............47...6.
+...........7cccc.66
+.....5..4447aaaa444
+....5555aaac4488aa7
+4444aaaa558a7777337
+7777777544786.68777
+....4444.997...664.
+.....44...66....86.
+...........6....6..
+
+frame alert anchor=10,5 attach=head:16,3,tail:0,7
+................96.
+...........6...6846
+..........666.68677
+.....44..9977777737
+....4444447844883a7
+...77775558aaaaaa4.
+7774aaaaaaaccccc46.
+444.5555444747.....
+.....5.....7.......
+
+part fish/head/arcticcod/small/v0
+
+frame rest anchor=0,0 attach=eye0:5,0
+777448444
+337778aa4
+aa7aaa47.
+4444..7..
+.66...7..
+.6.......
+
+frame approach anchor=0,2 attach=eye0:5,1
+..6......
+..7448444
+777778aa4
+337aaa47.
+aa44..7..
+446...7..
+.6.......
+.6.......
+
+frame windup anchor=1,3 attach=eye0:6,2
+.66.......
+.846...444
+.677448aa4
+.73777847.
+.3a7aaa7..
+8a444..7..
+a466......
+c.6.......
+
+frame strike anchor=0,0 attach=eye0:5,0
+777448444
+337778aa.
+aa7aaa47a
+4444..7..
+.66...7..
+.6.......
+
+frame recover anchor=1,3 attach=eye0:6,3
+.6........
+686.......
+8646....44
+.7774484a4
+.337778a7.
+.aa7aaa4..
+.4444..7..
+..66...7..
+..6.......
+
+frame hit anchor=0,0 attach=eye0:5,1
+7774.....
+337748444
+aa7a78aa4
+4444aa47.
+.66...7..
+.6....7..
+
+frame faint anchor=0,5 attach=eye0:4,3
+.6.......
+.664..7..
+.44aaa7..
+.a77cc474
+33744baa4
+777...44.
+646......
+86.......
+6........
+
+frame alert anchor=0,3 attach=eye0:5,2
+.6.......
+.46...444
+.77448aa4
+73777847.
+3a7aaa7..
+a444..7..
+467......
+
+part fish/tail/arcticcod/small/v0
+
+frame rest anchor=6,4
+444.....
+.644....
+.46644..
+..446477
+..447444
+.477....
+474.....
+4.......
+
+frame approach anchor=6,3
+..4.....
+4444....
+.6664477
+.4446444
+..4474..
+..77....
+.44.....
+47......
+4.......
+
+frame windup anchor=6,5
+44......
+.64.....
+.44.....
+..64....
+..46447.
+.4446447
+477474.4
+4.47....
+
+frame strike anchor=6,5
+444.....
+.64.....
+.464....
+..4644..
+..44647.
+.4747447
+4747...4
+4.......
+
+frame recover anchor=6,4
+444.....
+.644....
+.46644..
+..44647.
+..447447
+.477...4
+474.....
+4.......
+
+frame hit anchor=6,4
+444.....
+.644....
+.46644..
+..446477
+..447444
+.477....
+474.....
+4.......
+
+frame faint anchor=6,5
+4.......
+474.....
+.477....
+..447...
+..446444
+.4664477
+.644.4..
+444.....
+
+frame alert anchor=6,4
+444.....
+.644....
+.46644..
+..446477
+..447444
+.477....
+474.....
+4.......
+
+part fish/eyes/arcticcod/small/v0
+
+frame rest anchor=0,0
+e
+d
+
+frame approach anchor=0,0
+e
+d
+
+frame windup anchor=0,0
+e
+d
+
+frame strike anchor=0,0
+e
+d
+
+frame recover anchor=0,0
+e
+d
+
+frame hit anchor=0,0
+e
+d
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,0
+e
+d

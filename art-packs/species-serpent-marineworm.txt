@@ -1,0 +1,265 @@
+palette
+colour 585032 4d4236
+colour 585033 806446
+colour 585034 a4835e
+colour 585035 c29e7f
+colour 585036 7e563f
+colour 585037 ab724b
+colour 585038 d59a7a
+colour 585039 eaba96
+colour 585040 525f4e
+colour 585041 7a826a
+colour 585042 a2ac93
+colour 585043 bec8a9
+ramp marineworm 585032 585033 585034 585035
+ramp marineworm-accent 585036 585037 585038 585039
+ramp marineworm-under 585040 585041 585042 585043
+
+species marineworm serpent small legs=0 eyes=2 iris=0 tail=0 head=1 eyeHighlight=82
+
+scaffold serpent/marineworm/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+entry eyes 1 near-rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+entry eyes 1 near-approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+entry eyes 1 near-windup 0 0
+
+pose strike contact=40,20
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+entry eyes 1 near-strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+entry eyes 1 near-recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+entry eyes 1 near-hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+entry eyes 1 near-faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+entry eyes 1 near-alert 0 0
+
+part serpent/torso/marineworm/small/v0
+
+frame rest anchor=12,0 attach=head:18,6
+...................
+...................
+...................
+...................
+...................
+...................
+..7447774......7733
+3332233324777443333
+....c...c233322.c..
+........c...c......
+
+frame approach anchor=11,0 attach=head:17,7
+..................
+..................
+..................
+..................
+..................
+..................
+.....7774477......
+..7443332233744733
+3332c...c...322333
+............c...3.
+
+frame windup anchor=12,0 attach=head:13,7
+..............
+..............
+..............
+..............
+.....7774.....
+....433324....
+3374c...c277..
+..32....c.3333
+............33
+............3.
+
+frame strike anchor=10,0 attach=head:20,4
+.....................
+.....................
+.....................
+.....................
+.................7433
+.............44773233
+......7744777223c...3
+337447332233c........
+..3223..c............
+....c................
+
+frame recover anchor=11,0 attach=head:17,7
+..................
+..................
+..................
+..................
+..................
+..................
+..7447774477......
+333223332233744733
+....c...c...322333
+............c...3.
+
+frame hit anchor=12,0 attach=head:14,4
+...............
+...............
+...............
+...............
+.............33
+33..........733
+.7744.....77c..
+..3227774433...
+....c33322.....
+....c...c......
+
+frame faint anchor=13,0 attach=head:16,6
+.................
+.................
+.................
+.................
+.................
+.................
+..744777447774433
+33322333223332233
+....c...c...c...3
+................3
+
+frame alert anchor=11,0 attach=head:16,6
+.................
+.................
+.................
+.................
+.................
+.................
+...............33
+33744777447..4433
+..3223332237722..
+....c...c..3c....
+
+part serpent/head/marineworm/small/v0
+
+frame rest anchor=0,1 attach=eye0:3,1,eye1:4,2
+....8.
+334448
+33434.
+
+frame approach anchor=0,1 attach=eye0:3,1,eye1:4,2
+....8.
+334448
+33434.
+
+frame windup anchor=0,2 attach=eye0:3,1,eye1:4,2
+....8.
+.34448
+33434.
+3.....
+
+frame strike anchor=0,1 attach=eye0:3,1,eye1:4,2
+....88
+33444.
+334348
+3.....
+
+frame recover anchor=0,2 attach=eye0:3,1,eye1:4,2
+....8.
+.34448
+33434.
+3.....
+
+frame hit anchor=0,1 attach=eye0:3,1,eye1:4,2
+....8.
+334448
+33434.
+
+frame faint anchor=0,0 attach=eye0:3,1,eye1:5,1
+3..33..
+3334347
+332322.
+3......
+
+frame alert anchor=0,2 attach=eye0:3,1,eye1:4,2
+....8.
+.34448
+33434.
+3.....
+
+part serpent/eyes/marineworm/small/v0
+
+frame rest anchor=0,0
+d
+
+frame near-rest anchor=0,0
+d
+
+frame approach anchor=0,0
+d
+
+frame near-approach anchor=0,0
+d
+
+frame windup anchor=0,0
+d
+
+frame near-windup anchor=0,0
+d
+
+frame strike anchor=0,0
+d
+
+frame near-strike anchor=0,0
+d
+
+frame recover anchor=0,0
+d
+
+frame near-recover anchor=0,0
+d
+
+frame hit anchor=0,0
+d
+
+frame near-hit anchor=0,0
+d
+
+frame faint anchor=0,1
+88
+d.
+
+frame near-faint anchor=0,1
+88
+d.
+
+frame alert anchor=0,0
+d
+
+frame near-alert anchor=0,0
+d

@@ -1,0 +1,250 @@
+palette
+colour 585048 6e3828
+colour 585049 995632
+colour 585050 b97e49
+colour 585051 e0b06d
+colour 585052 5d2a23
+colour 585053 803b29
+colour 585054 a85637
+colour 585055 cb7549
+colour 585056 9d6942
+colour 585057 c18e55
+colour 585058 e2b773
+colour 585059 f6d694
+ramp scaleworm 585048 585049 585050 585051
+ramp scaleworm-accent 585052 585053 585054 585055
+ramp scaleworm-under 585056 585057 585058 585059
+
+species scaleworm serpent small legs=0 eyes=1 iris=0 tail=0 head=1 eyeHighlight=82
+
+scaffold serpent/scaleworm/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=36,21
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part serpent/torso/scaleworm/small/v0
+
+frame rest anchor=9,0 attach=head:14,10
+...............
+...............
+...............
+...............
+...............
+...............
+...............
+.cc88848.......
+cc.4342488488..
+...3.3334424433
+...b.cbb7333333
+........acbbb3.
+
+frame approach anchor=8,0 attach=head:14,9
+...............
+...............
+...............
+...............
+...............
+...............
+...............
+.cc8884888.....
+cc.434244448833
+...3.3337324433
+...b.cbbaa3333.
+.........cbbb..
+
+frame windup anchor=10,0 attach=head:11,10
+............
+............
+............
+............
+............
+............
+....88......
+..8844488...
+.c343324483.
+cc.3..333433
+...b.cbba333
+.........c33
+
+frame strike anchor=8,0 attach=head:16,7
+.................
+.................
+.................
+.................
+.................
+.................
+...............33
+.....848884888433
+ccc8842444244423.
+...4333377333333.
+...3.cbbacbbbcb..
+...b.............
+
+frame recover anchor=9,0 attach=head:13,9
+..............
+..............
+..............
+..............
+..............
+..............
+..88884.......
+cc34442888....
+...33334444833
+...b.cb3332433
+.......baa3333
+.........cbb..
+
+frame hit anchor=10,0 attach=head:11,5
+............
+............
+............
+............
+..........33
+.........833
+......488433
+cc..88244c3.
+.c8844333b..
+.c343cbba...
+...3........
+...b........
+
+frame faint anchor=10,0 attach=head:14,8
+...............
+...............
+...............
+...............
+...............
+...............
+...............
+.....8488848833
+ccc884244424433
+...43333733333.
+...3.cbbacbbb..
+...b...........
+
+frame alert anchor=9,0 attach=head:13,8
+..............
+..............
+..............
+..............
+..............
+..............
+..............
+............33
+cc888848884833
+.c344424442433
+...333333333..
+...b.cbbacbb..
+
+part serpent/head/scaleworm/small/v0
+
+frame rest anchor=1,2 attach=eye0:2,1
+...37
+3332.
+333..
+3....
+
+frame approach anchor=1,1 attach=eye0:2,0
+333..
+33337
+3..2.
+
+frame windup anchor=1,2 attach=eye0:2,1
+3....
+33337
+3332.
+33...
+
+frame strike anchor=1,2 attach=eye0:2,1
+...37
+3332.
+333..
+3....
+3....
+
+frame recover anchor=1,1 attach=eye0:2,0
+33337
+3332.
+33...
+
+frame hit anchor=1,2 attach=eye0:2,0
+..337
+3332.
+33...
+33...
+3....
+
+frame faint anchor=1,1 attach=eye0:2,0
+333..
+33337
+3..2.
+
+frame alert anchor=1,3 attach=eye0:2,2
+....7
+...37
+3332.
+333..
+33...
+
+part serpent/eyes/scaleworm/small/v0
+
+frame rest anchor=0,0
+d
+
+frame approach anchor=0,0
+d
+
+frame windup anchor=0,0
+d
+
+frame strike anchor=0,0
+d
+
+frame recover anchor=0,0
+d
+
+frame hit anchor=0,0
+d
+
+frame faint anchor=1,0
+ee
+
+frame alert anchor=0,0
+d

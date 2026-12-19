@@ -1,0 +1,646 @@
+palette
+colour 12128 3d3323
+colour 12129 5c4935
+colour 12130 6c5943
+colour 12131 806246
+colour 12132 846d52
+colour 12133 8c785d
+colour 12134 998564
+colour 12135 a58966
+colour 12136 ad9875
+colour 12137 bda47a
+colour 12138 c9b188
+colour 12139 dac396
+ramp sugarglider 12128 12129 12130 12131
+ramp sugarglider-accent 12132 12133 12134 12135
+ramp sugarglider-under 12136 12137 12138 12139
+
+species sugarglider quadruped small legs=4 eyes=1 iris=0 tail=1
+
+scaffold quadruped/sugarglider/small origin=24,16
+
+pose rest
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry tail 0 rest 0 0
+entry torso 0 rest 3 7
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry tail 0 approach 0 0
+entry torso 0 approach 4 6
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry tail 0 windup 0 0
+entry torso 0 windup 2 8
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=46,18
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry tail 0 strike 0 0
+entry torso 0 strike 4 3
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry tail 0 recover 0 0
+entry torso 0 recover 3 8
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry tail 0 hit 0 0
+entry torso 0 hit 2 5
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry tail 0 faint 0 0
+entry torso 0 faint 2 9
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry tail 0 alert 0 0
+entry torso 0 alert 3 6
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part quadruped/farLimbs/fore-sugarglider/small/v0
+
+frame rest anchor=1,2
+44..
+44..
+44..
+44..
+74..
+7778
+...7
+
+frame approach anchor=1,1
+.44.
+.44.
+.44.
+.44.
+44..
+74..
+7778
+...7
+
+frame windup anchor=3,2
+...44
+...44
+44444
+7....
+7778.
+...7.
+
+frame strike anchor=1,1
+44.....
+44.....
+44.....
+444....
+.444...
+..474..
+...7778
+......7
+
+frame recover anchor=2,2
+..44
+..44
+4444
+7...
+7778
+...7
+
+frame hit anchor=1,1
+.44.
+.44.
+444.
+74..
+7778
+...7
+
+frame faint anchor=1,0
+44......
+44447...
+44447778
+.......7
+
+frame alert anchor=1,2
+44..
+44..
+44..
+44..
+74..
+7778
+...7
+
+part quadruped/farLimbs/hind-sugarglider/small/v0
+
+frame rest anchor=2,2
+...4.
+..444
+.444.
+.44..
+.4...
+74...
+7778.
+...7.
+
+frame approach anchor=1,3
+..4.
+.444
+444.
+44..
+44..
+74..
+7778
+...7
+
+frame windup anchor=4,2
+.....4.
+....444
+...444.
+44444..
+7......
+7778...
+...7...
+
+frame strike anchor=5,2
+......4.
+.....444
+....444.
+...444..
+.4444...
+444.....
+74......
+7778....
+...7....
+
+frame recover anchor=3,2
+....4.
+...444
+..444.
+4444..
+7.....
+7778..
+...7..
+
+frame hit anchor=3,2
+....4.
+...444
+..444.
+.444..
+444...
+74....
+7778..
+...7..
+
+frame faint anchor=3,1
+44444
+74444
+7778.
+...7.
+
+frame alert anchor=3,3
+....4.
+...444
+..444.
+.444..
+444...
+74....
+7778..
+...7..
+
+part quadruped/tail/sugarglider/small/v0
+
+frame rest anchor=13,2
+..........8777655
+......888877655..
+...228aaaa8765...
+.22338aaa876.....
+12233899876......
+.22338876........
+...333...........
+
+frame approach anchor=13,2
+......88..8777655
+...228aa8877655..
+.22338aaaa8765...
+12233899a876.....
+.2233887876......
+...333..6........
+
+frame windup anchor=13,3
+......8..........
+.2.228a88887776..
+122338aaaa7765555
+.223389aa88765...
+..2338898776.....
+...333.76.6......
+
+frame strike anchor=14,2
+..........877....
+...2..88887767655
+.22328aaaa87655..
+122338aaa876.5...
+.2233899876......
+...338876........
+....33...........
+
+frame recover anchor=13,2
+......888.8777655
+...228aaa877655..
+.22338aaaa8765...
+122338998876.....
+.2233887676......
+...333...........
+
+frame hit anchor=12,3
+..............655
+..........87775..
+........887765...
+......88aa8765...
+...228aaa876.....
+...338aa876......
+.22338996........
+12233887.........
+.22333...........
+
+frame faint anchor=10,6
+..........8777655
+........8877655..
+......88aa8765...
+...228aaa876.....
+.22338aa876......
+122338996........
+.2233887.........
+...333...........
+
+frame alert anchor=14,1
+..........8777655
+........8877655..
+......88aa8765...
+...228aaa876.....
+.22338aa876......
+122338996........
+.2233887.........
+...333...........
+
+part quadruped/torso/sugarglider/small/v0
+
+frame rest anchor=9,4 attach=head:16,3,tail:3,3,near1:4,4,near0:14,4,far1:2,4,far0:12,5
+........8877766....
+......8776555336...
+...887766555653335.
+..876aa887765566655
+.877acccba88765555.
+876abbbcccbaa8877..
+7659a9....abccc....
+.6599.......abc....
+
+frame approach anchor=10,4 attach=head:17,3,tail:3,4,near1:4,5,near0:14,5,far1:2,6,far0:11,5
+.........8877766....
+........866555335...
+......8775555653335.
+...88776677765566655
+..876aa88aa88765555.
+.877acccbccbaa8877..
+876abbbcc..abccc....
+7659a9.......abc....
+.6599...............
+
+frame windup anchor=8,4 attach=head:14,3,tail:3,2,near1:4,4,near0:14,4,far1:2,4,far0:11,5
+.......88........
+....876557776....
+...877665433335..
+..87aa8875563335.
+876abbccc76566655
+76599....baa877..
+.659.....abcc....
+...........ac....
+
+frame strike anchor=11,3 attach=head:19,3,tail:4,2,near1:4,4,near0:14,4,far1:2,4,far0:12,4
+.........88877766.....
+.....887655543333335..
+....88776655556533335.
+..8876aa88777655666655
+8766abbbccccbaa88777..
+76559a9.....abccc.....
+.65599........abc.....
+
+frame recover anchor=9,4 attach=head:16,3,tail:3,3,near1:4,4,near0:14,4,far1:2,4,far0:11,5
+........8..........
+....88765877766....
+...88776654333335..
+..876aa88555653335.
+876abbbcc7765566655
+7659a9...cbaa8877..
+.6599.....abccc....
+............abc....
+
+frame hit anchor=9,4 attach=head:15,3,tail:2,5,near1:4,5,near0:14,5,far1:2,5,far0:11,5
+.........77766....
+........8555336...
+......87655653335.
+...887765765566655
+..876aa8788765555.
+.877acccabaa8877..
+876abbbccabccc....
+7659a9.....abc....
+.6599.............
+
+frame faint anchor=11,2 attach=head:19,2,tail:0,3,near1:4,3,near0:14,3,far1:2,3,far0:12,3
+.........88877766.....
+.....887655543333335..
+..8876aa88777655666655
+7655abaaaabbccccbaa...
+.65599........abc.....
+
+frame alert anchor=9,5 attach=head:16,3,tail:4,4,near1:4,6,near0:14,6,far1:2,7,far0:12,7
+..............6....
+........88777636...
+......87765553335..
+....88765543333335.
+....877665556566655
+...86aa8877655877..
+..87bbbcccbaa8ba...
+876abaaaabccccc....
+765aa9....abccc....
+76599.......ab.....
+.659...............
+
+part quadruped/nearLimbs/fore-sugarglider/small/v0
+
+frame rest anchor=1,1
+555....
+555....
+559....
+.999...
+..999..
+...9b9.
+....9ba
+
+frame approach anchor=1,1
+555......
+555......
+595......
+.99999b..
+......9ba
+
+frame windup anchor=1,1
+555..
+555..
+599..
+..9..
+..b9.
+...ba
+
+frame strike anchor=1,1
+555........
+555........
+595........
+.9999......
+....9999b..
+........9ba
+
+frame recover anchor=1,1
+555...
+555...
+559...
+.999..
+..9b9.
+...9ba
+
+frame hit anchor=1,1
+555...
+555...
+599b..
+.999ba
+
+frame faint anchor=1,0
+555.........
+599999999b..
+.999999999ba
+
+frame alert anchor=1,1
+555...
+599b..
+.999ba
+
+part quadruped/nearLimbs/hind-sugarglider/small/v0
+
+frame rest anchor=2,2
+..5.....
+.555....
+55555...
+.595....
+.999....
+..9999..
+....9b9.
+.....9ba
+
+frame approach anchor=2,2
+..5...
+.555..
+55555.
+.595..
+.999..
+..9b9.
+...9ba
+
+frame windup anchor=2,2
+..5.....
+.555....
+55555...
+.955....
+.999....
+...99b..
+.....9ba
+
+frame strike anchor=2,2
+..5..
+.555.
+55555
+.995.
+..9..
+..b9.
+...ba
+
+frame recover anchor=2,2
+..5......
+.555.....
+55555....
+.955.....
+.999.....
+....99b..
+......9ba
+
+frame hit anchor=2,2
+..5....
+.555...
+55555..
+.595...
+.999...
+..99...
+...99..
+...9b9.
+....9ba
+
+frame faint anchor=1,1
+..5...
+555...
+999b..
+9999ba
+
+frame alert anchor=2,2
+..5.....
+.555....
+55555...
+.595....
+.999....
+..9999..
+....9b9.
+.....9ba
+
+part quadruped/head/sugarglider/small/v0
+
+frame rest anchor=1,5 attach=eye0:7,4
+.8....6....
+.a7..875...
+.a377855...
+.77661835..
+667bc985122
+68abccaa87.
+.abbcccca..
+..abcca....
+
+frame approach anchor=1,4 attach=eye0:7,4
+.8....6....
+.a7..875...
+.a377855...
+.87661835..
+667bc985122
+68abccaa87.
+.abbcccca..
+..abcca....
+
+frame windup anchor=1,4 attach=eye0:7,4
+.8.........
+.a7...6....
+.8766875...
+766881835..
+667bc72155.
+.abbc985122
+..abcccca..
+.....ca....
+
+frame strike anchor=2,5 attach=eye0:7,3
+......6....
+.8...875...
+.a7..1835..
+.876672155.
+76688985122
+667bcccca..
+.abbcca....
+..abc......
+
+frame recover anchor=1,4 attach=eye0:7,4
+.8.........
+.a7...6....
+.8766875...
+766881835..
+667bc72155.
+.abbc985122
+..abcccca..
+.....ca....
+
+frame hit anchor=1,6 attach=eye0:7,4
+......6....
+.87..875...
+.a3778555..
+.a76618355.
+.7688721122
+767bc98587.
+66abccaaa..
+68bbcccc...
+.aabcca....
+
+frame faint anchor=1,2 attach=eye0:6,3
+.8........
+.a378.8...
+76188abb..
+68abccaab5
+..abccccba
+.....bb...
+
+frame alert anchor=1,6 attach=eye0:7,4
+......6....
+.87..875...
+.a3778555..
+.a76618355.
+.7688721122
+767bc98587.
+66abccaaa..
+68bbcccc...
+.aabcca....
+
+part quadruped/eyes/sugarglider/small/v0
+
+frame rest anchor=0,0
+ed
+
+frame approach anchor=0,0
+ed
+
+frame windup anchor=0,0
+ed
+
+frame strike anchor=0,0
+ed
+
+frame recover anchor=0,0
+ed
+
+frame hit anchor=0,0
+dd
+
+frame faint anchor=1,0
+ddd
+
+frame alert anchor=0,0
+ed

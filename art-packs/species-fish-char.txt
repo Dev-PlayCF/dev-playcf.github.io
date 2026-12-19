@@ -1,0 +1,442 @@
+palette
+colour 24060 3a3b2f
+colour 24061 434b40
+colour 24062 474f4c
+colour 24063 545244
+colour 24064 6f523b
+colour 24065 9b542a
+colour 24066 676755
+colour 24067 9d6943
+colour 24068 877b6a
+colour 24069 b58659
+colour 24070 b29274
+colour 24071 cabcae
+colour 24072 5a4c36
+colour 24073 3b3428
+colour 24074 b25828
+colour 24075 4c5734
+ramp char 24060 24061 24062 24063
+ramp char-accent 24064 24065 24066 24067
+ramp char-under 24068 24069 24070 24071
+ramp char-bone 24072 24073 24074 24075
+
+species char fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/char/small origin=24,16
+
+pose rest
+entry tail 0 rest 0 0
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry tail 0 approach 0 0
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry tail 0 windup 0 0
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=45,14
+entry tail 0 strike 0 0
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry tail 0 recover 0 0
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry tail 0 hit 0 0
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry tail 0 faint 0 0
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry tail 0 alert 0 0
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/tail/char/small/v0
+
+frame rest anchor=8,5
+333.......
+.833......
+.7833.....
+..78333...
+..37882222
+..33333333
+..33336666
+..3333aaaa
+.3333....c
+.333.....c
+33.......c
+3.........
+
+frame approach anchor=8,4
+..3.......
+3333......
+.883333..2
+.778382223
+..37833336
+..3333666a
+..3333aaac
+..333....c
+..333....c
+.333......
+.3........
+33........
+3.........
+
+frame windup anchor=7,8
+33.......
+.83......
+.733.....
+..833....
+..783....
+..3783...
+..333222.
+..3333332
+.33336663
+.3333aaa6
+3333....a
+3.......c
+........c
+........c
+
+frame strike anchor=8,3
+..3.......
+33333....2
+.883333223
+.778882336
+..3733366a
+..33336aac
+..3333a..c
+..333....c
+..33......
+.333......
+.3........
+33........
+3.........
+
+frame recover anchor=8,3
+3333......
+.8333.....
+.788333.22
+..77882233
+..33333366
+..333366aa
+..3333aa.c
+..333....c
+.333.....c
+.33.......
+33........
+3.........
+
+frame hit anchor=7,3
+..3......
+33333.3..
+.88333222
+.77888333
+..3733666
+..3333aaa
+..3333..c
+..333...c
+..33....c
+.333.....
+.3.......
+33.......
+3........
+
+frame faint anchor=8,7
+3.........
+33........
+.33.......
+.333.....c
+..333....c
+..3333aa.c
+..333366aa
+..33333366
+..77882233
+.788333.22
+.8333.....
+3333......
+
+frame alert anchor=8,4
+333.......
+.833......
+.783333...
+..78382222
+..37833333
+..33336666
+..3333aaaa
+..333....c
+.3333....c
+.333.....c
+33........
+3.........
+
+part fish/torso/char/small/v0
+
+frame rest anchor=13,8 attach=head:24,8,tail:0,8
+............6.............
+............666...........
+...........66366..........
+...........c36366.........
+...........c366366........
+...c......c3622222222.....
+...c6.....222b333cc3322222
+22222222223cc333a333b3cc33
+3333ccc33333344c333333c337
+66666666cca446cc444cc454c7
+aaaaaaaa666666666666665555
+.c6666..aaa666666666a6555a
+.c66.....c666..aaaaaac55a.
+.c......cc66........c56...
+........cc6.........c.....
+
+frame approach anchor=12,9 attach=head:23,8,tail:0,9
+............66...........
+...........6366..........
+...........c6366.........
+...........c66366........
+..........c322222........
+...c......22b333c222.....
+...c6..2223c333a3c3322222
+.2222223333344c3333b3cc33
+2333ccc6cca46cc443333c337
+3666666a6666666664cc454c7
+6aaaaaa.aaa66666666665555
+ac6666...c66..aaa66a6555a
+.c66....cc66.....aaac55a.
+.c......cc6........c56...
+...................c.....
+
+frame windup anchor=12,6 attach=head:22,6,tail:0,5
+...........6............
+...........666..........
+...c......66366.........
+2..c......c36366........
+32226....cc36636222...22
+6333222..2362222c3322233
+a666ccc22322b33333b3cc37
+.aaa666333cc333a3333c3c7
+.c66aaacca3344c34cc45475
+.c6666.666446cc46666555a
+.c.....aaa66666666a655a.
+........c6666666aaac55..
+.......cc666..aa..c56...
+.......cc66.......c.....
+
+frame strike anchor=13,9 attach=head:24,8,tail:0,10
+............6.............
+............666...........
+...........66366..........
+...........c36366.........
+...........c366366........
+..........c3622222222....2
+...c......222b333cc3322223
+...c6...223cc333a333b3cc37
+.22222223333344c333333c337
+2333ccc3cca446cc444cc454c5
+3666666666666666666666555a
+6aaaaaaaaaa666666666a6555.
+ac6666...c666..aaaaaac55a.
+.c66....cc66........c56...
+.c......cc6.........c.....
+
+frame recover anchor=12,8 attach=head:22,9,tail:0,10
+...........6............
+...........666..........
+..........66366.........
+..........c36366........
+..........c36636........
+.........c3622226.......
+.........222b3332222....
+..c......3cc333acc332222
+..c62222233344c3333b3c33
+2222cc333a446cc433333337
+333c666cc666666644cc44c7
+6666aaa66a66666666666555
+aaaa6..aa666..aa666a655a
+.c66....c66.....aaaac5a.
+.c6....cc6.........c5...
+.c.....cc..........c....
+
+frame hit anchor=12,11 attach=head:23,10,tail:0,11
+............66...........
+...........6366..........
+...........c6366.........
+...........c66366........
+..........c322222........
+..........22b333c222.....
+..........3c333a3c3322...
+...c6..2223344c3333b3c22.
+...c222333a46cc443333cc37
+..22ccc6cc66666664cc45333
+2233666a66a666666666654c4
+3366aaa.aa66..aaa66a65557
+66aa66...c66.....aaac555a
+aa66....cc6........c565a.
+.c66....cc.........c.....
+.c.......................
+.c.......................
+
+frame faint anchor=13,6 attach=head:24,4,tail:0,7
+....................c.....
+....................c56...
+........cc6.........ac55aa
+.c......cc66...aaaaaa655ac
+.c66.....c666..666666655ac
+.c6666..aaa666666666c454cc
+aaaaaaaa6666666c444c33c3aa
+66666666cca446cc3333b3cc32
+3333ccc333333443a33332222.
+22222222223cc3333cc32.....
+...c6.....222b322222......
+...c......c3622366........
+...........c36666.........
+...........c3636..........
+...........6636...........
+............666...........
+............6.............
+
+frame alert anchor=12,7 attach=head:23,4,tail:0,8
+............666..........
+...........63666.........
+...........c63366..2...22
+...........c6622222322233
+..........c32233cc3b3cc37
+...c......22b33a33333c3c7
+...c6..2223c33c3333c45475
+22222223333344c444c66555a
+3333ccc6cca46c66666a655a.
+6666666a66666666666ac55..
+aaaaaaa.aaa666aaaaac56...
+.c6666...c66.......c.....
+.c66....cc66.............
+.c......cc6..............
+
+part fish/head/char/small/v0
+
+frame rest anchor=0,2 attach=eye0:4,2
+22.......
+3372a22..
+373a3a32.
+c744a6333
+5576aaaa.
+5aaa.....
+a........
+
+frame approach anchor=0,2 attach=eye0:4,1
+22..a22..
+33723a32.
+373aa6333
+c744aaaa.
+5576.....
+5aaa.....
+a........
+
+frame windup anchor=0,2 attach=eye0:3,1
+22.a222.
+3373a333
+373a63a.
+c74aaa..
+757.....
+5aa.....
+a.......
+
+frame strike anchor=0,3 attach=eye0:4,2
+.2....2..
+2372a232.
+373a3a339
+3744a6aa3
+c576aa..a
+5aaa.....
+5........
+a........
+
+frame recover anchor=0,2 attach=eye0:4,3
+22.......
+3372.....
+373aa22..
+c7443a32.
+5576a6333
+5aaaaaaa.
+a........
+
+frame hit anchor=0,3 attach=eye0:3,3
+2.......
+37......
+332a....
+c4a322..
+574aa3..
+5a6a632.
+a.a.aa33
+......a.
+
+frame faint anchor=0,2 attach=eye0:3,2
+aaaa..aa.
+accccc333
+accccc32.
+cccccc2..
+aaaaaa...
+32.......
+2........
+
+frame alert anchor=0,2 attach=eye0:4,1
+22..a222.
+33723a333
+373aa63a.
+c744aaa..
+7576.....
+5aaa.....
+a........
+
+part fish/eyes/char/small/v0
+
+frame rest anchor=0,1
+e
+d
+
+frame approach anchor=0,1
+e
+d
+
+frame windup anchor=0,1
+e
+d
+
+frame strike anchor=0,1
+e
+d
+
+frame recover anchor=0,1
+e
+d
+
+frame hit anchor=0,1
+e
+d
+
+frame faint anchor=1,0
+dd
+
+frame alert anchor=0,1
+e
+d

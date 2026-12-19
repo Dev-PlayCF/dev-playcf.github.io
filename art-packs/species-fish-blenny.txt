@@ -1,0 +1,359 @@
+palette
+colour 5594 4f3b22
+colour 5595 6d5a39
+colour 5596 7d603c
+colour 5597 90643d
+colour 5598 88704c
+colour 5599 9a754b
+colour 5600 948262
+colour 5601 a58759
+colour 5602 a9946e
+colour 5603 b1a280
+colour 5604 b7ae94
+colour 5605 c7bca1
+ramp blenny 5594 5595 5596 5597
+ramp blenny-accent 5598 5599 5600 5601
+ramp blenny-under 5602 5603 5604 5605
+colour 5606 a34e68
+colour 5607 cc8391
+ramp blenny-bone 24 5606 5607 82
+
+species blenny fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/blenny/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=40,13
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/blenny/small/v0
+
+frame rest anchor=8,4 attach=head:12,4,tail:0,4
+....8888888888.
+.7885555555555.
+.88883388338888
+855336633366333
+853338338833888
+888338833883338
+.999aaa9aa5555.
+.....9999...a9.
+
+frame approach anchor=7,4 attach=head:12,5,tail:0,3
+.78.88.........
+.8885588888888.
+85588355555555.
+853336388338888
+888338633366333
+.99338338833888
+...9aa83388333.
+.....9a9aa5555.
+......999...a9.
+
+frame windup anchor=10,4 attach=head:12,5,tail:0,2
+.78.8..........
+8888588...8888.
+855885588855558
+853333355538883
+.88336688366338
+.99338333333888
+...9a883888333.
+.....aa3385555.
+.....999aa..a9.
+.......99......
+
+frame strike anchor=5,6 attach=head:13,5,tail:0,8
+................n
+..........8888...
+......88885555.m.
+....885555388888.
+...8553883663338.
+.788836333338888.
+.88336338883338..
+85533883385555a..
+853338a9aa..a9...
+8889aa999........
+.99..9...........
+
+frame recover anchor=8,5 attach=head:12,5,tail:0,6
+......8888......
+....8855558888..
+...85538835555.m
+.78883633338888.
+.88336338866333.
+855338833833888.
+853338a9aa83338.
+8889aa999.5555a.
+.99..9......a9..
+
+frame hit anchor=10,7 attach=head:12,5,tail:0,8
+.......888......
+.....885558888..
+....8558835555..
+....5333333888.m
+...886638866338.
+.78838333833883.
+.8833889aa83338.
+85533aa99.55558.
+8533a99.....a9a.
+8889............
+.99.............
+
+frame faint anchor=8,0 attach=head:12,5,tail:0,3
+.....9999......
+.999aaa9aa..a9.
+88833883385555a
+85333833888333c
+85533663333388c
+.8888338836633c
+.78855555538888
+....8888885555.
+..........8888.
+
+frame alert anchor=8,5 attach=head:12,4,tail:0,5
+..........8888.
+....88888855558
+.78855555538883
+.88883388366338
+855336633333888
+85333833888333.
+88833883385555.
+.999aaa9aa..a9.
+.....9999......
+
+part fish/head/blenny/small/v0
+
+frame rest anchor=0,4 attach=eye0:4,3
+.8..n..
+.5.mn..
+.88878.
+3338888
+8888885
+3387758
+55aaa8.
+a9.....
+
+frame approach anchor=1,5 attach=eye0:5,3
+.....n..
+.88..n..
+.55.m78.
+.8888888
+.3338885
+.8888758
+33387a8.
+555aa...
+.a9.....
+
+frame windup anchor=1,5 attach=eye0:5,3
+.....n..
+.88.mn8.
+.5588788
+.8838885
+.3388858
+.888778.
+333aaa..
+555.....
+.a9.....
+
+frame strike anchor=1,5 attach=eye0:4,3
+....n...
+.8..n...
+.5.m78..
+.8888888
+.338885.
+.888758.
+3387a8..
+55aa....
+a9......
+
+frame recover anchor=0,4 attach=eye0:4,4
+.8.....
+.5.mn..
+.888n..
+333878.
+8888888
+3387885
+55aa758
+a9..a8.
+
+frame hit anchor=0,4 attach=eye0:4,5
+.8.....
+.5.....
+.8.mn..
+3388n..
+883878.
+338888.
+5587888
+a9aa755
+....a88
+
+frame faint anchor=0,4 attach=eye0:4,3
+.9.....
+55aaa8.
+33ccccc
+88ccccc
+33ccccc
+888878.
+55.mn..
+88..n..
+
+frame alert anchor=1,5 attach=eye0:5,3
+.....n..
+.88.mn8.
+.5588788
+.8838885
+.3388858
+.888778.
+333aaa..
+555.....
+.a9.....
+
+part fish/tail/blenny/small/v0
+
+frame rest anchor=4,3
+.....7
+75...8
+885.85
+588885
+588.88
+85...9
+
+frame approach anchor=4,3
+75...7
+885..8
+588.85
+858885
+....88
+.....9
+
+frame windup anchor=4,4
+7.....
+85....
+585..7
+588.88
+888885
+.5..85
+.....8
+.....9
+
+frame strike anchor=4,3
+.....7
+.....8
+75..85
+885885
+588.88
+858..9
+
+frame recover anchor=4,3
+.....7
+.....8
+75..85
+885885
+588.88
+588..9
+85....
+
+frame hit anchor=4,3
+.....7
+.....8
+75..85
+885885
+588.88
+588..9
+85....
+
+frame faint anchor=4,3
+85....
+588..9
+588.88
+885885
+75..85
+.....8
+.....7
+
+frame alert anchor=4,3
+.....7
+.....8
+75..85
+885885
+588.88
+588..9
+85....
+
+part fish/eyes/blenny/small/v0
+
+frame rest anchor=0,0
+ed
+d.
+
+frame approach anchor=0,0
+ed
+d.
+
+frame windup anchor=0,1
+.d
+e.
+d.
+
+frame strike anchor=0,0
+ed
+d.
+
+frame recover anchor=0,0
+ed
+d.
+
+frame hit anchor=0,0
+ed
+d.
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,1
+.d
+e.
+d.

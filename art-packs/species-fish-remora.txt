@@ -1,0 +1,361 @@
+palette
+colour 7984 1d2322
+colour 7985 2f3534
+colour 7986 3b4545
+colour 7987 435054
+colour 7988 505652
+colour 7989 5c6764
+colour 7990 6d6c64
+colour 7991 74766d
+colour 7992 7b827e
+colour 7993 8b8a7c
+colour 7994 9c9c8f
+colour 7995 b2ae9f
+ramp remora 7984 7985 7986 7987
+ramp remora-accent 7988 7989 7990 7991
+ramp remora-under 7992 7993 7994 7995
+
+species remora fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/remora/small origin=24,16
+
+pose rest
+entry tail 0 rest 0 0
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry tail 0 approach 0 0
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry tail 0 windup 0 0
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=45,13
+entry tail 0 strike 0 0
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry tail 0 recover 0 0
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry tail 0 hit 0 0
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry tail 0 faint 0 0
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry tail 0 alert 0 0
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/tail/remora/small/v0
+
+frame rest anchor=8,3
+44........
+.647......
+..4664....
+...3464444
+...3444441
+..3444....
+.344......
+34........
+
+frame approach anchor=7,5
+44.......
+.64......
+..47.....
+...64....
+...364...
+..3344444
+.3444.441
+34.4.....
+
+frame windup anchor=7,5
+44.......
+.64......
+..47.....
+...664...
+...346...
+..3344444
+.34444441
+34.4.....
+
+frame strike anchor=8,1
+44.7......
+.64664.444
+..43464441
+...3444...
+...444....
+..34......
+.34.......
+34........
+
+frame recover anchor=8,3
+44........
+.647......
+..4664....
+...3464444
+...3444441
+..3444....
+.344......
+34........
+
+frame hit anchor=7,1
+44.7.....
+.64664444
+..4346441
+...344...
+...444...
+..34.....
+.34......
+34.......
+
+frame faint anchor=8,3
+34........
+.344......
+..344.....
+...3444441
+..46664444
+.647.4....
+44........
+
+frame alert anchor=8,2
+44........
+.647.4....
+..46664444
+...3444441
+...344....
+..344.....
+.344......
+34........
+
+part fish/torso/remora/small/v0
+
+frame rest anchor=11,5 attach=head:19,1,tail:0,4
+.........44..........
+.......4334....344444
+........444444449c7b7
+...44444466666666a6a6
+444466666699999999999
+411111111222222222112
+...666669999999999964
+.....66..66.....66634
+.........6.....666.4.
+..............66.....
+
+frame approach anchor=12,5 attach=head:19,2,tail:0,3
+.........44..........
+.......4334..........
+...4....444....344444
+44444444466444449c7b7
+41116666669666666a6a6
+...611111229999999999
+....66669992222222112
+.....66..669999999964
+.........6......66446
+...............6664..
+..............66.....
+
+frame windup anchor=11,5 attach=head:17,1,tail:0,1
+......4344.........
+44444..434....44444
+4114644444...39c7b7
+...116666644446a6a6
+...6611169666699999
+.....66922999922112
+.....6..99222299964
+........66999966634
+........6....666..4
+.............6.....
+............66.....
+
+frame strike anchor=11,5 attach=head:20,0,tail:0,6
+..........44....344444
+........4334.44449c7b7
+.........444466666a6a6
+........44666999999999
+....444466699222222112
+...4666611222999999964
+4444111169999....66446
+41116666..66....664...
+...6.666..6....66.....
+
+frame recover anchor=11,5 attach=head:19,1,tail:0,5
+.........44..........
+.......4334....344444
+........444444449c7b7
+.......4466666666a6a6
+...444466699999999999
+444466611222222222112
+411111169999999999964
+...6666..66.....66634
+.....66..6.....6664..
+..............66.....
+
+frame hit anchor=12,8 attach=head:17,2,tail:0,8
+.........4.........
+........44444344...
+......433466649c444
+.......44699966a7b7
+......44692229996a6
+.....46662999222999
+...4461129...999112
+...4616996....66964
+444116..6...6666664
+411666..6....6....4
+
+frame faint anchor=11,2 attach=head:19,1,tail:0,4
+..............66...4.
+.........6.....666634
+.........66.....66964
+.....66.99999999999ab
+411666666699999999bdd
+44446666466666666a7bb
+...44444444444449c444
+.......4334....344...
+.......4.44..........
+
+frame alert anchor=11,6 attach=head:19,1,tail:0,6
+..........3.........4
+.........44.....44447
+.......4334....39c7b6
+........444444446a6a9
+.......44666666699992
+...444466699999922114
+444466611222222299964
+411111169999999966634
+...6666..66....666...
+.....66..6.....6.....
+..............66.....
+
+part fish/head/remora/small/v0
+
+frame rest anchor=0,0 attach=eye0:5,3
+4444.......
+b7b7b4.....
+a6a6a8644..
+99666886664
+12222222446
+649669449..
+346........
+4..........
+
+frame approach anchor=0,0 attach=eye0:5,3
+4444.......
+b7b7b4.....
+a6a6a8644..
+99666886664
+12222222446
+649669449..
+466........
+
+frame windup anchor=0,1 attach=eye0:5,3
+...4.......
+4447b4.....
+b7b6a864464
+a6a66886646
+996222224..
+122669449..
+649........
+346........
+.4.........
+
+frame strike anchor=0,1 attach=eye0:5,3
+...4.......
+4447b4.....
+b7b6a8644..
+a6a66886664
+99622222446
+122669449..
+649........
+466........
+
+frame recover anchor=0,0 attach=eye0:5,4
+444........
+b7b4.......
+a6a7b4.....
+9966a8644..
+12266886664
+64922222446
+346669449..
+
+frame hit anchor=0,0 attach=eye0:5,5
+44.........
+b744.......
+a6b7.......
+99a6b4.....
+1266aa6....
+642268844..
+6496222666.
+.44.6942444
+.......49.6
+
+frame faint anchor=0,1 attach=eye0:0,4
+4..........
+346....4946
+64966946664
+ab6669944..
+88b6aa6....
+bbb7b4.....
+4444.......
+
+frame alert anchor=0,1 attach=eye0:5,2
+.444.4.....
+47b7b864464
+b6a6a886646
+a96662224..
+922229449..
+14966......
+646........
+34.........
+
+part fish/eyes/remora/small/v0
+
+frame rest anchor=0,1
+e.
+dd
+
+frame approach anchor=0,1
+e.
+dd
+
+frame windup anchor=0,1
+e.
+dd
+
+frame strike anchor=0,1
+e.
+dd
+
+frame recover anchor=0,1
+e.
+dd
+
+frame hit anchor=0,0
+dd
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,1
+e.
+dd

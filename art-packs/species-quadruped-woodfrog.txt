@@ -1,0 +1,537 @@
+palette
+colour 15413 4d3625
+colour 15414 684933
+colour 15415 78573b
+colour 15416 7e6347
+colour 15417 925f3a
+colour 15418 9c6c45
+colour 15419 9c7956
+colour 15433 b0774c
+colour 15434 b3865f
+colour 15435 bf956a
+colour 15436 cda67c
+colour 15437 e1c499
+ramp woodfrog 15413 15414 15415 15416
+ramp woodfrog-accent 15417 15418 15419 15433
+ramp woodfrog-under 15434 15435 15436 15437
+
+species woodfrog quadruped small legs=4 eyes=1 iris=0 tail=0 eyeHighlight=15437
+
+scaffold quadruped/woodfrog/small origin=24,16
+
+pose rest
+entry farLimbs 1 rest 0 0
+entry farLimbs 0 rest 0 0
+entry torso 0 rest -3 3
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 1 approach 0 0
+entry farLimbs 0 approach 0 0
+entry torso 0 approach -3 3
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 1 windup 0 0
+entry farLimbs 0 windup 0 0
+entry torso 0 windup -3 6
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=39,13
+entry farLimbs 1 strike 0 0
+entry farLimbs 0 strike 0 0
+entry torso 0 strike -1 1
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 1 recover 0 0
+entry farLimbs 0 recover 0 0
+entry torso 0 recover -3 5
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 1 hit 0 0
+entry farLimbs 0 hit 0 0
+entry torso 0 hit -4 4
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 1 faint 0 0
+entry farLimbs 0 faint 0 0
+entry torso 0 faint -3 7
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 1 alert 0 0
+entry farLimbs 0 alert 0 0
+entry torso 0 alert -3 3
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part quadruped/farLimbs/hind-woodfrog/small/v0
+
+frame rest anchor=4,4
+..88775
+.75535.
+73377..
+335....
+.45555.
+
+frame approach anchor=4,2
+..88775
+.75535.
+73377..
+335....
+.45555.
+
+frame windup anchor=3,4
+..88775
+.75535.
+73377..
+335....
+.45555.
+
+frame strike anchor=5,1
+..88775
+.75535.
+73377..
+335....
+.45555.
+
+frame recover anchor=3,2
+..88775
+.75535.
+73377..
+335....
+.45555.
+
+frame hit anchor=3,2
+..88775
+.75535.
+73377..
+335....
+.45555.
+
+frame faint anchor=4,2
+..88775
+.75535.
+73377..
+335....
+.45555.
+
+frame alert anchor=3,2
+..88775
+.75535.
+73377..
+335....
+.45555.
+
+part quadruped/farLimbs/fore-woodfrog/small/v0
+
+frame rest anchor=0,0
+.76....
+.35....
+..45...
+...5577
+
+frame approach anchor=0,0
+..76....
+..35....
+...45...
+....5577
+
+frame windup anchor=0,0
+.76....
+.35....
+..45...
+...5577
+
+frame strike anchor=1,1
+76....
+35....
+.45...
+..5577
+
+frame recover anchor=0,0
+.76....
+.35....
+..45...
+...5577
+
+frame hit anchor=0,0
+..76....
+..35....
+...45...
+....5577
+
+frame faint anchor=0,0
+...76....
+...35....
+....45...
+.....5577
+
+frame alert anchor=0,0
+..76....
+..35....
+...45...
+....5577
+
+part quadruped/torso/woodfrog/small/v0
+
+frame rest anchor=8,4 attach=head:13,3,near1:4,6,near0:13,6,far1:2,6,far0:15,5
+..........98888.
+........8886655.
+.....99886665555
+...9988855335566
+..88877655556559
+.866556855566699
+665445668666999.
+.334566559999...
+..344433999.....
+
+frame approach anchor=8,4 attach=head:14,3,near1:4,6,near0:14,6,far1:3,5,far0:16,3
+...........98788.
+........98886555.
+.....998886665555
+...99888655335566
+..888776655556559
+.8665568855566699
+6654456688666999.
+.3345665559999...
+..3444339999.....
+
+frame windup anchor=8,4 attach=head:13,3,near1:4,5,near0:12,4,far1:1,5,far0:15,3
+..........98888.
+........8886555.
+.....99886665555
+...9988855335566
+.866556855566699
+665445668666999.
+.334566559999...
+..344433999.....
+
+frame strike anchor=9,4 attach=head:15,2,near1:5,6,near0:12,5,far1:2,5,far0:17,4
+............98888.
+........998786555.
+.....9988886665555
+...998886655335566
+..8887766655556559
+.86655688855566699
+66544566888666999.
+.33456655559999...
+..34443399999.....
+
+frame recover anchor=8,4 attach=head:14,3,near1:5,5,near0:13,5,far1:2,4,far0:16,4
+...........98788.
+........98886555.
+.....998886665555
+...99888655335566
+.8665568855566699
+6654456688666999.
+.3345665559999...
+..3444339999.....
+
+frame hit anchor=8,5 attach=head:13,1,near1:4,6,near0:12,6,far1:3,4,far0:15,2
+..........98888.
+........8876555.
+.....99886665555
+...9988855335566
+..88877655556559
+..88877655556559
+.866556855566699
+665445668666999.
+.334566559999...
+..344433999.....
+
+frame faint anchor=8,3 attach=head:14,3,near1:4,4,near0:12,4,far1:2,3,far0:16,3
+...........98887.
+.....998886665555
+...99888655335566
+.8665568855566699
+6654456688666999.
+..3444339999.....
+
+frame alert anchor=8,4 attach=head:13,2,near1:4,6,near0:13,4,far1:3,4,far0:15,3
+..........98888.
+........8876555.
+.....99886665555
+...9988855335566
+..88877655556559
+.866556855566699
+665445668666999.
+.334566559999...
+..344433999.....
+
+part quadruped/nearLimbs/hind-woodfrog/small/v0
+
+frame rest anchor=4,3
+....98....
+..98558...
+.9852358..
+86522858..
+55588532..
+3555522...
+.33324455.
+...4459999
+
+frame approach anchor=4,3
+....988....
+..985558...
+.98522358..
+865228858..
+555888532..
+35555322...
+.333224455.
+...44559999
+
+frame windup anchor=4,3
+....98....
+.9852358..
+86522858..
+55588532..
+3555522...
+...4459999
+
+frame strike anchor=12,2
+............9888.
+..........985558.
+........998553358
+......9986553355.
+...998863355888..
+...998863355888..
+.88555335888.....
+88555888.........
+.5555............
+
+frame recover anchor=5,3
+....988....
+..985558...
+.98522358..
+865228858..
+35555322...
+.333224455.
+...44559999
+
+frame hit anchor=4,3
+....98....
+..98558...
+.9852358..
+86522858..
+55588532..
+3555522...
+.33324455.
+...4459999
+
+frame faint anchor=5,3
+....988....
+.98522358..
+555888532..
+35555322...
+...44559999
+
+frame alert anchor=4,3
+....98....
+..98558...
+.9852358..
+86522858..
+55588532..
+3555522...
+.33324455.
+...4459999
+
+part quadruped/nearLimbs/fore-woodfrog/small/v0
+
+frame rest anchor=1,1
+98......
+565.....
+356.....
+.565....
+..95999.
+....9.99
+
+frame approach anchor=1,1
+98......
+565.....
+356.....
+.565....
+..95999.
+....9.99
+
+frame windup anchor=1,1
+98......
+356.....
+255.....
+.5659...
+....9.99
+
+frame strike anchor=1,2
+988.......
+5665......
+3556......
+2555......
+.5565.....
+...959999.
+.....9..99
+
+frame recover anchor=1,1
+98......
+356.....
+255.....
+.5659...
+....9.99
+
+frame hit anchor=1,2
+98......
+565.....
+356.....
+255.....
+.565....
+..95999.
+....9.99
+
+frame faint anchor=1,0
+988.......
+3556......
+.55699999.
+.....9..99
+
+frame alert anchor=1,2
+98.....
+565....
+565....
+356....
+255....
+.56....
+..9999.
+..9999.
+...9.99
+
+part quadruped/head/woodfrog/small/v0
+
+frame rest anchor=2,4 attach=eye0:6,2
+.....998...
+....88559..
+..78511158.
+.5511111228
+211222299cc
+22229cccc..
+.9cccc99...
+..9999.....
+
+frame approach anchor=2,5 attach=eye0:6,2
+.....998...
+....88559..
+..88511158.
+.6511111228
+111222299cc
+22229cccc..
+.9cccc99...
+..9999.....
+
+frame windup anchor=3,4 attach=eye0:5,2
+.....98...
+....8559..
+..7851158.
+.551111228
+22229ccc..
+.9ccc99...
+..999.....
+
+frame strike anchor=3,5 attach=eye0:6,2
+.....9998...
+....888559..
+..885111158.
+.55111111228
+2112222299cc
+22229ccccc..
+.accccc99...
+..99999.....
+
+frame recover anchor=2,5 attach=eye0:6,2
+.....998...
+....88559..
+..88511158.
+.6511111228
+111222299cc
+22229cccc..
+.9cccc99...
+..9999.....
+
+frame hit anchor=2,6 attach=eye0:5,2
+.....98...
+....8559..
+..8851158.
+.551111228
+11122299cc
+11122299cc
+22229ccc..
+.9ccc99...
+..999.....
+
+frame faint anchor=3,3 attach=eye0:6,2
+.....a998...
+..786199958.
+.65111999228
+2112229999cc
+22229ccccc..
+..99999.....
+
+frame alert anchor=2,6 attach=eye0:6,2
+.....998...
+....88559..
+..88511158.
+.5511111228
+111222299cc
+211222299cc
+22229cccc..
+.acccc99...
+..9999.....
+
+part quadruped/eyes/woodfrog/small/v0
+
+frame rest anchor=0,0
+ed
+
+frame approach anchor=0,0
+ed
+
+frame windup anchor=0,0
+ed
+
+frame strike anchor=0,0
+ed
+
+frame recover anchor=0,0
+ed
+
+frame hit anchor=0,0
+dd
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,0
+ed

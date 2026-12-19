@@ -1,0 +1,172 @@
+palette
+colour 13460 403629
+colour 13461 6e5d43
+colour 13462 97846a
+colour 13463 beaa8b
+colour 13464 3e3d2a
+colour 13465 6c6e49
+colour 13466 968d6c
+colour 13467 c1b190
+colour 13468 67523a
+colour 13469 887050
+colour 13470 b39a75
+colour 13471 d9c9aa
+ramp chiton 13460 13461 13462 13463
+ramp chiton-accent 13464 13465 13466 13467
+ramp chiton-under 13468 13469 13470 13471
+
+species chiton gastropod small legs=0 eyes=0 iris=0 tail=0 head=0 template=gastropod eyeHighlight=82
+
+scaffold gastropod/chiton/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry back 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry back 0 approach 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry back 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry back 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry back 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry back 0 alert 0 0
+
+part gastropod/torso/chiton/small/v0
+
+frame rest anchor=11,-5 attach=back:10,3
+...77a7766677777......
+.77a777777677777777...
+777667777766677766777.
+aabb7766777776677777aa
+..bbbaabbbbbaaaabbbaab
+.....bbcccbbccbbbbbba.
+..........bbbbbbbb....
+
+frame approach anchor=12,-4 attach=back:11,4
+............677777.......
+...777a776666777777777...
+.77a77777776666777667777.
+77766677777667766777777aa
+aabb77766777bbaaaabbbbaab
+..bbbbaabbbbbbccbbbbbbba.
+......bbcccbbbbbbbbb.....
+...........bb............
+
+frame recover anchor=10,-2 attach=back:9,4
+.7.7777.............
+777a77766677........
+aa7667777677777.....
+..bb7667766677777...
+..bbba67777677767...
+.....bbbbbb76677777.
+......cccbbaaaab77aa
+.........bbccbbbbaab
+..........bbbbbbbba.
+...............b....
+
+frame hit anchor=8,0 attach=back:7,4
+.......667.......
+.....7666777.....
+...7a7776777.....
+..77777766777....
+..777777776767...
+.7a676bbbaa6767..
+.767abbcbcaab77..
+.7bbacc.bbcbbb77.
+7ab.b...bbbbbbba.
+a...........bbbaa
+.............b.ab
+
+frame faint anchor=11,-6 attach=back:10,2
+...77a77666677777......
+7776677777666677766777.
+aabb77667777776677777aa
+..bbbaabbbbbbaaaabbbaab
+..........bbbbbbbbb....
+
+frame alert anchor=11,-3 attach=back:10,5
+...............7.77.7.
+............77777677aa
+...77a77666777776777ab
+.77a7777776767777bbaa.
+777667777766766abbbb..
+aabb77667777aaabbb....
+..bbbaabbbbbccbbb.....
+.....bbcccbbbbb.......
+..........bb..........
+
+part gastropod/back/chiton/small/v0
+
+frame rest anchor=9,5
+...44344343..........
+.34314314314343......
+3431431431431431434..
+431431431431431431434
+.31321321321321321323
+...222122122132132122
+..........222222222..
+
+frame approach anchor=10,6
+...........43...........
+...44434434414343.......
+.343314314314314314334..
+343114314311314314311434
+431443143143213213211323
+.31332132133221321322122
+...22221221.2222222222..
+
+frame recover anchor=8,6
+.3.4344............
+3443431343.........
+44313114314........
+.3141443143343.....
+.313133143114343...
+...22121321431314..
+.....12212132121434
+.........2213231323
+..........222222122
+...............22..
+
+frame hit anchor=6,6
+.....434........
+...4414343......
+..443131334.....
+..311434314.....
+.414431414314...
+.3133213132443..
+33423221212333..
+41321...2231213.
+412......2223134
+...........22224
+.............223
+...............2
+
+frame faint anchor=9,4
+...443443443..........
+.343143143314343......
+34314314311431431434..
+.313213213321321321323
+...2221221122132132122
+...........222222222..
+
+frame alert anchor=9,6
+..............3.43434
+...443443434343131423
+.34314314313141421322
+3431431431414313321..
+4314314314313221222..
+.313213213221322.....
+...22212212222.......
+..........2..........

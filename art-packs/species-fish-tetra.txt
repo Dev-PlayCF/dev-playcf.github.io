@@ -1,0 +1,341 @@
+palette
+colour 11280 444a4c
+colour 11281 466d88
+colour 11282 666757
+colour 11283 876254
+colour 11284 7e7865
+colour 11285 957674
+colour 11286 808789
+colour 11287 a08c88
+colour 11288 a29790
+colour 11289 8ea1af
+colour 11290 b8af9e
+colour 11291 c5c2b4
+colour 11292 32fcdf
+colour 11293 2e87b8
+colour 11294 060c0b
+colour 11295 0e100d
+ramp tetra 11280 11281 11282 11283
+ramp tetra-accent 11284 11285 11286 11287
+ramp tetra-under 11288 11289 11290 11291
+ramp tetra-bone 11292 11293 11294 11295
+
+species tetra fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/tetra/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=38,14
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/tetra/small/v0
+
+frame rest anchor=7,5 attach=head:10,6,tail:0,5
+......8......
+.....588.....
+.....5588....
+....233333334
+8833222222222
+88mlllllllllm
+8..mmmmmmbbbb
+....a888bbcbc
+....88..bbba.
+........b....
+
+frame approach anchor=6,4 attach=head:10,5,tail:0,3
+......8......
+.....588.....
+8....55883334
+8833233332222
+88ml22222lllm
+...mlllllbbbb
+....mmmmmbcbc
+....a888bbba.
+....88..b....
+........b....
+
+frame windup anchor=9,3 attach=head:10,4,tail:0,1
+8....58......
+883..5888.334
+88m3235833222
+...l223322llm
+...mll22llbbb
+....mmllmbcb.
+....a8mmbbba.
+....8888bb...
+........b....
+
+frame strike anchor=3,4 attach=head:10,4,tail:0,6
+.....8.......
+....5888.3348
+....558332228
+...233322llm8
+...2222llbbb8
+833llllmbcbc.
+8mlmmmmbbba..
+..ma888bb....
+...88..b.....
+
+frame recover anchor=6,6 attach=head:10,7,tail:0,7
+......8......
+.....588.....
+.....5588....
+....23333....
+....222223334
+.833lllll2222
+88mlmmmmmlllm
+8..ma888bbbbb
+8...88..bbcbc
+........bbba.
+
+frame hit anchor=9,8 attach=head:10,7,tail:0,9
+......8......
+......88.....
+.....5588....
+.....5333....
+....23222333.
+....22lll2224
+...3llmmmlll2
+.83lmm88bbbbm
+88mma8..bbcbb
+8...88..bbbac
+8............
+
+frame faint anchor=7,2 attach=head:10,5,tail:0,5
+........b....
+....88..b....
+....a888bbba.
+....mmmmmbcbc
+8..mlllllbbbb
+88ml22222lllm
+8833233332222
+.....55883334
+.....588.....
+......8......
+
+frame alert anchor=7,5 attach=head:10,4,tail:0,5
+......8.....4
+.....5888.332
+.....5583322m
+....233322llb
+88332222llbbc
+88mlllllmbcb.
+8..mmmmmbbba.
+....a888bb...
+....88..b....
+
+part fish/head/tetra/small/v0
+
+frame rest anchor=1,3 attach=eye0:4,2
+.334...
+.22288.
+.llm888
+.bbb888
+.cbc88.
+bba....
+
+frame approach anchor=1,3 attach=eye0:4,2
+.334...
+.22288.
+.llm888
+.bbb888
+.cbc88.
+bba....
+
+frame windup anchor=2,3 attach=eye0:5,1
+..33488.
+..222888
+..llm888
+..bbb88.
+.bcbc...
+.bba....
+.b......
+b.......
+
+frame strike anchor=1,3 attach=eye0:3,1
+.3488..
+.228888
+.lm888.
+.bb88..
+cbc....
+ba.....
+
+frame recover anchor=0,3 attach=eye0:3,3
+.34...
+222...
+llm88.
+bbb888
+cbc888
+ba.88.
+
+frame hit anchor=0,3 attach=eye0:3,4
+.3....
+.24...
+ll2...
+bbm88.
+cbb88.
+bac888
+...888
+
+frame faint anchor=0,3 attach=eye0:3,4
+.a....
+.bc...
+bbb88.
+llmcc8
+222cc8
+334cc.
+
+frame alert anchor=2,4 attach=eye0:5,2
+....4.8.
+..332888
+..22m888
+..llb88.
+..bbc8..
+.bcb....
+.bba....
+.b......
+b.......
+
+part fish/tail/tetra/small/v0
+
+frame rest anchor=3,3
+88...
+.88..
+..888
+..888
+.888.
+88...
+
+frame approach anchor=3,3
+888..
+..8..
+..88.
+88888
+..888
+
+frame windup anchor=3,4
+88...
+.88..
+..8..
+..88.
+.8888
+88888
+
+frame strike anchor=4,3
+88....
+.88...
+..8883
+..888m
+.888..
+88....
+
+frame recover anchor=3,2
+888.8
+.8888
+..88.
+..88.
+.88..
+88...
+
+frame hit anchor=3,2
+888.8
+.8888
+..88.
+..88.
+.88..
+88...
+
+frame faint anchor=3,2
+88...
+.888.
+..888
+..888
+.88..
+88...
+
+frame alert anchor=3,2
+88...
+.8888
+..888
+..88.
+.88..
+88...
+
+part fish/eyes/tetra/small/v0
+
+frame rest anchor=0,0
+ed
+d.
+
+frame approach anchor=0,0
+ed
+d.
+
+frame windup anchor=0,0
+ed
+d.
+
+frame strike anchor=0,0
+ed
+d.
+
+frame recover anchor=0,0
+ed
+d.
+
+frame hit anchor=0,0
+ed
+d.
+
+frame faint anchor=0,0
+ee
+.d
+
+frame alert anchor=0,1
+.d
+e.
+d.

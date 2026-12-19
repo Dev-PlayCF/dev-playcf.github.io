@@ -1,0 +1,315 @@
+palette
+colour 25760 584832
+colour 25761 735741
+colour 25762 796545
+colour 25763 7f6f52
+colour 25764 966c4f
+colour 25765 927658
+colour 25766 968469
+colour 25767 a88463
+colour 25768 a9916f
+colour 25769 af9a7c
+colour 25770 bea989
+colour 25771 cebf9f
+colour 25772 796545
+colour 25773 9a726b
+colour 25774 bea989
+colour 25775 cebf9f
+ramp goby 25760 25761 25762 25763
+ramp goby-accent 25764 25765 25766 25767
+ramp goby-under 25768 25769 25770 25771
+ramp goby-bone 25772 25773 25774 25775
+
+species goby fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/goby/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=40,11
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/goby/small/v0
+
+frame rest anchor=7,4 attach=head:12,4,tail:0,3
+.....98..97...b
+...798879887788
+.77883488544878
+448843883448889
+.588888858889a.
+...9aba9a999ba.
+....999....ab..
+
+frame approach anchor=6,5 attach=head:12,5,tail:0,4
+.....98..9.....
+.....887987...b
+...793488587788
+.77883883444878
+448848885848889
+.5888ba9a9889a.
+...9a99...99ba.
+....9......ab..
+
+frame windup anchor=8,4 attach=head:12,4,tail:0,2
+.....9....7...b
+.777988..987788
+448883879844878
+.58843488548889
+...8888834889a.
+...9ab885899ba.
+....99a9a9.ab..
+......9........
+
+frame strike anchor=4,6 attach=head:12,5,tail:0,6
+..............b
+.............88
+.....98..9777b8
+....98879884879
+...78348854888.
+.778438834489a.
+448888885889ba.
+.588aba9a99ab..
+...9999........
+
+frame recover anchor=7,4 attach=head:12,5,tail:0,2
+...7.98..97....
+.7789887988...b
+448883488547788
+.58843883444878
+...988885888889
+....aba9a9989a.
+....999....9ba.
+...........ab..
+
+frame hit anchor=9,6 attach=head:12,5,tail:0,6
+......8........
+.....987997....
+.....8488887..b
+...793883544788
+..7883a9a448878
+.7884b9..999889
+4489a9.....aba.
+.5..9.......b..
+
+frame faint anchor=7,1 attach=head:12,3,tail:0,4
+....999....ab...
+....aba9a999ba..
+...9888858889aab
+.5884388344cccc.
+44888348854cccc.
+.7789887988cccc.
+...7.98..97...c.
+
+frame alert anchor=7,6 attach=head:12,5,tail:0,6
+..............b
+.............88
+.....98..9777b8
+....98879884879
+...78348854888.
+.778438834489a.
+448888885889ba.
+.588aba9a99ab..
+...9999........
+
+part fish/head/goby/small/v0
+
+frame rest anchor=1,4 attach=eye0:2,1
+...b...
+.78888.
+.878888
+.88958a
+89aaba.
+9ba....
+ab.....
+
+frame approach anchor=1,4 attach=eye0:2,1
+...b...
+.78888.
+.878888
+.88958a
+89aaba.
+9ba....
+ab.....
+
+frame windup anchor=1,4 attach=eye0:2,1
+...b.8.
+.788888
+.87888a
+.8895a.
+89aab..
+9ba....
+ab.....
+
+frame strike anchor=2,5 attach=eye0:3,1
+....b....
+...888888
+..7b888a.
+..87958..
+.888aba..
+.89a.....
+89ba.....
+9ab......
+
+frame recover anchor=1,4 attach=eye0:2,1
+...b...
+.78888.
+.878888
+..8958a
+..aaba.
+..a....
+ab.....
+
+frame hit anchor=1,3 attach=eye0:2,1
+...b...
+.788...
+.8788..
+..8988.
+abaa588
+.b..b8a
+.....a.
+
+frame faint anchor=0,2 attach=eye0:1,4
+.a..a.
+.aab8a
+.ccccc
+ccccc.
+cccc..
+..c...
+
+frame alert anchor=2,5 attach=eye0:3,1
+....b...
+...88888
+..7b888a
+..87958.
+.888aba.
+.89a....
+89ba....
+9ab.....
+
+part fish/tail/goby/small/v0
+
+frame rest anchor=4,2
+a8....
+aa8..7
+aa8444
+aa8..5
+a8....
+
+frame approach anchor=4,1
+.....7
+aa8444
+aa8..5
+aa8...
+a8....
+
+frame windup anchor=4,4
+a8....
+aa....
+aa8...
+aa84.7
+a88444
+.....5
+
+frame strike anchor=4,1
+a8...7
+aa8444
+aa8..5
+aa8...
+a8....
+
+frame recover anchor=4,3
+a8....
+aa8...
+aa8..7
+aa8444
+a8...5
+
+frame hit anchor=4,1
+.....7
+a88444
+aa84.5
+aa8...
+aa....
+a8....
+
+frame faint anchor=4,3
+a8....
+aa8...
+aa8..5
+aa8444
+a8...7
+
+frame alert anchor=4,1
+aa8..7
+aa8444
+aa8..5
+a8....
+
+part fish/eyes/goby/small/v0
+
+frame rest anchor=0,0
+ed
+
+frame approach anchor=0,0
+ed
+
+frame windup anchor=0,0
+ed
+
+frame strike anchor=0,0
+ed
+
+frame recover anchor=0,0
+ed
+
+frame hit anchor=0,0
+ed
+
+frame faint anchor=0,0
+11
+
+frame alert anchor=0,0
+ed

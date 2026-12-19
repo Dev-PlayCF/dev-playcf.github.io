@@ -1,0 +1,276 @@
+palette
+colour 7400 5a472a
+colour 7401 655234
+colour 7402 71542e
+colour 7403 72603c
+colour 7404 815e35
+colour 7405 876842
+colour 7406 867352
+colour 7407 99784f
+colour 7408 9a8567
+colour 7409 ad8a5f
+colour 7410 ae9672
+colour 7411 c2a982
+ramp mudminnow 7400 7401 7402 7403
+ramp mudminnow-accent 7404 7405 7406 7407
+ramp mudminnow-under 7408 7409 7410 7411
+
+species mudminnow fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/mudminnow/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=40,13
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/mudminnow/small/v0
+
+frame rest anchor=7,3 attach=head:12,3,tail:0,3
+...887.........
+..8877333334444
+333223333222444
+555555335558888
+...988888889bbb
+....88...9b....
+
+frame approach anchor=6,3 attach=head:12,3,tail:0,3
+...8...........
+..8887....34444
+333277333322444
+555523333258888
+...955335589bbb
+....888888b....
+....88...9.....
+
+frame windup anchor=9,3 attach=head:12,3,tail:0,2
+..88...........
+333887.....4444
+555277..3332444
+...523333228888
+...955335559bbb
+....8833888....
+....8888.9b....
+
+frame strike anchor=4,3 attach=head:12,2,tail:0,5
+...........4444
+....87..3332444
+...877333228888
+..8823335559bbb
+33325533888....
+55558888.9b....
+...988.........
+
+frame recover anchor=6,4 attach=head:12,4,tail:0,4
+....87.........
+...8773333.....
+..8823333234444
+333255335522444
+555588888858888
+...988...989bbb
+..........b....
+
+frame hit anchor=9,5 attach=head:12,3,tail:0,5
+....873333.....
+...8773332344..
+...823335522444
+..8255888858844
+333588...989b88
+555988....b..bb
+
+frame faint anchor=7,0 attach=head:12,4,tail:0,4
+....88...9.....
+....888888b....
+...955335589bbb
+555523333258888
+333277333322444
+..8887....34444
+...8...........
+
+frame alert anchor=7,5 attach=head:12,3,tail:0,5
+..............4
+...........4444
+...887..3332448
+..887733322888b
+333223335559bb.
+55555533888....
+...98888.9b....
+....88.........
+
+part fish/head/mudminnow/small/v0
+
+frame rest anchor=0,2 attach=eye0:3,2
+444...
+.44888
+888888
+.bba8.
+
+frame approach anchor=0,2 attach=eye0:3,2
+444...
+.44888
+888888
+.bba8.
+
+frame windup anchor=0,2 attach=eye0:3,1
+444888
+.44888
+888a8.
+.bb...
+
+frame strike anchor=0,2 attach=eye0:3,1
+4448888
+.44888.
+888a8..
+.bb....
+
+frame recover anchor=0,2 attach=eye0:3,3
+.44...
+.44...
+888888
+.bb888
+...a8.
+
+frame hit anchor=0,1 attach=eye0:3,3
+.44...
+844...
+.8888.
+.bb888
+...a88
+
+frame faint anchor=0,2 attach=eye0:3,2
+.bb...
+888cc.
+.44cc8
+444cc8
+
+frame alert anchor=0,3 attach=eye0:3,2
+..4.88
+444888
+.4888.
+88ba..
+.b....
+
+part fish/tail/mudminnow/small/v0
+
+frame rest anchor=4,2
+.88...
+888833
+888855
+.888..
+
+frame approach anchor=4,4
+.8....
+888...
+8888..
+.88833
+..8855
+
+frame windup anchor=4,4
+.8....
+888...
+8888..
+.88833
+..8855
+
+frame strike anchor=4,2
+.88...
+888833
+888855
+.888..
+
+frame recover anchor=4,1
+..8.33
+.88855
+8888..
+8888..
+.8....
+
+frame hit anchor=4,1
+..8.33
+.88855
+8888..
+8888..
+.8....
+
+frame faint anchor=4,2
+.888..
+888855
+888833
+.88...
+
+frame alert anchor=4,1
+.88833
+888855
+8888..
+.88...
+
+part fish/eyes/mudminnow/small/v0
+
+frame rest anchor=0,0
+ed
+
+frame approach anchor=0,0
+ed
+
+frame windup anchor=0,0
+ed
+
+frame strike anchor=0,0
+ed
+
+frame recover anchor=0,0
+ed
+
+frame hit anchor=0,0
+ed
+
+frame faint anchor=0,0
+ee
+.d
+
+frame alert anchor=0,1
+.d
+e.

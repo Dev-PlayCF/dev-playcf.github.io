@@ -1,0 +1,275 @@
+palette
+colour 24040 a1655a
+colour 24041 c66f63
+colour 24042 cb826f
+colour 24043 b89489
+colour 24044 d48c75
+colour 24045 d39683
+colour 24046 c9a8a2
+colour 24047 dea995
+colour 24048 d4bab3
+colour 24049 e7baad
+colour 24050 e2c2ba
+colour 24051 ead1cb
+ramp cavefish 24040 24041 24042 24043
+ramp cavefish-accent 24044 24045 24046 24047
+ramp cavefish-under 24048 24049 24050 24051
+
+species cavefish fish small legs=0 eyes=0 iris=0 tail=1 head=1
+
+scaffold fish/cavefish/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+
+pose strike contact=40,14
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+
+part fish/torso/cavefish/small/v0
+
+frame rest anchor=8,4 attach=head:12,5,tail:0,4
+........8......
+.......8a8.....
+.....aabaaaabbb
+...aa8888888aaa
+aaa85554477788a
+...655244411558
+....55221133518
+.....6..88.88..
+
+frame approach anchor=7,3 attach=head:12,5,tail:0,2
+........8......
+.....a.8a8.....
+aaaaa8abaaaabbb
+...855888888aaa
+...65554477788a
+....55244411558
+.....622113351.
+........88.88..
+
+frame windup anchor=10,2 attach=head:12,4,tail:0,1
+a.......8.....b
+aaaaaaa8a8aabba
+...8588baa88aaa
+...655588877888
+....55244711558
+.....524443351.
+.....6.211.88..
+........88.....
+
+frame strike anchor=5,4 attach=head:13,3,tail:0,6
+........8........
+.......8a8aabbb.b
+......abaa88aaab.
+.....a88887788aa.
+...aa85447115588.
+...8552444335188.
+aaa6552211.88....
+....55..88.......
+.....6...........
+
+frame recover anchor=8,5 attach=head:12,6,tail:0,6
+........8......
+.......8a8.....
+......abaa.....
+.....a8888aabbb
+...aa8544788aaa
+...85524447788a
+aaa655221111558
+....55..8833518
+.....6.....88..
+
+frame hit anchor=10,7 attach=head:12,6,tail:0,8
+........8......
+.......8a8.....
+.......baa.....
+.....aa888aabb.
+.....8844788aab
+....a554447788a
+...a5522111155a
+...8552.8833518
+aaa656.....88.8
+
+frame faint anchor=8,0 attach=head:12,4,tail:0,3
+.....6..88.....
+....552211.88..
+...655244433518
+aaa855544711558
+...aa888887788a
+.....aabaa88aaa
+.......8a8aabb.
+........8......
+
+frame alert anchor=8,4 attach=head:12,4,tail:0,4
+........8.....b.
+.......8a8aabbab
+.....aabaa88aaa.
+...aa8888877888.
+aaa855544711558.
+...65524443351..
+....552211.88...
+.....6..88......
+
+part fish/head/cavefish/small/v0
+
+frame rest anchor=1,3
+.bbb....
+..aabb..
+..8aabab
+..588aa.
+..188a..
+8.......
+
+frame approach anchor=1,3
+.bbb.b..
+..aabbab
+7.8aaaa.
+1.588a..
+35188...
+88......
+
+frame windup anchor=1,4
+...b....
+.bbabbab
+..aaaba.
+7.888a..
+1.588a..
+351.....
+88......
+
+frame strike anchor=0,2
+.b.b...
+aabbabb
+8aaaa..
+588a...
+188....
+
+frame recover anchor=1,3
+.bbb....
+..aab...
+..8aab..
+..588bab
+..188aa.
+8....a..
+
+frame hit anchor=0,3
+.b.....
+.ab....
+.8ab...
+.5aab..
+.188ba.
+..88aab
+....a..
+
+frame faint anchor=0,2
+.188a..
+.588aa.
+.8aabab
+.aabb..
+bbb....
+
+frame alert anchor=0,4
+..b....
+.babbab
+.aaaba.
+.888a..
+.588a..
+.1.....
+
+part fish/tail/cavefish/small/v0
+
+frame rest anchor=4,3
+8.....
+888...
+..8a..
+...7aa
+..88..
+.88...
+
+frame approach anchor=4,3
+888...
+..8...
+..8a..
+.887aa
+...8..
+
+frame windup anchor=4,6
+8.....
+8.....
+888...
+..8...
+..8a..
+..87a.
+.888aa
+
+frame strike anchor=4,1
+888a..
+..87aa
+..88..
+.88...
+
+frame recover anchor=4,2
+8.....
+888a..
+..87aa
+..88..
+..8...
+.88...
+
+frame hit anchor=4,2
+8.....
+888a..
+..87aa
+..88..
+..8...
+.88...
+
+frame faint anchor=4,3
+.88...
+..8...
+..88..
+..87aa
+888a..
+8.....
+
+frame alert anchor=4,2
+8.....
+888a..
+..87aa
+..88..
+..8...
+.88...

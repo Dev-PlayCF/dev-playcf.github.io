@@ -1,0 +1,431 @@
+palette
+colour 7880 696350
+colour 7881 9e7a4e
+colour 7882 7f938e
+colour 7883 bf9328
+colour 7884 de9610
+colour 7885 acb489
+colour 7886 dfac24
+colour 7887 e0b932
+colour 7888 e6c848
+colour 7889 b6cbbf
+colour 7890 eae198
+colour 7891 dee8e1
+colour 7892 94aecc
+colour 7893 345793
+colour 7894 050304
+colour 7895 4571b0
+ramp reeffish 7880 7881 7882 7883
+ramp reeffish-accent 7884 7885 7886 7887
+ramp reeffish-under 7888 7889 7890 7891
+ramp reeffish-bone 7892 7893 7894 7895
+
+species reeffish fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/reeffish/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=40,13
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/reeffish/small/v0
+
+frame rest anchor=8,8 attach=head:12,8,tail:0,8
+........777.....
+......776779....
+.....779c7799...
+....477cc77979..
+....779cc77c977.
+...4779c977c9797
+..44779c977c977.
+4447799c977c977.
+774779bc977c977.
+444779bc977c977.
+..m477bc977c977.
+...m479c977c97..
+...mo479977b97..
+....moo4777977..
+......om...m7...
+...........m....
+
+frame approach anchor=7,9 attach=head:12,9,tail:0,9
+........777.....
+......77677.....
+.....779c779....
+.....77cc7799...
+....479cc77979..
+....779c977c977.
+...4779c977c9797
+..44799c977c977.
+444779bc977c977.
+774779bc977c977.
+444777bc977c977.
+..m4779c977c977.
+...m4479977c97..
+...mooo4777b97..
+....m.om...977..
+...........m7...
+...........m....
+
+frame windup anchor=9,7 attach=head:12,7,tail:0,6
+........7779...
+.....77767799..
+....4779c77979.
+....777cc77c977
+..44779cc77c979
+4444779c977c977
+7747799c977c977
+4447799c977c977
+..m779bc977c977
+...477bc977c97.
+...m47bc977c97.
+...mo49c977b97.
+....mo7997797..
+......o4777m7..
+......om...m...
+
+frame strike anchor=5,8 attach=head:13,7,tail:0,9
+........7779....
+......7767799...
+.....779c77979..
+....477cc77c9777
+....779cc77c979c
+....779c977c977c
+...4779c977c977c
+..44799c977c977c
+444779bc977c977c
+774779bc977c977.
+444777bc977c977.
+..m4479c977b977.
+...mo479977977..
+...mmoo4777m7...
+......om...m....
+
+frame recover anchor=8,8 attach=head:12,9,tail:0,7
+........777.....
+......77677.....
+.....779c779....
+....477cc7799...
+...4779cc77979..
+..44779c977c977.
+4447779c977c9797
+7747799c977c977.
+444779bc977c977.
+..m479bc977c977.
+...m77bc977c977.
+...m479c977c977.
+....o479977c97..
+....moo4777b97..
+......om...977..
+...........m7...
+...........m....
+
+frame hit anchor=10,9 attach=head:12,9,tail:0,10
+........777.....
+......77677.....
+......79c779....
+.....77cc7799...
+....479cc77979..
+....779c977c977.
+...4779c977c9797
+...4779c977c977c
+..4779bc977c977.
+444779bc977c977.
+774779bc977c977.
+4444779c977c977.
+..mm4779977c977.
+...mo4om777b97..
+....mo.....m77..
+...........m....
+
+frame faint anchor=8,5 attach=head:12,7,tail:0,8
+...........m....
+......om...m7...
+....moo4777977..
+....o479977b9779
+...m479c977c97c.
+...m77bc977c97c.
+..m479bc977c97c.
+444779bc977c97c.
+7747799c977c97c.
+4447779c977c97..
+..44779c977c97..
+...4779cc77c97..
+....477cc7797...
+.....779c7799...
+......776779....
+........777.....
+
+frame alert anchor=8,8 attach=head:12,7,tail:0,9
+........7779....
+......7767799...
+.....779c77979..
+....477cc77c9777
+....779cc77c979.
+....779c977c977.
+...4779c977c977.
+..44799c977c977.
+444779bc977c977.
+774779bc977c97..
+444777bc977c97..
+..m4479c977b97..
+...mo47997797...
+...mmoo4777m7...
+......om...m....
+
+part fish/head/reeffish/small/v0
+
+frame rest anchor=2,4 attach=eye0:6,4
+....7....
+.c9797...
+.c977c7..
+.c977c79.
+.c977c887
+.c977c997
+.c977c99.
+.c977b9..
+.b9779...
+7977.....
+.m7......
+.m.......
+
+frame approach anchor=1,4 attach=eye0:5,4
+...7....
+c9797...
+c977c7..
+c977c79.
+c977c887
+c977c997
+c977c99.
+c977b9..
+b9779...
+977.....
+m7......
+m.......
+
+frame windup anchor=2,4 attach=eye0:6,3
+....7....
+.c9797...
+.c977c79.
+.c977c887
+.c977c997
+.c977c99.
+.c977c9..
+.c977b9..
+.b9779...
+7977.....
+7m7......
+.m.......
+
+frame strike anchor=3,4 attach=eye0:6,3
+....77....
+.c979c7...
+....7c7977
+....7c887.
+....7c99..
+....7c99..
+.c977b9...
+.c9779....
+.b977.....
+7977......
+.m7.......
+.m........
+
+frame recover anchor=1,4 attach=eye0:5,4
+...7....
+c9797...
+c977c7..
+c977c79.
+c977c887
+c977c997
+c977c99.
+c977b9..
+b9779...
+977.....
+m7......
+m.......
+
+frame hit anchor=1,4 attach=eye0:5,5
+...7....
+c9797...
+...7c7..
+c977c7..
+c977c99.
+c977c887
+c977c997
+c977b99.
+b9779...
+m77.....
+m.......
+
+frame faint anchor=2,5 attach=eye0:6,4
+...7.....
+....79...
+.c97cccc.
+.c97ccccc
+.c97ccccc
+.c97cccc.
+.c97ccc..
+.c977c7..
+.c9797...
+.c977....
+7979.....
+799......
+79.......
+7........
+
+frame alert anchor=2,4 attach=eye0:6,3
+....77...
+.c979c7..
+.c977c797
+.c977c887
+.c977c99.
+.c977c99.
+.c977b9..
+.c9779...
+.b977....
+7977.....
+7m7......
+.m.......
+
+part fish/tail/reeffish/small/v0
+
+frame rest anchor=4,3
+m.....
+oom...
+..o744
+...o77
+..o744
+mm7...
+m.....
+
+frame approach anchor=4,1
+mom744
+..oo77
+..o744
+..o...
+mm7...
+
+frame windup anchor=4,6
+m.....
+o.....
+oo....
+.mm...
+..o7..
+...o44
+mmo777
+m.7.44
+m.....
+
+frame strike anchor=4,2
+m.....
+oom744
+..oo77
+..o744
+..o...
+mm7...
+m.....
+
+frame recover anchor=4,4
+m.....
+oom...
+..o...
+..o744
+..oo77
+mm7744
+m.....
+
+frame hit anchor=4,2
+m.....
+oom744
+..oo77
+..o744
+..o...
+mm7...
+m.....
+
+frame faint anchor=4,4
+m.....
+mm7...
+..o...
+..o744
+..oo77
+oom744
+m.....
+
+frame alert anchor=4,2
+m.....
+ooo744
+...o77
+mm7744
+m.....
+
+part fish/eyes/reeffish/small/v0
+
+frame rest anchor=0,0
+ed
+
+frame approach anchor=0,0
+ed
+
+frame windup anchor=0,0
+ed
+
+frame strike anchor=0,0
+ed
+
+frame recover anchor=0,0
+ed
+
+frame hit anchor=0,0
+ed
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,0
+ed

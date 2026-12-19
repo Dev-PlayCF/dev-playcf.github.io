@@ -1,0 +1,216 @@
+palette
+colour 396 786243
+colour 397 867453
+colour 398 907953
+colour 399 978460
+colour 400 a08a62
+colour 401 ac8e62
+colour 402 ab9871
+colour 403 b89d6e
+colour 404 bda47b
+colour 405 c5af86
+colour 406 ceb991
+colour 407 d7c59d
+ramp sanddollar 396 397 398 399
+ramp sanddollar-accent 400 401 402 403
+ramp sanddollar-under 404 405 406 407
+
+species sanddollar radial small legs=0 eyes=0 iris=0 tail=0 head=0
+
+scaffold radial/sanddollar/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+
+pose strike contact=37,16
+entry torso 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+
+part radial/torso/sanddollar/small/v0
+
+frame rest anchor=10,8
+.......88888........
+....888aaaaa88......
+....8aaaaaaaaa88....
+.88a2aaaaaaaaaa.8...
+.8aaacaaaaaaca2a8...
+88aaa3caaaa3caaaa8..
+8aaaaac33aacaaaaa88.
+8aaaaa3c3a3caaaaaa8.
+8aaaaa333a3aaaaaaa8.
+8aaaaaaa333aaaaaaa88
+88aaaaaaa3333ccaaa88
+88aaaa33a3a3333cca88
+88aaaccaa3aa3aaaaa88
+882ccaaa333aaaaa2a88
+8.aaaaaa3c3aaaaaa.88
+.88aaaaa3c3aaaaa888.
+..88aaaaacaaaaaa88..
+..888aaaacaaaaa888..
+...8888882a888888...
+.....8888.88888.....
+.......888888.......
+
+frame approach anchor=10,6
+......8888a8888.......
+.....8aaaaaaaa.8......
+...88aaaaaaaaa2a88....
+...8aaaaaaaacaaaa88...
+..822aaaaaa3caaaaa8...
+.8aaacaaaaac3aaaaa88..
+.8aaaac33a3c3aaaaa88..
+8aaaaaac3333aaaaaa888.
+8aaaaaaaa333a333cca88.
+.8aaaaaaaa3333ccaaa888
+.8aaaaa33333aa3aa22888
+.88aaa3c3333aaaaaa8.8.
+.88aaac33a3c3aaaaa888.
+..882caaaa3c3aaaa888..
+..8.aaaaaaacaaaaa888..
+..8888aaaaacaaa8888...
+...88888aaaa2a888.....
+.....8888888.888......
+......88888...........
+
+frame windup anchor=10,8
+........888......
+.....88.88a888...
+....88a2aaaaaa8..
+....8aacaaaaaaa..
+...8aaac3aaaaaa8.
+...8aaac3aaacaa..
+..88aaa3c3ac3a2a.
+..8aaaa3c33caaaa8
+.88aaaa333c3aaaa8
+.88aaaaa33aaaaaa8
+888aa3333aaaaaa88
+8.2ccca333c3aaa8.
+88aaaaa3aa3cca88.
+88aaaa3caaaaac88.
+.88aaac3aaaaa88..
+.88aaacaaaaa288..
+.888ac3aaaaa.8...
+..8882aaaaa88....
+..888.aaaa88.....
+...88888888......
+......8..........
+
+frame strike anchor=9,6
+............8........
+.......8888888888....
+......88aaaa2aa888...
+....88aaaacaaaaaa88..
+...8aaaaaacaaaaaa888.
+..8aaaaaa3c3aaaaaa88.
+..8aaaaaa3c3aaaaca888
+.822cc33a333a3cca2288
+88aaaacc3a3a3c3aaaa.8
+8aaaaaa33333aaaaaa88.
+.aaaaaaaa333aaaaaa88.
+.8aaaaa333a3caaaaa88.
+..8aaaa3c3a3caaaa88..
+..88aa3caaaa3caa888..
+...88acaaaaaaca888...
+...882aaaaaaa2.888...
+....8.8888a88888.....
+....8888888888.......
+........8............
+
+frame recover anchor=9,8
+.........8..........
+.....8888a8888......
+...888aaaaaaa.8.....
+...8aaaaaaaaa2a8....
+.8a2aaaaaaacaaa88...
+88aacaaaaa3caaaa88..
+8aaaaccaaac3aaaaa8..
+8aaaa33ca3c3aaaaa88.
+8aaaaa33333aaaaaa88.
+88aaaaaa333a3aaaa88.
+88aaaaaaa333ccccca8.
+88aaaa33333a3aaaaa88
+.8aaa3c3333aaaaa2a88
+.88aac33a3c3aaaaa.88
+.882caaaa3c3aaaaa88.
+.8.aaaaaa3caaaaa888.
+..888aaaaacaaaaa88..
+...888aaaaca888888..
+....888888288888....
+.....88888.888......
+.........8..........
+
+frame hit anchor=11,6
+....8888...........
+...88aaa.8.........
+..88aaaa2a88.......
+..aaaaacaaaa8......
+.8aaaaac3aaaa8.....
+..aaaaa3caaaaa8....
+8a2ccaa3c3aaaa88...
+8aaaacca33a3cca88..
+.8aaaa33333c3aa288.
+.8aaaaaaa3333aaa.8.
+..8aaaaaa33aaaaa88.
+...8aaaac3333aaaa88
+....8aaac3ac3aaaa88
+.....8aacaaacaaa888
+.....882caaac3aa88.
+......8.aaaaac2888.
+.......8888a888.88.
+.........8888888...
+...........8888....
+
+frame faint anchor=10,0
+.............8......
+.........8aaaa.888..
+......aaaaaca2aaa88.
+...8aaaaaa3caaaaa888
+...2ccaaa3c3aaccca88
+88aaa3cca33acc3a2a88
+8aaaaa3333333aaaa.8.
+88aaaa33333aaaaaa88.
+88aaa3c3a3caaaaa88..
+.88accaaaacaaa88....
+.8.2aaaaaa.a88......
+.88888a888..........
+.....8..............
+
+frame alert anchor=9,8
+.......8888......
+....88.888a888...
+....88a2aaaaaa8..
+...88aacaaaaaaa..
+...aaaacaaaaaaa8.
+...aaaac3aaacaa..
+..8aaaa3caac3a2a.
+..aaaaa3ca3caaaa8
+.8aaaaa333c3aaaa8
+.8aaaaaa33aaaaaa8
+88aaa3333aaaaaaa8
+822ccc33333caaa88
+.aaaa3a33a33caa88
+8aaaaa3c3aaaaca88
+.8aaaac33aaaaa88.
+.8aaaac3aaaa2a88.
+.8aaac3aaaaaa.8..
+..88acaaaaa8888..
+..8882aaaa8888...
+...88.888888.....
+.......8888......

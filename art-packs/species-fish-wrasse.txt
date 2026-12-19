@@ -1,0 +1,399 @@
+palette
+colour 566080 4d5143
+colour 566081 596b57
+colour 566082 87633c
+colour 566083 746c53
+colour 566084 727d63
+colour 566085 9f6f49
+colour 566086 8a7e62
+colour 566087 888d67
+colour 566088 b07e58
+colour 566089 ba8e68
+colour 566090 ae9c71
+colour 566091 c6b289
+colour 566092 2d6051
+colour 566093 6d9266
+colour 566094 b98397
+colour 566095 d8c29b
+ramp wrasse 566080 566081 566082 566083
+ramp wrasse-accent 566084 566085 566086 566087
+ramp wrasse-under 566088 566089 566090 566091
+ramp wrasse-bone 566092 566093 566094 566095
+
+species wrasse fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/wrasse/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=43,13
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/wrasse/small/v0
+
+frame rest anchor=10,5 attach=head:16,5,tail:0,5
+........5588885....
+...557788552222255.
+.788552222255877775
+.522552255558877775
+7755522288877799955
+58879888979966559mn
+5abb9b999b9966699mn
+.bbbbbb99bb96669a9.
+...55777bbba6669bc.
+....55577....66bc..
+............a9.....
+
+frame approach anchor=9,5 attach=head:16,5,tail:0,4
+...55...5588885....
+.78857788552222255.
+.522552222255877775
+7755552255558877775
+5887922288877799955
+5abb9888979966559mn
+.bbbbb999b9966699mn
+...55bb99bb96669a9.
+....5777bbba6669bc.
+.....5577....66bc..
+............a9.....
+
+frame windup anchor=12,5 attach=head:16,6,tail:0,2
+.785577............
+752855288552.......
+575255222225222255.
+5885522255555877775
+.ab7988288878877775
+.bbb9b9897997799955
+...bbbb99b9966559mn
+...557799bb966699mn
+....5557bbba6669a9.
+.......77...6669bc.
+.............66cc..
+............a9.....
+
+frame strike anchor=6,7 attach=head:15,5,tail:0,7
+............85....
+.......5588822255.
+....77885522877775
+..5552222255877775
+788552255558799955
+5225222888776559mn
+7555888979966699m.
+8879b999b996669a9.
+abb9bb99bb96669bc.
+bbbb777bbba666bc..
+..555577...99.....
+...5.......a......
+
+frame recover anchor=10,4 attach=head:16,5,tail:0,7
+............885....
+........5588222255.
+.....77885525877775
+...5552222258877775
+.788552255557799955
+.5225222888766559mn
+77555888979966699mn
+58879b999b996669a9.
+5abb9bb99bb96669bc.
+.bbbb777bbba666bc..
+...555577..........
+....5..............
+
+frame hit anchor=12,9 attach=head:16,6,tail:0,8
+........55888......
+.......88552285....
+.....7722225522255.
+...555225555887777.
+...8552288877877775
+.782522897996799955
+.52558899b9966559m5
+77579b999bb966699mn
+588b9bb7bbba6669a9n
+5abbb7777....669bc.
+.bb5555.....a66bc..
+....5........9.....
+
+frame faint anchor=11,3 attach=head:16,5,tail:0,5
+............a9......
+....5........66bc...
+...555577...6669bccc
+.bbbb777bbba6669a9o.
+5abb9bb99bb966699mn.
+58879b999b9966559mn.
+7755588897997799955.
+.522522288878877775.
+.78855225555587777..
+...555222225222255..
+.....7788552885.....
+........5588........
+
+frame alert anchor=10,7 attach=head:16,5,tail:0,8
+..............55...
+...........5572255.
+........55822277775
+.....77885555877775
+...5552222258899955
+.7885522555777559mn
+.5225222888966699m.
+7755588897996669a9.
+58879b999b99666699.
+5abb9bb99bba6666b..
+.bbbb777bbb..6b....
+...555577...a9.....
+....5..............
+
+part fish/head/wrasse/small/v0
+
+frame rest anchor=1,4 attach=eye0:5,3
+..5......
+..75.....
+.775577..
+.95558885
+.9mnm889b
+.9mnnmn9c
+9a9oomnb.
+9bccc....
+bc.......
+
+frame approach anchor=1,4 attach=eye0:5,3
+..5......
+..75.....
+.775577..
+.95558885
+.9mnm889b
+.9mnnmn9c
+9a9oomnb.
+9bccc....
+bc.......
+
+frame windup anchor=2,4 attach=eye0:6,3
+...5......
+...75.....
+..77557...
+..955587..
+..9mnm8885
+..9mnnm89b
+.9a9oomn9c
+.9bccc.nb.
+6cc.......
+
+frame strike anchor=2,4 attach=eye0:6,2
+..55.......
+..775.77...
+..77558885.
+..95558888b
+..9mnmmn1..
+.99mnnmncc.
+.9a9oo.....
+.9bccc.....
+6bc........
+
+frame recover anchor=1,4 attach=eye0:5,3
+..5......
+..75.....
+.775577..
+.95558885
+.9mnm889b
+.9mnnmn9c
+9a9oomnb.
+9bccc....
+bc.......
+
+frame hit anchor=1,4 attach=eye0:5,4
+..5......
+..7......
+.775.....
+.95557...
+.9m5587..
+.9mnm888.
+.a9nnm895
+9bcoomn9b
+bc.cc.nbc
+
+frame faint anchor=1,3 attach=eye0:5,3
+..ccc....
+.a9oomnb.
+.9mnnmn9c
+.9mnmcc9b
+.95557785
+.775577..
+7775.....
+255......
+
+frame alert anchor=2,4 attach=eye0:6,2
+..55......
+..77557785
+..7755889b
+..955m889c
+..9mnnmnb.
+.99mnomn..
+.9a9oc....
+.699c.....
+66b.......
+b.........
+
+part fish/tail/wrasse/small/v0
+
+frame rest anchor=5,3
+87....7
+8577..5
+8555777
+5575558
+787555a
+8577..b
+87.....
+8......
+
+frame approach anchor=5,5
+87.....
+85.....
+8577..7
+55557.5
+7875577
+8575558
+8777.5a
+8.....b
+
+frame windup anchor=5,5
+87.....
+85.....
+857....
+5557..7
+7875775
+8575557
+8775558
+8..7..a
+......b
+
+frame strike anchor=6,3
+......78
+......52
+8777.775
+85557588
+857555ab
+55755.bb
+7877....
+85......
+87......
+8.......
+
+frame recover anchor=5,3
+87....7
+8577..5
+8555777
+5575558
+787555a
+8577..b
+87.....
+8......
+
+frame hit anchor=5,3
+......7
+......5
+8777.77
+8555758
+857555a
+55755.b
+7877...
+85.....
+87.....
+8......
+
+frame faint anchor=5,4
+8......
+87.....
+8577..b
+787555a
+5575558
+8555777
+8577..5
+87....7
+
+frame alert anchor=5,3
+......7
+87....5
+8577777
+8555558
+557555a
+7875..b
+8577...
+87.....
+8......
+
+part fish/eyes/wrasse/small/v0
+
+frame rest anchor=0,0
+ed
+dd
+
+frame approach anchor=0,0
+ed
+dd
+
+frame windup anchor=0,0
+e.
+dd
+.d
+
+frame strike anchor=0,0
+ed.
+ddd
+
+frame recover anchor=0,0
+ed
+dd
+
+frame hit anchor=0,0
+e.
+dd
+.d
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,0
+ed
+dd

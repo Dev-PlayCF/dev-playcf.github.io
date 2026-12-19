@@ -1,0 +1,286 @@
+palette
+colour 13440 4a3c2a
+colour 13441 856a46
+colour 13442 b29b6d
+colour 13443 d7c396
+colour 13444 474632
+colour 13445 777248
+colour 13446 9c956b
+colour 13447 c9bb8b
+colour 13448 675940
+colour 13449 978465
+colour 13450 bea885
+colour 13451 e2d3ab
+ramp limpet 13440 13441 13442 13443
+ramp limpet-accent 13444 13445 13446 13447
+ramp limpet-under 13448 13449 13450 13451
+
+species limpet gastropod small legs=0 eyes=1 iris=0 tail=0 head=1 template=gastropod eyeHighlight=82
+
+scaffold gastropod/limpet/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry back 0 rest 0 0
+entry head 0 rest 0 0
+entry headFeature 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry back 0 approach 0 0
+entry head 0 approach 0 0
+entry headFeature 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry back 0 recover 0 0
+entry head 0 recover 0 0
+entry headFeature 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry back 0 hit 0 0
+entry head 0 hit 0 0
+entry headFeature 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry back 0 faint 0 0
+entry head 0 faint 0 0
+entry headFeature 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry back 0 alert 0 0
+entry head 0 alert 0 0
+entry headFeature 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part gastropod/torso/limpet/small/v0
+
+frame rest anchor=12,-9 attach=back:11,0,head:19,0
+bbbaaaaaaaaaaabbbbbb
+.bbbbbcbbbbbbbccccb.
+....bbbbccccccbb....
+
+frame approach anchor=12,-6 attach=back:10,3,head:19,0
+...................bb
+...........aaaabbbbb.
+...aaaaaaaabbbbcccc..
+bbbbbbcbbbbccccbb....
+.bb.bbbbccc..........
+
+frame recover anchor=12,-7 attach=back:11,2,head:19,2
+bbbaa..............
+.bbbbaaaaaaaabb....
+....bbcbbbbbbccbbbb
+.....bbbcccccbbccb.
+
+frame hit anchor=12,-9 attach=back:11,0,head:18,0
+bbbaaaaaaaaabbbbb
+.bbbbcbbbbbbcccb.
+...bbbbcccccbb...
+
+frame faint anchor=12,-10 attach=back:11,-1,head:19,-1
+bbbaaaaaaaaaabbbbbb
+.bbbbbcbbbbbbccccb.
+....bbbbcccccbb....
+
+frame alert anchor=12,-7 attach=back:11,2,head:19,1
+................bbbb
+.....aaaaaaaaabbccb.
+bbbaabcbbbbbbbcc....
+.bbbbbbbccccccbb....
+....b...............
+
+part gastropod/back/limpet/small/v0
+
+frame rest anchor=12,11
+.............44........
+...........33443.......
+.........73324333......
+.......73323423433.....
+......7332234233433....
+....7333223422233332...
+...773322343262334332..
+..7332233432662343322..
+.773223343266723343323.
+.332223443266723343223.
+22226344322677233432232
+..22233222233223332222.
+......222222222222.....
+
+frame approach anchor=11,13
+..............44........
+............33443.......
+...........3324333......
+.........7333423433.....
+.......73323342334332...
+......7332234222333332..
+....733322343262334322..
+....7332234326623433323.
+...73223343266723343223.
+..7322334326667233432232
+.7732234432667723343222.
+.3326344322633223332....
+2222233222232222222.....
+..22..222222............
+
+frame recover anchor=12,12
+............44........
+...........3443.......
+.........7324333......
+.......733242343......
+....7373322423343.....
+...773332232223333....
+..73323223426233332...
+.7732223343662344332..
+.3322233432672333322..
+222263344326723343323.
+..2223443227723343223.
+......3222232233432232
+......222222222232222.
+................2.....
+
+frame hit anchor=12,11
+...........44.......
+..........3443......
+........7324333.....
+......7332423433....
+.....73322423343....
+....3332232223332...
+...733223426233432..
+..7322334366234322..
+.773233432672334323.
+.332234432672334223.
+22223443227723342232
+..22332222322333222.
+.....22222222222....
+
+frame faint anchor=12,10
+............44........
+...........3443.......
+.........7324333......
+.......7332423433.....
+......733224233433....
+....733322322233332...
+...77332234262334332..
+..733223343662343322..
+.77322334326723343323.
+.33222344326723343223.
+2222634432277233432232
+..2223322223223332222.
+......22222222222.....
+
+frame alert anchor=12,12
+.............44........
+...........33443.......
+.........733243333.....
+.......733234234333....
+......73322342334332...
+......332234222334332..
+....73322343262333322..
+...7732334326623443323.
+..73323343266723343223.
+.7732234432667233432232
+.332224432267723332222.
+222263322223322332.....
+..222322222222222......
+
+part gastropod/head/limpet/small/v0
+
+frame rest anchor=1,1 attach=eye0:1,1,feature:2,1
+.bb.
+bbbb
+.bbb
+
+frame approach anchor=0,1 attach=eye0:1,1,feature:2,1
+.bbb.
+bbbbc
+.bb..
+
+frame recover anchor=2,1 attach=eye0:1,1,feature:2,1
+.bb.
+bbbb
+.bb.
+
+frame hit anchor=2,0 attach=eye0:1,1,feature:3,0
+.bb
+bbb
+.bb
+
+frame faint anchor=3,2 attach=eye0:3,2,feature:4,3
+abbbb.
+bccccb
+bccccb
+.bbbba
+...cc.
+
+frame alert anchor=0,3 attach=eye0:1,1,feature:2,1
+.bb
+.bb
+bbb
+bb.
+
+part gastropod/headFeature/limpet/small/v0
+
+frame rest anchor=0,2
+...b
+.bbb
+bbbb
+bbbb
+
+frame approach anchor=0,3
+....c
+..bbb
+.bbb.
+bbbb.
+.bbbb
+
+frame recover anchor=0,2
+...b
+.bbb
+bbbb
+bbbb
+
+frame hit anchor=1,1
+..b
+.bb
+bbb
+
+frame faint anchor=0,1
+..b.
+bbb.
+bbbb
+
+frame alert anchor=0,4
+...c
+...b
+.b.b
+.bbb
+bbbb
+
+part gastropod/eyes/limpet/small/v0
+
+frame rest anchor=0,0
+d
+
+frame approach anchor=0,0
+d
+
+frame recover anchor=0,0
+d
+
+frame hit anchor=0,0
+d
+
+frame faint anchor=1,0
+dd
+
+frame alert anchor=0,0
+d

@@ -1,0 +1,758 @@
+palette
+colour 579200 3d2e1e
+colour 579201 6e512a
+colour 579202 916f45
+colour 579203 b28b53
+colour 579204 5b5144
+colour 579205 867e74
+colour 579206 b3a089
+colour 579207 d8c6b0
+colour 579208 4e402f
+colour 579209 725f47
+colour 579210 a08766
+colour 579211 c4ab88
+colour 579212 fff0bf
+ramp cicada 579200 579201 579202 579203
+ramp cicada-accent 579204 579205 579206 579207
+ramp cicada-under 579208 579209 579210 579211
+
+species cicada insect small legs=6 eyes=1 iris=0 tail=0 eyeHighlight=579212
+
+scaffold insect/cicada/small origin=24,16
+
+pose rest
+entry farWings 0 rest 0 0
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry torso 0 rest 0 0
+entry nearWings 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farWings 0 approach 0 0
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry farLimbs 2 approach 0 0
+entry torso 0 approach 0 0
+entry nearWings 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 2 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farWings 0 windup 0 0
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry torso 0 windup 0 0
+entry nearWings 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=39,17
+entry farWings 0 strike 0 0
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry torso 0 strike 0 0
+entry nearWings 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farWings 0 recover 0 0
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry torso 0 recover 0 0
+entry nearWings 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farWings 0 hit 0 0
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry farLimbs 2 hit 0 0
+entry torso 0 hit 0 0
+entry nearWings 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 2 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farWings 0 faint 0 0
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry torso 0 faint 0 0
+entry nearWings 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farWings 0 alert 0 0
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry farLimbs 2 alert 0 0
+entry torso 0 alert 0 0
+entry nearWings 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 2 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part insect/farWings/cicada/small/v0
+frame rest anchor=12,2
+.....777777..
+..7776666666.
+.66665555....
+65555........
+
+frame approach anchor=12,5
+.677.77......
+656676677....
+..556556677..
+....5..5566..
+...........6.
+.............
+
+frame windup anchor=12,3
+.....7777....
+.6777666677..
+656665555666.
+..555........
+
+frame strike anchor=12,7
+..7..........
+666777.......
+.5566677.....
+...5556677...
+......55667..
+........5.66.
+.............
+.............
+
+frame recover anchor=12,4
+.....7.......
+.677767777...
+65666566667..
+..555.555.66.
+.............
+
+frame hit anchor=12,5
+..7...7......
+.66777677....
+65566656677..
+...555.5566..
+...........6.
+.............
+
+frame faint anchor=12,1
+65555........
+.66665555....
+..7776666666.
+.....777777..
+
+frame alert anchor=12,3
+..77777777...
+.6666666667..
+655555555.66.
+.............
+
+part insect/farLimbs/fore-cicada/small/v0
+frame rest anchor=0,0
+55.
+.5.
+.55
+..5
+..5
+
+frame approach anchor=0,0
+55..
+.55.
+..5.
+..55
+...5
+
+frame windup anchor=0,0
+5
+5
+5
+5
+5
+5
+
+frame strike anchor=0,0
+55...
+.555.
+...5.
+...55
+....5
+
+frame recover anchor=0,0
+55.
+.5.
+.55
+..5
+..5
+
+frame hit anchor=0,0
+5
+5
+5
+5
+5
+5
+
+frame faint anchor=0,4
+.5
+.5
+55
+5.
+5.
+
+frame alert anchor=0,0
+55..
+.55.
+..5.
+..55
+...5
+
+part insect/farLimbs/hind-cicada/small/v0
+frame rest anchor=4,0
+...99
+...9.
+9.99.
+999..
+
+frame approach anchor=6,0
+....999
+.9999..
+99.....
+
+frame windup anchor=3,0
+..99
+..9.
+999.
+99..
+
+frame strike anchor=6,0
+....999
+.9999..
+99.....
+
+frame recover anchor=4,0
+...99
+9999.
+9....
+
+frame hit anchor=4,0
+...99
+9999.
+9....
+
+frame faint anchor=6,2
+9999...
+...999.
+.....99
+
+frame alert anchor=5,0
+...999
+9999..
+9.....
+
+part insect/farLimbs/mid-cicada/small/v0
+frame rest anchor=0,0
+55..
+.55.
+..5.
+..55
+...5
+
+frame approach anchor=0,0
+55..
+.55.
+..5.
+..55
+...5
+
+frame windup anchor=0,0
+5.
+5.
+55
+.5
+.5
+
+frame strike anchor=4,0
+...55
+...5.
+..55.
+.55..
+55...
+
+frame recover anchor=0,0
+55..
+.55.
+..5.
+..55
+...5
+
+frame hit anchor=0,0
+5.
+5.
+55
+.5
+.5
+
+frame faint anchor=0,4
+.5
+.5
+55
+5.
+5.
+
+frame alert anchor=4,0
+...55
+...5.
+..55.
+.55..
+55...
+
+part insect/torso/cicada/small/v0
+frame rest anchor=7,0 attach=far0:10,5,far1:2,7,far2:6,6,near0:12,5,near1:4,6,near2:8,6,head:11,4,wing:9,4
+..............
+..............
+........433...
+......3443333.
+....3333323333
+..433233333222
+.33223322222..
+222222211.....
+.11111........
+
+frame approach anchor=6,0 attach=far0:10,4,far1:2,6,far2:6,5,near0:12,4,near1:4,5,near2:8,5,head:12,3,wing:9,3
+..............
+........433...
+......3443333.
+....3333322333
+..433233333322
+.33223322222..
+222222211.....
+.11111........
+
+frame windup anchor=8,0 attach=far0:10,4,far1:2,6,far2:6,5,near0:12,4,near1:4,5,near2:8,5,head:10,4,wing:9,3
+..............
+........433...
+......3443333.
+....3333322333
+..433233333222
+.33223322222..
+222222211.....
+.11111........
+
+frame strike anchor=5,0 attach=far0:10,3,far1:2,5,far2:6,4,near0:12,3,near1:4,4,near2:8,4,head:13,2,wing:9,2
+........433...
+......3443333.
+....3333322333
+..433233333322
+.33223322222..
+222222211.....
+.11111........
+
+frame recover anchor=7,0 attach=far0:10,5,far1:2,7,far2:6,6,near0:12,5,near1:4,6,near2:8,6,head:12,4,wing:9,4
+..............
+..............
+........433...
+......3443333.
+....3333322333
+..433233333322
+.33223322222..
+222222211.....
+.11111........
+
+frame hit anchor=8,0 attach=far0:10,3,far1:2,7,far2:6,5,near0:12,3,near1:4,5,near2:8,5,head:10,1,wing:9,3
+..........3...
+........43333.
+......34433333
+....3333323222
+...332333322..
+..42233222....
+.33222211.....
+222111........
+.11...........
+
+frame faint anchor=7,0 attach=far0:10,7,far1:2,5,far2:6,6,near0:12,7,near1:4,6,near2:8,6,head:11,8,wing:9,8
+..............
+..............
+..............
+..............
+.11111........
+222222211.....
+.33223322222..
+..433233333222
+....3333323333
+......3443333.
+........433...
+
+frame alert anchor=7,0 attach=far0:10,5,far1:2,7,far2:6,6,near0:12,5,near1:4,6,near2:8,6,head:11,2,wing:9,4
+..............
+..............
+........4333..
+......3443333.
+....3333323333
+..433233333222
+.33223322222..
+222222211.....
+.11111........
+
+part insect/nearWings/cicada/small/v0
+frame rest anchor=13,1
+.........8887.
+.....88777776.
+..8877766766..
+.8776677766...
+877777666.....
+.77666........
+
+frame approach anchor=13,3
+..88.88.......
+887777777888..
+.777667667777.
+.776776777666.
+....66.6666...
+
+frame windup anchor=13,1
+.....887.8887.
+..88777677776.
+.87766776766..
+87777766766...
+.77666..6.....
+
+frame strike anchor=13,4
+.888.8........
+87777787.8....
+.77766767788..
+..76777767777.
+....666676666.
+........6.6...
+
+frame recover anchor=13,2
+.........88...
+..88788777787.
+.877677667676.
+877776777666..
+.77667666.....
+.....6........
+
+frame hit anchor=13,3
+.........8....
+..88.8877788..
+.877777667777.
+8777667776666.
+.77677666.6...
+....66........
+
+frame faint anchor=13,4
+.77666........
+877777666.....
+.8776677766...
+..8877766766..
+.....88777776.
+.........8887.
+
+frame alert anchor=13,2
+.........8....
+.....88777887.
+.888777667776.
+877766777666..
+.77777666.6...
+..7666........
+
+part insect/nearLimbs/fore-cicada/small/v0
+frame rest anchor=0,0
+33...
+.33..
+..33.
+...3.
+...33
+....3
+
+frame approach anchor=0,0
+3...
+33..
+.33.
+..3.
+..33
+...3
+
+frame windup anchor=0,0
+3...
+33..
+.33.
+..3.
+..33
+...3
+
+frame strike anchor=0,0
+333.....
+..333...
+....33..
+.....33.
+......33
+.......3
+
+frame recover anchor=0,0
+33....
+.33...
+..33..
+...33.
+....33
+.....3
+
+frame hit anchor=0,0
+3..
+33.
+.3.
+.33
+..3
+..3
+
+frame faint anchor=0,5
+....3
+...33
+...3.
+..33.
+.33..
+33...
+
+frame alert anchor=0,0
+33....
+.333..
+...333
+.....3
+
+part insect/nearLimbs/hind-cicada/small/v0
+frame rest anchor=3,0
+.333
+.3..
+33..
+3...
+3...
+
+frame approach anchor=1,0
+33
+3.
+3.
+3.
+3.
+
+frame windup anchor=1,0
+33
+3.
+3.
+3.
+3.
+
+frame strike anchor=4,0
+..333
+.33..
+.3...
+33...
+3....
+
+frame recover anchor=2,0
+.33
+.3.
+33.
+3..
+3..
+
+frame hit anchor=1,0
+33
+3.
+3.
+3.
+3.
+
+frame faint anchor=4,4
+3....
+33...
+.3...
+.33..
+..333
+
+frame alert anchor=3,0
+.333
+.3..
+33..
+3...
+3...
+
+part insect/nearLimbs/mid-cicada/small/v0
+frame rest anchor=1,0
+aa
+a.
+a.
+a.
+a.
+
+frame approach anchor=2,0
+.aa
+.a.
+aa.
+a..
+a..
+
+frame windup anchor=0,0
+a.
+a.
+aa
+.a
+.a
+
+frame strike anchor=0,0
+aa.
+.a.
+.aa
+..a
+..a
+
+frame recover anchor=1,0
+aa
+a.
+a.
+a.
+a.
+
+frame hit anchor=0,0
+a.
+a.
+aa
+.a
+.a
+
+frame faint anchor=0,4
+.a
+.a
+aa
+a.
+a.
+
+frame alert anchor=1,0
+aa
+a.
+a.
+a.
+a.
+
+part insect/head/cicada/small/v0
+frame rest anchor=0,2 attach=eye0:3,1
+..443.
+.34333
+333333
+.32222
+..222.
+
+frame approach anchor=0,2 attach=eye0:3,1
+..443.
+.34333
+333333
+.32222
+..222.
+
+frame windup anchor=0,2 attach=eye0:3,1
+..343.
+.34333
+333333
+.32222
+..222.
+
+frame strike anchor=0,2 attach=eye0:3,1
+..443.
+.44333
+333333
+.33322
+..2333
+
+frame recover anchor=0,2 attach=eye0:3,1
+..443.
+.34333
+333333
+.33322
+..2333
+
+frame hit anchor=0,2 attach=eye0:3,1
+..4433
+.34333
+333332
+.3222.
+..222.
+
+frame faint anchor=0,2 attach=eye0:3,3
+..222.
+.32222
+333333
+.34333
+..443.
+
+frame alert anchor=0,2 attach=eye0:3,1
+..443.
+.44333
+333333
+.33323
+..2333
+
+part insect/eyes/cicada/small/v0
+frame rest anchor=0,0
+ed
+dd
+
+frame approach anchor=0,0
+ed
+dd
+
+frame windup anchor=0,0
+ed
+dd
+
+frame strike anchor=0,0
+ed
+dd
+
+frame recover anchor=0,0
+ed
+dd
+
+frame hit anchor=0,0
+ed
+dd
+
+frame faint anchor=0,0
+ee
+
+frame alert anchor=0,0
+ed
+dd

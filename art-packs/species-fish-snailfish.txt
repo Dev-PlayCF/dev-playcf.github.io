@@ -1,0 +1,308 @@
+palette
+colour 28144 a56a72
+colour 28145 8475a2
+colour 28146 a38190
+colour 28147 9891ad
+colour 28148 bc9195
+colour 28149 a7a1b1
+colour 28150 b9a4a6
+colour 28151 cba29e
+colour 28152 b1aebb
+colour 28153 c3adb1
+colour 28154 c1b8b9
+colour 28155 d1c1c0
+ramp snailfish 28144 28145 28146 28147
+ramp snailfish-accent 28148 28149 28150 28151
+ramp snailfish-under 28152 28153 28154 28155
+
+species snailfish fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/snailfish/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=42,14
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/snailfish/small/v0
+
+frame rest anchor=8,4 attach=head:14,4,tail:0,4
+......4444444....
+..44446666699444.
+4666699999bbccbaa
+999bbbaaa8888888a
+bbba8885111558888
+9777775533588a885
+.....77777caa.85.
+
+frame approach anchor=7,4 attach=head:13,4,tail:0,3
+..4.............
+4664444444444...
+9996696666699444
+bbbbbb9999bbccba
+977a88aaa8888888
+...7778511155888
+.....75533588a8.
+......7777caa.8.
+
+frame windup anchor=10,6 attach=head:14,5,tail:0,8
+.......4444......
+......4666644....
+.....46999b99444.
+...4499aa88bccba.
+..466ba511188888a
+.66bb88533555888a
+499a875777c88a888
+9bb7777....aa.855
+b77..............
+9................
+
+frame strike anchor=5,5 attach=head:14,4,tail:0,7
+...........44....
+......4444499444.
+......66666bccbaa
+...4449999b88888a
+..4669aaa88558888
+466bbb8511188a88.
+999a8855335aa.85.
+bbb7777777c......
+977..7...........
+
+frame recover anchor=8,5 attach=head:14,5,tail:0,6
+......44444......
+......6666644....
+...4449999b99444.
+..4669aaa88bccbaa
+466bbb8511188888a
+999a8855335558888
+bbb7777777c88a885
+977..7.....aa.858
+
+frame hit anchor=10,4 attach=head:14,6,tail:0,3
+..4..............
+4664.............
+9996444....44..4.
+bbbb69644449944aa
+977abb96666bccb8a
+...788a999b888888
+....778aa8855888.
+.....75511188a85.
+......75335aa.8..
+.......777c......
+
+frame faint anchor=8,0 attach=head:14,4,tail:0,3
+.....77777c......
+97777755335aa.858
+bbba888511188a8cc
+999bbbaaa885588cc
+4666699999b8888cc
+..444466666bccbaa
+......4444499444.
+...........44....
+
+frame alert anchor=8,5 attach=head:14,4,tail:0,5
+...........44....
+......4444499444a
+..444466666bccbaa
+4666699999b888888
+999bbbaaa88558885
+bbba888511188a88.
+97777755335aa.85.
+.....77777c......
+
+part fish/head/snailfish/small/v0
+
+frame rest anchor=0,3 attach=eye0:3,2
+44.....
+baacc..
+88a8c8.
+8888888
+.85558.
+8588...
+
+frame approach anchor=1,2 attach=eye0:5,1
+..44.cc..
+.cbaa8c8.
+8888a8888
+58888558.
+8a8858...
+a.858....
+
+frame windup anchor=0,3 attach=eye0:3,3
+.4.....
+ba.....
+88acc..
+88a8c..
+.88888.
+8555588
+..88.8.
+
+frame strike anchor=0,3 attach=eye0:3,1
+44.cc...
+baa8c8..
+88a88888
+888558..
+.858....
+858.....
+
+frame recover anchor=0,3 attach=eye0:3,3
+.4.....
+baa....
+88acc..
+8888c8.
+.858888
+858558.
+...8...
+
+frame hit anchor=2,4 attach=eye0:5,1
+...4.cc8.
+..4aa8c88
+..b8a888.
+8.88855..
+588858...
+8a858....
+a.8......
+
+frame faint anchor=0,3 attach=eye0:3,2
+8588...
+.ccccc.
+8ccccc8
+8ccccc.
+baacc..
+44.....
+
+frame alert anchor=0,3 attach=eye0:3,1
+44acc8.
+baa8c88
+888888.
+88555..
+.888...
+85.....
+
+part fish/tail/snailfish/small/v0
+
+frame rest anchor=5,2
+....446
+.466999
+999bbbb
+....997
+
+frame approach anchor=5,2
+.466446
+999b999
+....bbb
+....997
+
+frame windup anchor=5,3
+......6
+....449
+....99b
+..66bb7
+.49b99.
+99.....
+
+frame strike anchor=5,2
+....446
+....999
+.466bbb
+999b997
+
+frame recover anchor=5,2
+....446
+....999
+.466bbb
+999b997
+
+frame hit anchor=5,2
+.466446
+999b999
+....bbb
+....997
+
+frame faint anchor=5,2
+999b997
+.466bbb
+....999
+....446
+
+frame alert anchor=5,2
+....446
+....999
+.466bbb
+999b997
+
+part fish/eyes/snailfish/small/v0
+
+frame rest anchor=0,0
+e.
+dd
+
+frame approach anchor=0,0
+e.
+dd
+
+frame windup anchor=0,0
+e.
+dd
+
+frame strike anchor=0,0
+e.
+dd
+
+frame recover anchor=0,0
+e.
+dd
+
+frame hit anchor=0,0
+e.
+dd
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,0
+e.
+dd

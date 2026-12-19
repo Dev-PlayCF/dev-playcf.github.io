@@ -1,0 +1,600 @@
+palette
+colour 13584 30363e
+colour 13585 484f55
+colour 13586 5e656a
+colour 13587 767d80
+colour 13588 403b34
+colour 13589 584f43
+colour 13590 6d6150
+colour 13591 84745f
+colour 13592 655e57
+colour 13593 80776e
+colour 13594 988d82
+colour 13595 b2a598
+ramp dungbeetle 13584 13585 13586 13587
+ramp dungbeetle-accent 13588 13589 13590 13591
+ramp dungbeetle-under 13592 13593 13594 13595
+
+species dungbeetle insect small legs=6 eyes=1 iris=0 tail=0
+
+scaffold insect/dungbeetle/small origin=24,16
+
+pose rest
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry torso 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry farLimbs 2 approach 0 0
+entry torso 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 2 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry torso 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=40,19
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry torso 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry torso 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry farLimbs 2 hit 0 0
+entry torso 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 2 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry torso 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry farLimbs 2 alert 0 0
+entry torso 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 2 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part insect/farLimbs/fore-dungbeetle/small/v0
+frame rest anchor=0,0
+5..
+.5.
+..5
+
+frame approach anchor=0,0
+55
+55
+5.
+55
+
+frame windup anchor=0,0
+5...
+55..
+.55.
+..5.
+..55
+
+frame strike anchor=0,0
+5.....
+55....
+.55...
+..555.
+....55
+
+frame recover anchor=0,0
+5.
+.5
+..
+..
+.5
+
+frame hit anchor=0,1
+.5
+5.
+..
+5.
+
+frame faint anchor=0,4
+...55
+..55.
+.55..
+55...
+5....
+
+frame alert anchor=0,0
+5..
+.5.
+..5
+
+part insect/farLimbs/hind-dungbeetle/small/v0
+frame rest anchor=5,0
+...666
+.666..
+66....
+6.....
+
+frame approach anchor=2,0
+...
+...
+.5.
+55.
+
+frame windup anchor=5,0
+....66
+..666.
+.66...
+66....
+
+frame strike anchor=3,0
+....
+.55.
+5...
+
+frame recover anchor=2,0
+...
+55.
+5..
+
+frame hit anchor=5,0
+...666
+.666..
+.6....
+66....
+6.....
+
+frame faint anchor=5,3
+66....
+.66...
+..66..
+...666
+
+frame alert anchor=5,0
+....66
+..666.
+.66...
+66....
+
+part insect/farLimbs/mid-dungbeetle/small/v0
+frame rest anchor=1,0
+55
+5.
+55
+55
+
+frame approach anchor=1,0
+.6
+.6
+.6
+66
+
+frame windup anchor=1,0
+55.
+55.
+.55
+.55
+
+frame strike anchor=2,0
+...
+...
+.5.
+55.
+
+frame recover anchor=1,0
+55.
+55.
+.55
+.55
+
+frame hit anchor=1,0
+55.
+555
+.55
+.5.
+
+frame faint anchor=2,3
+55.
+.5.
+...
+...
+
+frame alert anchor=1,0
+..
+..
+.5
+55
+
+part insect/torso/dungbeetle/small/v0
+frame rest anchor=10,0 attach=head:14,5,far0:13,6,far1:5,7,far2:10,7,near0:13,7,near1:6,7,near2:9,7
+.....4333344...
+...4333222343..
+..343333222443.
+..332222223433.
+.3322222213322.
+22233222212222.
+2222221111122..
+111111155555...
+
+frame approach anchor=9,0 attach=head:15,4,far0:13,5,far1:5,7,far2:10,7,near0:13,6,near1:6,7,near2:9,7
+.....4333344....
+...43332223433..
+..343333222443..
+..332222223432..
+.3322222213322..
+2223322221222...
+2222221111122...
+111111155555....
+
+frame windup anchor=11,1 attach=head:13,6,far0:13,7,far1:5,7,far2:10,7,near0:13,8,near1:6,7,near2:9,7
+.....4333344..
+...4333222343.
+..34333322244.
+..332222223433
+.3322222213323
+22233222212222
+22222211111222
+111111155555..
+..............
+
+frame strike anchor=8,0 attach=head:16,4,far0:13,5,far1:5,7,far2:10,7,near0:13,6,near1:6,7,near2:9,7
+.....4333344.....
+...43332223433...
+..343333222443...
+..332222223432...
+.3322222213323333
+2223322221222....
+2222221111122....
+111111155555.....
+
+frame recover anchor=10,0 attach=head:14,6,far0:13,6,far1:5,7,far2:10,7,near0:13,7,near1:6,7,near2:9,7
+.....4333344...
+...4333222343..
+..343333222443.
+..332222223433.
+.3322222213322.
+22233222212222.
+2222221111122..
+111111155555...
+
+frame hit anchor=11,3 attach=head:13,4,far0:13,6,far1:5,9,far2:10,8,near0:13,7,near1:6,9,near2:9,8
+...........4..
+.......333443.
+.....432223333
+....3333222333
+...43332223322
+..342222213222
+..33222221222.
+.33232211115..
+22232215555...
+2222111.......
+1111..........
+
+frame faint anchor=10,0 attach=head:14,6,far0:13,5,far1:5,4,far2:10,4,near0:13,4,near1:6,4,near2:9,4
+...............
+...............
+...............
+...............
+111111155555...
+2222221111122..
+22233222212222.
+.3322222213322.
+..332222223433.
+..343333222443.
+...4333222343..
+.....4333344...
+
+frame alert anchor=10,2 attach=head:14,4,far0:13,6,far1:5,8,far2:10,7,near0:13,7,near1:6,8,near2:9,7
+.........344...
+.....43332343..
+...43332222443.
+..343333223433.
+..332222213322.
+..322222212222.
+.323322221122..
+222222111555...
+221111155......
+11.............
+
+part insect/nearLimbs/fore-dungbeetle/small/v0
+frame rest anchor=0,0
+6.....
+66....
+.a6...
+..666.
+....66
+
+frame approach anchor=0,0
+6.......
+66......
+.a66....
+...666..
+.....666
+
+frame windup anchor=0,0
+6...
+66..
+.a6.
+..6.
+..66
+
+frame strike anchor=0,0
+6.......
+66......
+.a66....
+...666..
+.....666
+
+frame recover anchor=0,0
+6.....
+66....
+.a6...
+..666.
+....66
+
+frame hit anchor=0,1
+.a..
+aaa.
+..aa
+
+frame faint anchor=0,4
+...66
+..66.
+.a6..
+66...
+6....
+
+frame alert anchor=0,0
+6......
+66.....
+.a6666.
+..6..66
+
+part insect/nearLimbs/hind-dungbeetle/small/v0
+frame rest anchor=7,0
+......66
+......6.
+....66a.
+..666...
+666.....
+
+frame approach anchor=8,0
+.......66
+.....66a.
+..6666...
+666......
+
+frame windup anchor=6,0
+.....66
+.....6.
+....6a.
+.6666..
+66.....
+
+frame strike anchor=8,0
+.......66
+.......6.
+.....66a.
+..6666...
+666......
+
+frame recover anchor=6,0
+.....66
+.....6.
+....6a.
+.6666..
+66.....
+
+frame hit anchor=6,0
+.....66
+.....6.
+....6a.
+....6..
+.6666..
+66.....
+
+frame faint anchor=5,4
+66....
+.666..
+...6a.
+....6.
+....66
+
+frame alert anchor=8,0
+.......66
+.......6.
+.....66a.
+....66...
+..666....
+666......
+
+part insect/nearLimbs/mid-dungbeetle/small/v0
+frame rest anchor=3,0
+...6
+..66
+.6a.
+.6..
+66..
+
+frame approach anchor=2,0
+..6
+.66
+.a.
+.6.
+66.
+
+frame windup anchor=4,0
+....6
+...66
+..6a.
+.66..
+66...
+
+frame strike anchor=3,0
+...6
+..66
+.6a.
+.6..
+66..
+
+frame recover anchor=3,0
+...6
+..66
+.6a.
+.6..
+66..
+
+frame hit anchor=2,0
+..6
+.66
+.a.
+.6.
+66.
+
+frame faint anchor=3,4
+66..
+.6..
+.6a.
+..66
+...6
+
+frame alert anchor=4,0
+....6
+....6
+...66
+..6a.
+.66..
+66...
+
+part insect/head/dungbeetle/small/v0
+frame rest anchor=1,2 attach=eye0:3,2
+.333...
+3333333
+.23732.
+..23333
+.....33
+
+frame approach anchor=1,2 attach=eye0:3,2
+.333...
+3333333
+.23732.
+..23333
+.....33
+
+frame windup anchor=1,2 attach=eye0:3,2
+3333..
+.33333
+.23733
+..2333
+.....3
+
+frame strike anchor=1,2 attach=eye0:3,2
+.333....
+33333333
+.23732..
+..233333
+.....33.
+
+frame recover anchor=1,2 attach=eye0:3,2
+.333...
+3333333
+.237323
+..2333.
+.....33
+
+frame hit anchor=1,3 attach=eye0:3,2
+..33.3
+.33333
+333733
+.22333
+.....3
+
+frame faint anchor=1,2 attach=eye0:3,2
+.....33
+..2333.
+.237323
+3333333
+.333...
+
+frame alert anchor=1,4 attach=eye0:3,3
+......3
+...3..3
+.333333
+3337323
+.233333
+..2..3.
+
+part insect/eyes/dungbeetle/small/v0
+frame rest anchor=0,0
+d
+
+frame approach anchor=0,0
+d
+
+frame windup anchor=0,0
+d
+
+frame strike anchor=0,0
+d
+
+frame recover anchor=0,0
+d
+
+frame hit anchor=0,0
+d
+
+frame faint anchor=1,0
+ee
+
+frame alert anchor=0,0
+d

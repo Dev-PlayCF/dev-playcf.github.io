@@ -1,0 +1,367 @@
+palette
+colour 5040 4b4836
+colour 5041 655a3f
+colour 5042 766b51
+colour 5043 886e40
+colour 5044 8e784c
+colour 5045 8f876b
+colour 5046 a38a51
+colour 5047 ac9967
+colour 5048 aea584
+colour 5049 c1af83
+colour 5050 ccc2a4
+colour 5051 d8d2b8
+ramp coldwaterfish 5040 5041 5042 5043
+ramp coldwaterfish-accent 5044 5045 5046 5047
+ramp coldwaterfish-under 5048 5049 5050 5051
+
+species coldwaterfish fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/coldwaterfish/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=42,22
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/coldwaterfish/small/v0
+
+frame rest anchor=10,0 attach=head:16,7,tail:0,7
+...................
+...................
+............7......
+......5....574.....
+.5...574...5774333.
+575.553347734333443
+5333334333332224487
+8888887888888544488
+4444433345556644359
+77599a9bbbbbbaaa99b
+.57...9ba9.....88..
+......97.......9...
+
+frame approach anchor=9,0 attach=head:16,9,tail:0,7
+...................
+...................
+...................
+......5.....7......
+.5...574...574.....
+575.55334..5774333.
+5333334337734333443
+8888887883332224487
+4444433348888544488
+77599a9bb5556644359
+.57...9babbbbaaa99b
+......97.9.....88..
+...............99..
+
+frame windup anchor=11,0 attach=head:16,7,tail:0,5
+...................
+...................
+.5.................
+57..........75.....
+535.5.5....574.333.
+88333574...57743443
+4488853347734334487
+7744434333332224488
+.559987888888544359
+..7..3334555664a99.
+.....a9bbbbbbaa88..
+......9ba9.....9...
+......97...........
+
+frame strike anchor=7,0 attach=head:16,7,tail:0,6
+...................
+...................
+...................
+.5....5.....7......
+57...574...574.333.
+535.5533...57743443
+8833334347734334487
+4488887833332224488
+7744433388888544359
+.5599a9b4555664a99.
+..7...9bbbbbbaa88..
+......97a9.....9...
+
+frame recover anchor=10,0 attach=head:16,7,tail:0,7
+...................
+...................
+...................
+............74.....
+.5...55....5774333.
+575.5574...57333443
+5333333347734224487
+8888884333332544488
+4444437888888644359
+77599a3345556aaa99b
+.57...9bbbbbb..88..
+......9ba9.....9...
+.......7...........
+
+frame hit anchor=11,0 attach=head:16,5,tail:0,7
+...........77......
+...........574.....
+......5....5774333.
+.....5744773433344.
+.5..553333332224483
+5753334388888544487
+5338887845556644358
+88844333bbbbbaaa999
+44499a9ba9.....88.b
+775...9b7......9...
+.57...99...........
+
+frame faint anchor=10,0 attach=head:16,7,tail:0,8
+...................
+...................
+...................
+...............9...
+.57...97.......bb..
+.7599a9ba9....acccc
+7444439bbbbbba4cccc
+488888334555664cccc
+833333788888852bbbb
+575.55433333223344.
+55...5334773434333.
+......74...577.....
+......5....574.....
+............7......
+
+frame alert anchor=10,0 attach=head:16,7,tail:0,8
+............7......
+............7......
+...........574...3.
+.....55....57743343
+.....574...34333487
+.5..553347732224488
+575.334333388544459
+533388788885664439b
+88884333455bbaaa9..
+44449a9bbbb....88..
+7759..9ba9.....99..
+.57...97...........
+
+part fish/head/coldwaterfish/small/v0
+
+frame rest anchor=0,3 attach=eye0:3,3
+.3......
+4433....
+48788...
+48888c..
+359bbbac
+99bbb.cc
+8.....9.
+
+frame approach anchor=0,4 attach=eye0:3,3
+.3......
+4433....
+48788...
+48888c..
+359bbbac
+99bbb.cc
+8.....9.
+9.......
+
+frame windup anchor=0,3 attach=eye0:3,2
+33.3....
+44388...
+48788c..
+488bbbac
+359bb.cc
+99b...9.
+8.......
+
+frame strike anchor=0,3 attach=eye0:3,2
+33.3....
+44388...
+48788c8c
+488bbb..
+359bb9bc
+99b...9.
+8.......
+
+frame recover anchor=0,3 attach=eye0:3,3
+.3......
+4433....
+48788...
+48888c..
+359bbbac
+99bbb.cc
+8.....9.
+
+frame hit anchor=0,3 attach=eye0:3,4
+.3......
+.4......
+4833....
+48788...
+35888...
+999bbc..
+8.bbbbac
+......cc
+......9.
+
+frame faint anchor=1,4 attach=eye0:2,3
+.......9.
+.b..bb.cc
+.cccccbac
+.ccccca..
+.ccccc...
+.bbbb....
+3443.....
+333......
+
+frame alert anchor=0,5 attach=eye0:3,3
+.3......
+3433....
+48788c..
+48888bac
+459bb.cc
+39bbb.9.
+9.......
+8.......
+9.......
+
+part fish/tail/coldwaterfish/small/v0
+
+frame rest anchor=5,3
+......5
+5....57
+553.553
+.453388
+..33344
+.535.77
+35....5
+
+frame approach anchor=5,3
+.5....5
+553.557
+.453353
+..33388
+.535.44
+.55..77
+......5
+
+frame windup anchor=5,3
+55....5
+553..57
+.453553
+..33388
+.535344
+.35..77
+......5
+
+frame strike anchor=5,3
+......5
+553..57
+.45.553
+..33388
+.533344
+.5.5.77
+......5
+
+frame recover anchor=5,3
+.5....5
+553.557
+.453353
+..33388
+.535.44
+355..77
+......5
+
+frame hit anchor=5,3
+......5
+.....57
+555..53
+553.588
+.453344
+..33377
+.535..5
+.3.....
+
+frame faint anchor=5,4
+......5
+35....7
+.535.74
+..33348
+.453383
+553.557
+5....55
+
+frame alert anchor=5,3
+......5
+5....57
+553.553
+.453388
+..33344
+.535.77
+355...5
+
+part fish/eyes/coldwaterfish/small/v0
+
+frame rest anchor=0,0
+de
+
+frame approach anchor=0,0
+de
+
+frame windup anchor=0,0
+de
+
+frame strike anchor=0,0
+de
+
+frame recover anchor=0,0
+de
+
+frame hit anchor=0,0
+de
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,0
+de

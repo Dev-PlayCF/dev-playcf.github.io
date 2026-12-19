@@ -1,0 +1,308 @@
+palette
+colour 15351 855021
+colour 15352 ad7423
+colour 15353 cd9e36
+colour 15354 e7bd51
+colour 15355 70582b
+colour 15356 947a3d
+colour 15357 b9a15f
+colour 15358 d6c187
+colour 15359 ad893b
+colour 15360 c8a75b
+colour 15361 e0c986
+colour 15362 f1e1ae
+colour 15363 fff0bf
+ramp bananaslug 15351 15352 15353 15354
+ramp bananaslug-accent 15355 15356 15357 15358
+ramp bananaslug-under 15359 15360 15361 15362
+ramp bananaslug-iris 15355 15356 15357 15363
+
+species bananaslug gastropod small legs=0 eyes=2 iris=0 tail=0 head=1 template=gastropod eyeHighlight=15363
+
+scaffold gastropod/bananaslug/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry headFeature 0 rest 0 0
+entry eyes 0 rest 0 0
+entry eyes 1 near-rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry headFeature 0 approach 0 0
+entry eyes 0 approach 0 0
+entry eyes 1 near-approach 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry headFeature 0 recover 0 0
+entry eyes 0 recover 0 0
+entry eyes 1 near-recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry headFeature 0 hit 0 0
+entry eyes 0 hit 0 0
+entry eyes 1 near-hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry headFeature 0 faint 0 0
+entry eyes 0 faint 0 0
+entry eyes 1 near-faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry headFeature 0 alert 0 0
+entry eyes 0 alert 0 0
+entry eyes 1 near-alert 0 0
+
+part gastropod/torso/bananaslug/small/v0
+
+frame rest anchor=19,-1 attach=head:27,-2
+........................444
+......................44444
+...................44424432
+.............44444444251223
+..........44444444434512333
+........443333333333422333a
+......4433333333333223223a2
+.....4333322222222232232a2a
+..222332222222222222222a2a.
+44aaaaaaabbbb2222222222aa..
+.............aaaaaaaaaa....
+
+frame approach anchor=21,1 attach=head:30,-3
+............................44
+...........................444
+.........................44432
+......................44424423
+...................44444251233
+..............444444443451233a
+...........44444444333342233a2
+.........44333333333332232232a
+.......44333333333322232232aa.
+......43333222222222222222a2..
+..222233222222222222222222aa..
+44aaaaaaaabbbb22222aaaaaaa....
+..............aaaaa...........
+
+frame recover anchor=17,1 attach=head:24,-3
+.......................4
+......................44
+....................4443
+.................4442442
+...............444425123
+............444443451233
+.........44444433342233a
+.......44333333332232232
+.....44333333332232232aa
+....43333222222222222a2.
+..2233222222222222222aa.
+44aaaaaabbbb222aaaaaa...
+............aaa.........
+
+frame hit anchor=18,-2 attach=head:23,0
+.....................4.
+................4..4444
+........444444444442444
+......44333444443425132
+.....433333333333451223
+.....333222333332422333
+....432222222222323223a
+..223aabbbb2222222232a2
+44aaa......222222222a2a
+...........aaaaaa222aa.
+.................aaa...
+
+frame faint anchor=16,-4 attach=head:21,2
+..........4......4.4.
+........4444444442444
+......443334444425444
+.....4333333333351132
+....43332223333322223
+..2233222222222232333
+44aaaaabbb2222232323a
+..........a22222222a2
+...........aaaa222a2a
+...............aaaaa.
+
+frame alert anchor=18,2 attach=head:26,-4
+.......................444
+.......................444
+.....................44432
+..................44424223
+..................44251333
+..............44443451233a
+.............44444342233a2
+..........4444333322322a2a
+........4433333333322322a.
+......4433333322222222aa..
+.....43333222222222222a...
+..2223322222222222aaaa....
+44aaaaaaabbbb2aaaa........
+
+part gastropod/head/bananaslug/small/v0
+
+frame rest anchor=0,0 attach=feature:1,-3,eye0:1,-4,eye1:7,-3
+...44..
+....3..
+4433...
+433322.
+3333233
+3322a..
+a2aa...
+2a.....
+a......
+
+frame approach anchor=0,0 attach=feature:4,-4,eye0:4,-5,eye1:9,-2
+.....4..
+.....3..
+...43...
+4443322.
+44333233
+33332a..
+3332a...
+aa2a....
+22a.....
+aa......
+
+frame recover anchor=0,0 attach=feature:0,-3,eye0:0,-4,eye1:5,-4
+...44..
+.......
+..43.3.
+443322.
+4333233
+3332a..
+332a...
+a2a....
+2a.....
+a......
+a......
+
+frame hit anchor=0,0 attach=feature:0,-2,eye0:-1,-2,eye1:4,-3
+..44..
+4.....
+433.3.
+333233
+3332..
+a22a..
+2aa...
+a.....
+
+frame faint anchor=0,0 attach=feature:1,-1,eye0:1,-2,eye1:7,2
+3..4..
+34.3..
+33.34.
+3332..
+a33...
+222a33
+aaa...
+
+frame alert anchor=0,0 attach=feature:0,-4,eye0:0,-5,eye1:5,-4
+...4..
+...3..
+.44...
+433.2.
+333233
+333a..
+322...
+2aa...
+a.....
+a.....
+
+part gastropod/headFeature/bananaslug/small/v0
+
+frame rest anchor=0,0
+3......
+33...44
+.3...4.
+.3..44.
+.33.4..
+...44..
+
+frame approach anchor=0,0
+3.....
+3.....
+3.....
+3...44
+3..44.
+3.44..
+.44...
+
+frame recover anchor=0,0
+3....4
+33...4
+.33..4
+..3..4
+..3344
+....4.
+
+frame hit anchor=0,0
+3...4
+33..4
+.3..4
+.3344
+...4.
+
+frame faint anchor=0,0
+33....
+.3....
+.3....
+.3..55
+...44.
+..44..
+
+frame alert anchor=0,0
+3.....
+33...4
+.3..44
+.3..4.
+.33.4.
+..3.4.
+...44.
+...4..
+
+part gastropod/eyes/bananaslug/small/v0
+
+frame rest anchor=0,0
+d
+
+frame near-rest anchor=0,0
+d
+
+frame approach anchor=0,0
+d
+
+frame near-approach anchor=0,0
+d
+
+frame recover anchor=0,0
+d
+
+frame near-recover anchor=0,0
+d
+
+frame hit anchor=0,0
+d
+
+frame near-hit anchor=0,0
+d
+
+frame faint anchor=0,0
+c
+
+frame near-faint anchor=0,0
+c
+
+frame alert anchor=0,0
+d
+
+frame near-alert anchor=0,0
+d

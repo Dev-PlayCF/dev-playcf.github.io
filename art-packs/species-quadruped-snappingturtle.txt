@@ -1,0 +1,639 @@
+palette
+colour 5110400 392711
+colour 5110401 4a3a1d
+colour 5110402 4a4527
+colour 5110403 584828
+colour 5110404 694620
+colour 5110405 5d5334
+colour 5110406 6d5937
+colour 5110407 7d5a30
+colour 5110408 736443
+colour 5110409 8c6541
+colour 5110410 89734e
+colour 5110411 9d885d
+colour 5110412 fff0bf
+colour 5110413 615e40
+colour 5110414 8b7857
+ramp snappingturtle 5110400 5110401 5110402 5110403
+ramp snappingturtle-accent 5110404 5110405 5110406 5110407
+ramp snappingturtle-under 5110408 5110409 5110410 5110411
+ramp snappingturtle-bone 5110413 5110414 5110414 5110414
+
+species snappingturtle quadruped medium legs=4 eyes=1 iris=0 tail=1 eyeHighlight=5110412
+
+scaffold quadruped/snappingturtle/medium origin=48,48
+
+pose rest
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry tail 0 rest 0 0
+entry torso 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry tail 0 approach 0 0
+entry torso 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose windup
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry tail 0 windup 0 0
+entry torso 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose strike contact=82,43
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry tail 0 strike 0 0
+entry torso 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 rest 0 0
+
+pose recover
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 recover 0 0
+entry tail 0 strike 0 0
+entry torso 0 recover 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 recover 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose hit
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 rest 0 0
+entry tail 0 hit 0 0
+entry torso 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 rest 0 0
+
+pose faint
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry tail 0 approach 0 0
+entry torso 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry head 0 rest 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 alert 0 0
+entry tail 0 rest 0 0
+entry torso 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 rest 0 0
+
+part quadruped/farLimbs/fore-snappingturtle/medium/v0
+frame rest anchor=1,1
+6855.....
+66855....
+46855....
+.66855...
+.46855...
+..66855..
+..4667779
+...452223
+
+frame approach anchor=1,1
+6855.......
+666855.....
+46666855...
+.44666855..
+...44667779
+.....452223
+
+frame windup anchor=1,1
+6855......
+66855.....
+466855....
+.466855...
+..466855..
+...4667779
+....452223
+
+frame strike anchor=1,1
+6855....
+6855....
+66855...
+46855...
+.66855..
+.46855..
+..667779
+..452223
+
+frame hit anchor=6,1
+.....6855
+....68555
+...685551
+..685551.
+.685551..
+685551...
+667779...
+452223...
+
+frame faint anchor=1,1
+6855...
+6855...
+6855...
+66855..
+46855..
+.667779
+.452223
+
+
+part quadruped/farLimbs/hind-snappingturtle/medium/v0
+frame rest anchor=1,1
+6855...
+66855..
+46855..
+.66855.
+.46855.
+..66855
+..67779
+..52223
+
+frame approach anchor=1,1
+6855......
+666855....
+4666855...
+.44666855.
+...4666855
+....467779
+.....52223
+
+frame windup anchor=2,1
+.6855
+.6855
+.6855
+.6855
+.6855
+67779
+52223
+
+frame strike anchor=1,1
+6855.....
+66855....
+466855...
+.46855...
+..66855..
+..466855.
+...466855
+....67779
+....52223
+
+frame recover anchor=1,1
+6855..
+6855..
+66855.
+466855
+.46855
+.67779
+.52223
+
+frame faint anchor=1,1
+6855.
+6855.
+66855
+46855
+67779
+52223
+
+frame alert anchor=1,1
+6855.....
+66855....
+466855...
+.466855..
+..466855.
+...466855
+....67779
+....52223
+
+
+part quadruped/tail/snappingturtle/medium/v0
+frame rest anchor=11,2
+...........67..
+.......66.67776
+....66.66777666
+233366666666622
+.2233366666222.
+...255555555...
+
+frame approach anchor=11,2
+...........67..
+........6.67776
+.......66777666
+....66.66666622
+...36666666222.
+233333665555...
+.2225555.......
+
+frame windup anchor=11,2
+.......6...67..
+233.66.66.67776
+.22366666777666
+...333666666622
+...25555666222.
+........5555...
+
+frame strike anchor=11,2
+...........67..
+.......66.67776
+.....6.66777666
+....66666666622
+23336366666222.
+.22335555555...
+...25..........
+
+frame hit anchor=11,2
+...........67..
+....6..66.67776
+233366.66777666
+.22336666666622
+...25366666222.
+.....5555555...
+
+
+part quadruped/torso/snappingturtle/medium/v0
+frame rest anchor=17,11 attach=far0:28,11,far1:12,12,tail:2,10,near0:23,10,near1:5,12,head:29,9
+...........77...77..................
+........66766777667mm...............
+......6699ll6bbll77mmll.............
+.....66mml23l9ml3376m77ll...........
+....63ll2333l33223ll3lm77m..........
+...662l322236l322236l33lmmc.........
+..7666l322266l332236l333lmc99.......
+.766l66l3366ll66336ll36llm9999......
+466llmmlllll99lllll9mllmll999999bbbb
+66m7766m9llm779llm7799ll1199999999aa
+l7766666ll9999ll999ll12222999999aaaa
+ll332222221111111112222558886888aaaa
+.22221111555555555555558888855588888
+...11111555555555555555555..........
+
+frame approach anchor=16,10 attach=far0:28,11,far1:12,12,tail:2,10,near0:23,10,near1:4,12,head:30,8
+...........77...77...................
+........66766777667mm................
+......6699ll6bbll77mmll..............
+.....66mml23l9ml3376m77ll............
+....63ll2333l33223ll3lm77m...........
+...662l322236l322236l33lmmc..........
+..7666l322266l332236l333lmc99........
+.766l66l3366ll66336ll36llm9999999bbbb
+466llmmlllll99lllll9mllmll999999999aa
+66m7766m9llm779llm7799ll119999999aaaa
+l7766666ll9999ll999ll122229999888aaaa
+ll33222222111111111222255888885588888
+.2222111155555555555555888885586888..
+...11111555555555555555555...........
+
+frame windup anchor=19,10 attach=far0:28,11,far1:12,12,tail:2,10,near0:23,10,near1:5,12,head:26,10
+...........77...77................
+........66766777667mm.............
+......6699ll6bbll77mmll...........
+.....66mml23l9ml3376m77ll.........
+....63ll2333l33223ll3lm77m........
+...662l322236l322236l33lmmc.......
+..7666l322266l332236l333lmc99.....
+.766l66l3366ll66336ll36llm9999....
+466llmmlllll99lllll9mllmll9999bbbb
+66m7766m9llm779llm7799ll11999bbbba
+l7766666ll9999ll999ll1222299999aaa
+ll332222221111111112222558899aaaaa
+.2222111155555555555555886888aaaa8
+...11111555555555555555555.588888.
+
+frame strike anchor=14,12 attach=far0:28,11,far1:12,12,tail:2,10,near0:23,10,near1:5,12,head:33,9
+...........77...77......................
+........66766777667mm...................
+......6699ll6bbll77mmll.................
+.....66mml23l9ml3376m77ll...............
+....63ll2333l33223ll3lm77m..............
+...662l322236l322236l33lmmc.............
+..7666l322266l332236l333lmc99...........
+.766l66l3366ll66336ll36llm9999..........
+466llmmlllll99lllll9mllmll9999999999bbbb
+66m7766m9llm779llm7799ll11999999999999aa
+l7766666ll9999ll999ll122229999999999aaaa
+ll3322222211111111122225588888886888aaaa
+.222211115555555555555588888555555588888
+...11111555555555555555555..............
+
+frame recover anchor=16,10 attach=far0:28,11,far1:12,12,tail:2,10,near0:23,10,near1:5,12,head:29,10
+...........77...77..................
+........66766777667mm...............
+......6699ll6bbll77mmll.............
+.....66mml23l9ml3376m77ll...........
+....63ll2333l33223ll3lm77m..........
+...662l322236l322236l33lmmc.........
+..7666l322266l332236l333lmc99.......
+.766l66l3366ll66336ll36llm9999......
+466llmmlllll99lllll9mllmll99999bbbb.
+66m7766m9llm779llm7799ll11999999bbbb
+l7766666ll9999ll999ll1222299999999aa
+ll332222221111111112222558868899aaaa
+.2222111155555555555555888885588aaaa
+...11111555555555555555555....588888
+
+frame hit anchor=19,11 attach=far0:28,11,far1:12,12,tail:2,10,near0:23,10,near1:5,12,head:29,4
+...........77...77................
+........66766777667mm.............
+......6699ll6bbll77mmll...........
+.....66mml23l9ml3376m77ll...99bbbb
+....63ll2333l33223ll3lm77m..9999aa
+...662l322236l322236l33lmmc.99aaaa
+..7666l322266l332236l333lma988aaaa
+.766l66l3366ll66336ll36llm99588888
+466llmmlllll99lllll9mllmll99588888
+66m7766m9llm779llm7799ll1199566668
+l7766666ll9999ll999ll1222299588888
+ll33222222111111111222255888588888
+.222211115555555555555588888588888
+...11111555555555555555555........
+
+frame faint anchor=17,8 attach=far0:28,11,far1:12,12,tail:2,10,near0:22,11,near1:4,12,head:30,12
+...........77...77...................
+........66766777667mm................
+......6699ll6bbll77mmll..............
+.....66mml23l9ml3376m77ll............
+....63ll2333l33223ll3lm77m...........
+...662l322236l322236l33lmmc..........
+..7666l322266l332236l333lmc99........
+.766l66l3366ll66336ll36llm9999.......
+466llmmlllll99lllll9mllmll9999babb...
+66m7766m9llm779llm7799ll1199999bbbb..
+l7766666ll9999ll999ll12222999999bbbb.
+ll3322222211111111122225588869999bbbb
+.2222111155555555555555888885899999aa
+...11111555555555555555555...5899aaaa
+..............................588aaaa
+...............................588888
+
+frame alert anchor=17,11 attach=far0:28,11,far1:12,12,tail:2,10,near0:23,10,near1:5,12,head:31,6
+...........77...77...................
+........66766777667mm................
+......6699ll6bbll77mmll..............
+.....66mml23l9ml3376m77ll............
+....63ll2333l33223ll3lm77m.....99bbbb
+...662l322236l322236l33lmmc...99999aa
+..7666l322266l332236l333lmc99.999aaaa
+.766l66l3366ll66336ll36llm9999988aaaa
+466llmmlllll99lllll9mllmll99996588888
+66m7766m9llm779llm7799ll119999568888.
+l7766666ll9999ll999ll122229998586666.
+ll332222221111111112222558888588888..
+.222211115555555555555588888588888...
+...11111555555555555555555...........
+
+
+part quadruped/nearLimbs/fore-snappingturtle/medium/v0
+frame rest anchor=1,1
+aacc8...
+aacc8...
+aacc8...
+aacc8...
+aacc8...
+aacc8...
+aacc8...
+a8bb9...
+676666bb
+66332223
+4232311.
+
+frame approach anchor=1,1
+aacc8.....
+aacc8.....
+aaacc8....
+6aacc8....
+6aaacc8...
+46aacc8...
+.6a8bb9...
+.4676666bb
+..66332223
+..4232311.
+
+frame windup anchor=1,1
+aacc8...
+aacc8...
+aacc8...
+aacc8...
+aacc8...
+aacc8...
+a8bb9...
+676666bb
+66332223
+4232311.
+
+frame strike anchor=1,1
+aacc8.....
+aacc8.....
+aaacc8....
+6aacc8....
+6aacc8....
+4aacc8....
+.aaacc8...
+.6aacc8...
+.6a8bb9...
+.4676666bb
+..66332223
+..4232311.
+
+frame hit anchor=1,1
+aaacc8..........
+aaaacc8.........
+66aaaaacc8......
+666aaaaacc8.....
+446666aaaacc8...
+..46666aa8bb9...
+...44466676666bb
+......4666332223
+.......44232311.
+
+frame faint anchor=2,2
+..aacc8.
+.aacc89.
+.aacc86.
+aacc892.
+a8bb962.
+676666bb
+66332223
+4232311.
+
+frame alert anchor=1,1
+aacc8.....
+aacc8.....
+aaacc8....
+6aacc8....
+6aacc8....
+4aaacc8...
+.6aacc8...
+.6a8bb9...
+.4676666bb
+..66332223
+..4232311.
+
+
+part quadruped/nearLimbs/hind-snappingturtle/medium/v0
+frame rest anchor=4,2
+....aacc8
+...aacc89
+..aacc896
+..aacc862
+.aacc8922
+.a8bb962.
+76666bb..
+6332223..
+232311...
+
+frame approach anchor=6,2
+......aacc88
+.....aacc899
+..aacc888966
+.aacc8999622
+.a8bb9666222
+76666bb222..
+633222322...
+232311......
+
+frame windup anchor=3,2
+...aacc8
+..aacc89
+..aacc86
+.aacc892
+.a8bb962
+76666bb.
+6332223.
+232311..
+
+frame strike anchor=7,2
+.......aacc8
+......aacc89
+....aacc8896
+...aacc89962
+..aacc896622
+.aacc896222.
+.a8bb96222..
+76666bb2....
+6332223.....
+232311......
+
+frame recover anchor=5,2
+.....aacc8
+....aacc89
+..aacc8896
+.aacc89962
+.a8bb96622
+76666bb22.
+63322232..
+232311....
+
+frame hit anchor=5,2
+.....aacc8
+....aacc89
+...aacc896
+...aacc862
+..aacc8922
+.aacc8962.
+.a8bb962..
+76666bb2..
+6332223...
+232311....
+
+frame faint anchor=3,2
+....aacc8
+..aacc889
+.aacc8996
+.a8bb9662
+76666bb22
+63322232.
+232311...
+
+frame alert anchor=5,2
+.....aacc8
+....aacc89
+...aacc896
+..aacc8962
+.aacc89622
+.a8bb9622.
+76666bb2..
+6332223...
+232311....
+
+
+part quadruped/head/snappingturtle/medium/v0
+frame rest anchor=1,5 attach=eye0:9,2
+.....99bbcccc..
+...99bbbb92299.
+..9bbbbbbbaa88.
+.99bb6639bacc85
+999aabbb8511155
+99aaaccc82...55
+98aaaaabc......
+.28aaaaab......
+..2588aaacccc..
+...2555887755..
+
+frame strike anchor=1,5 attach=eye0:9,2
+.....99bbcccc..
+...99bbbb92299.
+..9bbbbbbbaa88.
+.99bb6639bacc85
+999aabbb8511155
+99aaaccc82...55
+98aaaaabc......
+.28aaaaab......
+..28aaaa.......
+..28aaaaaaacc..
+..25558887755..
+
+frame hit anchor=3,5 attach=eye0:9,2
+.....99bbcccc..
+...99bbbb92299.
+..9bbbbbbbaa88.
+.99bb6639bacc85
+999aabbb8511155
+99aaaccc82...55
+98aaaaabc......
+.28aaaaab......
+..2588aaacccc..
+...2555887755..
+
+frame alert anchor=2,6 attach=eye0:9,2
+.....99bbcccc..
+...99bbbb92299.
+..9bbbbbbbaa88.
+.99bb6639bacc85
+999aabbb8511155
+99aaaccc82...55
+98aaaaabc......
+.28aaaaab......
+..2588aaacccc..
+...2555887755..
+
+
+part quadruped/eyes/snappingturtle/medium/v0
+frame rest anchor=0,0
+ed
+dd
+
+frame faint anchor=0,0
+1111

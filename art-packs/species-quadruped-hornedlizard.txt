@@ -1,0 +1,639 @@
+palette
+colour 11000 533b23
+colour 11001 695335
+colour 11002 7d5939
+colour 11003 876846
+colour 11004 95724b
+colour 11005 a57549
+colour 11006 a5845f
+colour 11007 be8557
+colour 11008 be9062
+colour 11009 c89e6d
+colour 11010 d6ac79
+colour 11011 e1c69b
+ramp hornedlizard 11000 11001 11002 11003
+ramp hornedlizard-accent 11004 11005 11006 11007
+ramp hornedlizard-under 11008 11009 11010 11011
+
+species hornedlizard quadruped small legs=4 eyes=1 iris=0 tail=1 eyeHighlight=82
+
+scaffold quadruped/hornedlizard/small origin=24,16
+
+pose rest
+entry farLimbs 1 rest 0 0
+entry farLimbs 0 rest 0 0
+entry tail 0 rest 0 0
+entry torso 0 rest -1 6
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 1 approach 0 0
+entry farLimbs 0 approach 0 0
+entry tail 0 approach 0 0
+entry torso 0 approach -1 6
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 1 windup 0 0
+entry farLimbs 0 windup 0 0
+entry tail 0 windup 0 0
+entry torso 0 windup -2 7
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=40,19
+entry farLimbs 1 strike 0 0
+entry farLimbs 0 strike 0 0
+entry tail 0 strike 0 0
+entry torso 0 strike 0 6
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 1 recover 0 0
+entry farLimbs 0 recover 0 0
+entry tail 0 recover 0 0
+entry torso 0 recover -1 7
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 1 hit 0 0
+entry farLimbs 0 hit 0 0
+entry tail 0 hit 0 0
+entry torso 0 hit -3 6
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 1 faint 0 0
+entry farLimbs 0 faint 0 0
+entry tail 0 faint 0 0
+entry torso 0 faint -1 8
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 1 alert 0 0
+entry farLimbs 0 alert 0 0
+entry tail 0 alert 0 0
+entry torso 0 alert -1 6
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part quadruped/farLimbs/hind-hornedlizard/small/v0
+
+frame rest anchor=6,2
+.......2.
+......222
+.....222.
+.....32..
+....33...
+....3....
+44444....
+
+frame approach anchor=4,1
+....22
+....2.
+...32.
+...3..
+...3..
+...3..
+4444..
+
+frame windup anchor=5,2
+......2.
+.....222
+....222.
+....32..
+...33...
+4444....
+
+frame strike anchor=7,2
+........2.
+.......222
+......222.
+......32..
+.....33...
+....33....
+....3.....
+44444.....
+
+frame recover anchor=6,2
+.......2.
+......222
+.....222.
+.....32..
+....33...
+....3....
+44444....
+
+frame hit anchor=4,2
+.....2.
+....222
+....22.
+...222.
+...32..
+...3...
+...3...
+4444...
+
+frame faint anchor=7,0
+......2222
+......3222
+....333...
+44444.....
+
+frame alert anchor=6,2
+.......2.
+......222
+......22.
+.....222.
+.....32..
+....33...
+44444....
+
+part quadruped/farLimbs/fore-hornedlizard/small/v0
+
+frame rest anchor=3,1
+...22
+...22
+...32
+...3.
+...3.
+4444.
+
+frame approach anchor=5,2
+.....22
+.....2.
+....32.
+....3..
+...33..
+4444...
+
+frame windup anchor=1,1
+22.....
+.2.....
+.32....
+..3....
+..3....
+..44444
+
+frame strike anchor=3,1
+...22
+...22
+...32
+...3.
+4444.
+
+frame recover anchor=4,1
+....22
+....22
+....32
+....3.
+...33.
+...3..
+4444..
+
+frame hit anchor=0,1
+22..
+22..
+22..
+32..
+.33.
+4444
+
+frame faint anchor=6,2
+......222
+......322
+.....33..
+....33...
+....3....
+44444....
+
+frame alert anchor=3,1
+...22
+...22
+...22
+...32
+...3.
+4444.
+
+part quadruped/tail/hornedlizard/small/v0
+
+frame rest anchor=7,1
+.......877
+.....87777
+...8777777
+..7774477.
+777444....
+
+frame approach anchor=7,1
+.......877
+.....87777
+...8777777
+..7774477.
+777444....
+
+frame windup anchor=6,2
+......8..
+...877777
+777777777
+..7444777
+....4..7.
+
+frame strike anchor=8,1
+........877
+......87777
+.....777777
+...8774477.
+..77744....
+77744......
+
+frame recover anchor=6,1
+......877
+...877777
+..7777777
+77744477.
+....4....
+
+frame hit anchor=6,1
+....87877
+..7877777
+777744777
+...44.77.
+
+frame faint anchor=7,1
+.......877
+.....87777
+...8777777
+..7774477.
+777444....
+
+frame alert anchor=7,1
+.......877
+...8787777
+..77777777
+777444477.
+.....4....
+
+part quadruped/torso/hornedlizard/small/v0
+
+frame rest anchor=7,4 attach=tail:3,5,head:11,5,near1:3,6,near0:12,5,far1:2,5,far0:10,5
+.....b...c....
+....bc88b87...
+..b877b448bb..
+.7b44778448bb.
+774477bb477788
+877788bb437788
+.8788bba77788.
+..b99aaa9977..
+...999999.....
+
+frame approach anchor=7,5 attach=tail:3,5,head:11,6,near1:3,6,near0:12,7,far1:3,6,far0:10,7
+.....b........
+....bc8..c....
+..b877b8b87...
+.7b4477448bb..
+774477b8448bb.
+877788bb477788
+.8788bbb437788
+..b99aaa77788.
+...9999a9977..
+.......99.....
+
+frame windup anchor=7,5 attach=tail:3,5,head:11,6,near1:4,7,near0:12,6,far1:2,5,far0:11,5
+.....b........
+....bc8..c....
+..b877b8b87...
+.7b4477448bb..
+774477b8448bb.
+877788bb477788
+.8788bbb437788
+..b99aaa77788.
+...9999a9977..
+.......99.....
+
+frame strike anchor=7,5 attach=tail:3,6,head:11,5,near1:3,6,near0:13,5,far1:2,6,far0:10,6
+.........c....
+.....b.8b87...
+....bc8448bb..
+..b877b8448bb.
+.7b4477b477788
+774477bb437788
+877788ba77788.
+.8788bba9977..
+..b99aa99.....
+...9999.......
+
+frame recover anchor=7,5 attach=tail:3,6,head:11,5,near1:4,7,near0:12,5,far1:2,5,far0:10,5
+.........c....
+.....b.8b87...
+....bc8448bb..
+..b877b8448bb.
+.7b4477b477788
+774477bb437788
+877788ba77788.
+.8788bba9977..
+..b99aa99.....
+...9999.......
+
+frame hit anchor=7,5 attach=tail:3,6,head:11,4,near1:3,6,near0:12,5,far1:2,5,far0:10,5
+.....b...c7...
+....bc88b8bb..
+....77b4488bb.
+..b84778447788
+.7b477bb477788
+774488bb43788.
+87778bba7777..
+.8789aaa99....
+..b999999.....
+...9..........
+
+frame faint anchor=7,5 attach=tail:3,5,head:11,6,near1:5,7,near0:12,6,far1:1,4,far0:8,6
+.....b........
+....bc8..c....
+..b877b8b87...
+.7b4477448bb..
+774477b8448bb.
+877788bb477788
+.8788bbb437788
+..b99aaa77788.
+...9999a9977..
+.......99.....
+
+frame alert anchor=7,5 attach=tail:3,6,head:11,4,near1:3,6,near0:12,5,far1:2,5,far0:10,5
+.....b...c7...
+....bc88b8bb..
+....77b4488bb.
+..b84778447788
+.7b477bb477788
+774488bb43788.
+87778bba7777..
+.8789aaa99....
+..b999999.....
+...9..........
+
+part quadruped/nearLimbs/hind-hornedlizard/small/v0
+
+frame rest anchor=1,2
+..7.
+.777
+777.
+87..
+b8..
+.aaa
+
+frame approach anchor=4,1
+.....7.
+....777
+..777..
+..87...
+b88....
+.aaa...
+
+frame windup anchor=1,2
+.77...
+.7....
+87....
+.8b...
+..aaaa
+
+frame strike anchor=5,1
+......7.
+.....777
+...777..
+...87...
+b.88....
+aaaa....
+
+frame recover anchor=1,2
+.77..
+.7...
+87...
+.b...
+.aaaa
+
+frame hit anchor=2,2
+...7.
+..777
+.777.
+777..
+87...
+.b...
+.aaaa
+
+frame faint anchor=2,2
+77....
+87....
+.8b...
+..aaaa
+
+frame alert anchor=1,2
+..7.
+.777
+.77.
+777.
+87..
+b8..
+.aaa
+
+part quadruped/nearLimbs/fore-hornedlizard/small/v0
+
+frame rest anchor=0,0
+77....
+.7....
+.87...
+..b...
+..aaaa
+
+frame approach anchor=0,1
+.7.......
+777......
+.787.....
+..788b...
+.....8aaa
+
+frame windup anchor=0,1
+77...
+77...
+87...
+.8...
+.b...
+.aaaa
+
+frame strike anchor=1,0
+........
+.7......
+777.....
+.787....
+..78b...
+....aaaa
+
+frame recover anchor=0,0
+77.....
+.7.....
+.87....
+..8b...
+...aaaa
+
+frame hit anchor=0,0
+77.....
+77.....
+.77....
+.87....
+..8b...
+...aaaa
+
+frame faint anchor=0,0
+778......
+7778.....
+...88b...
+.....aaaa
+
+frame alert anchor=0,0
+77.....
+77.....
+.77....
+.87....
+..8b...
+...aaaa
+
+part quadruped/head/hornedlizard/small/v0
+
+frame rest anchor=1,7 attach=eye0:7,4
+..c...b...
+..cc..88..
+...cc.8bb.
+.b.bb7788.
+.bb8777888
+..777778cc
+.777bbbcc.
+77bbba99..
+bbba99....
+
+frame approach anchor=1,7 attach=eye0:8,4
+..c....b...
+..cc...88..
+...cc..8bb.
+.b.bbb7788.
+.bb87777888
+..7777778cc
+.777bbbbcc.
+77bbbba99..
+bbba999....
+
+frame windup anchor=1,7 attach=eye0:6,5
+..c......
+..cc.b...
+...cc88..
+.b.bb8bb.
+.bb87788.
+..7777888
+.777b78cc
+77bbbbcc.
+bbba999..
+....9....
+
+frame strike anchor=1,7 attach=eye0:9,4
+..c....b....
+..ccc..888..
+....cc.88bb.
+.b..bb77788.
+.bbb87777888
+..78777778cc
+.7777bbbbcc.
+77bbbba999..
+bbbba99.....
+
+frame recover anchor=1,7 attach=eye0:7,5
+..c.......
+..cc..b...
+...cc.88..
+.b.bb.8bb.
+.bb877788.
+..77777888
+.777b778cc
+77bbbbbcc.
+bbba9a99..
+.....9....
+
+frame hit anchor=1,8 attach=eye0:6,4
+.....b...
+..c..88..
+..cc.8bb.
+...c7788.
+.b.b77888
+.bb8778cc
+..77bbcc.
+.777a99..
+77bb9....
+bbba9....
+
+frame faint anchor=1,7 attach=eye0:8,6
+..c........
+..c....b...
+..cc...8...
+.bccc..88..
+.bbbbb77bb.
+..78777bbbb
+.777777bbbb
+77b7bbbbbbb
+bbbbbba9cc.
+...a999.9..
+
+frame alert anchor=1,8 attach=eye0:7,3
+......b8..
+..cc..8bb.
+..ccc.888.
+...bb77888
+.b.87778cc
+.bb7777cc.
+..77bbb9..
+.77bba9...
+77ba99....
+bbb.......
+
+part quadruped/eyes/hornedlizard/small/v0
+
+frame rest anchor=0,0
+ed
+
+frame approach anchor=0,0
+ed
+
+frame windup anchor=0,0
+ed
+
+frame strike anchor=0,0
+ed
+
+frame recover anchor=0,0
+ed
+
+frame hit anchor=0,0
+ed
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,0
+ed

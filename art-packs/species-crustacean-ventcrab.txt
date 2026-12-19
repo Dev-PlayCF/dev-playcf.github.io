@@ -1,0 +1,949 @@
+palette
+colour 58380 716252
+colour 58381 998773
+colour 58382 c0af97
+colour 58383 e9d7c2
+colour 58384 80634a
+colour 58385 a27f62
+colour 58386 c2a483
+colour 58387 dfc3a5
+colour 58388 947a69
+colour 58389 b79c87
+colour 58390 d8bfac
+colour 58391 f5e4d3
+ramp ventcrab 58380 58381 58382 58383
+ramp ventcrab-accent 58384 58385 58386 58387
+ramp ventcrab-under 58388 58389 58390 58391
+
+species ventcrab crustacean small legs=8 eyes=2 iris=0 tail=0 head=0 eyeHighlight=82
+
+scaffold crustacean/ventcrab/small origin=23,21
+
+pose rest
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry farLimbs 3 restouter 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 3 restouter 0 0
+entry torso 0 rest 0 0
+entry back 0 rest 0 0
+entry bodyFeature 0 rest 0 0
+entry eyes 0 rest0 0 0
+entry eyes 1 rest1 0 0
+
+pose approach
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry farLimbs 2 approach 0 0
+entry farLimbs 3 approachouter 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 2 approach 0 0
+entry nearLimbs 3 approachouter 0 0
+entry torso 0 approach 0 -1
+entry back 0 approach 0 0
+entry bodyFeature 0 approach 0 0
+entry eyes 0 approach0 0 0
+entry eyes 1 approach1 0 0
+
+pose windup
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry farLimbs 3 windupouter 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry nearLimbs 3 windupouter 0 0
+entry torso 0 windup 0 0
+entry back 0 windup 0 0
+entry bodyFeature 0 windup 0 0
+entry eyes 0 windup0 0 0
+entry eyes 1 windup1 0 0
+
+pose strike contact=39,25
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry farLimbs 3 strikeouter 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry nearLimbs 3 strikeouter 0 0
+entry torso 0 strike 1 -1
+entry back 0 strike 0 0
+entry bodyFeature 0 strike 0 0
+entry eyes 0 strike0 0 0
+entry eyes 1 strike1 0 0
+
+pose recover
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry farLimbs 3 recoverouter 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry nearLimbs 3 recoverouter 0 0
+entry torso 0 recover 0 1
+entry back 0 recover 0 0
+entry bodyFeature 0 recover 0 0
+entry eyes 0 recover0 0 0
+entry eyes 1 recover1 0 0
+
+pose hit
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry farLimbs 2 hit 0 0
+entry farLimbs 3 hitouter 0 0
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 2 hit 0 0
+entry nearLimbs 3 hitouter 0 0
+entry torso 0 hit -1 -1
+entry back 0 hit 0 0
+entry bodyFeature 0 hit 0 0
+entry eyes 0 hit0 0 0
+entry eyes 1 hit1 0 0
+
+pose faint
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry farLimbs 3 faintouter 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry nearLimbs 3 faintouter 0 0
+entry torso 0 faint 0 2
+entry back 0 faint 0 0
+entry bodyFeature 0 faint 0 0
+entry eyes 0 faint0 0 0
+entry eyes 1 faint1 0 0
+
+pose alert
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry farLimbs 2 alert 0 0
+entry farLimbs 3 alertouter 0 0
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 2 alert 0 0
+entry nearLimbs 3 alertouter 0 0
+entry torso 0 alert 0 -2
+entry back 0 alert 0 0
+entry bodyFeature 0 alert 0 0
+entry eyes 0 alert0 0 0
+entry eyes 1 alert1 0 0
+
+part crustacean/farLimbs/fore-ventcrab/small/v0
+frame rest anchor=4,1
+.334.
+33.44
+a....
+aa...
+.a...
+.11..
+..1..
+
+frame approach anchor=4,1
+a334.
+aa.44
+.a...
+.11..
+..1..
+
+frame windup anchor=3,1
+334.
+3.44
+a...
+aa..
+.a..
+.11.
+..1.
+
+frame strike anchor=4,1
+.334.
+33.44
+a....
+aa...
+.a...
+.11..
+..1..
+
+frame recover anchor=4,1
+.334.
+a3.44
+aa...
+.a...
+.11..
+..1..
+
+frame hit anchor=4,0
+.3344
+33...
+a....
+aa...
+.a...
+.11..
+..1..
+
+frame faint anchor=3,6
+..1.
+.11.
+.a..
+aa..
+3...
+334.
+..44
+
+frame alert anchor=4,1
+.334.
+.3.44
+33...
+a....
+aa...
+.a...
+.11..
+..1..
+
+part crustacean/farLimbs/hind-ventcrab/small/v0
+frame rest anchor=7,2
+.aa33...
+11..444.
+1.....44
+1.......
+
+frame approach anchor=7,4
+...33...
+.aa344..
+11...4..
+1....44.
+1.....44
+
+frame windup anchor=6,3
+.aa....
+1133...
+1..444.
+1....44
+
+frame strike anchor=8,4
+.aa33....
+11..44...
+1....44..
+1.....44.
+.......44
+
+frame recover anchor=7,2
+.aa33...
+11..444.
+1.....44
+1.......
+
+frame hit anchor=7,1
+.aa334..
+11...444
+1.......
+1.......
+
+frame faint anchor=5,5
+.1....
+11....
+a.....
+a3....
+.334..
+...444
+
+frame alert anchor=8,3
+.aa3.....
+11.333...
+1....444.
+1......44
+
+part crustacean/farLimbs/mid-ventcrab/small/v0
+frame rest anchor=5,1
+.aab..
+aa.bbb
+9.....
+9.....
+7.....
+77....
+.7....
+.7....
+
+frame restouter anchor=6,1
+..778..
+667.888
+6......
+5......
+5......
+5......
+5......
+
+frame approach anchor=5,1
+9aab..
+9..bbb
+7.....
+77....
+.7....
+.7....
+
+frame approachouter anchor=6,1
+..778..
+.77.888
+66.....
+6......
+5......
+5......
+5......
+5......
+
+frame windup anchor=4,1
+aab..
+a.bbb
+9....
+9....
+7....
+77...
+.7...
+.7...
+
+frame windupouter anchor=5,1
+6678..
+6..888
+5.....
+5.....
+5.....
+5.....
+
+frame strike anchor=6,1
+.aabb..
+aa..bbb
+9......
+9......
+7......
+77.....
+.7.....
+.7.....
+
+frame strikeouter anchor=7,3
+..77....
+667888..
+6....88.
+5.....88
+5.......
+5.......
+5.......
+
+frame recover anchor=6,1
+..aab..
+aaa.bbb
+9......
+9......
+7......
+77.....
+.7.....
+.7.....
+
+frame recoverouter anchor=7,1
+..7778..
+667..888
+6.......
+5.......
+5.......
+5.......
+5.......
+
+frame hit anchor=5,0
+.aabbb
+aa....
+9.....
+9.....
+7.....
+77....
+.7....
+.7....
+
+frame hitouter anchor=6,0
+..77888
+667....
+6......
+5......
+5......
+5......
+5......
+
+frame faint anchor=7,5
+7.......
+7.......
+7.......
+9.......
+99a.....
+..aaabbb
+
+frame faintouter anchor=8,2
+5........
+5........
+55.....88
+.667.888.
+...777...
+
+frame alert anchor=5,1
+.aab..
+.a.bbb
+aa....
+9.....
+9.....
+7.....
+77....
+.7....
+.7....
+
+frame alertouter anchor=7,1
+667778..
+6....888
+5.......
+5.......
+5.......
+5.......
+
+part crustacean/nearLimbs/fore-ventcrab/small/v0
+frame rest anchor=0,1
+.433.
+44.33
+....a
+...aa
+...a.
+..11.
+..1..
+
+frame approach anchor=0,1
+.433..
+44.33.
+....33
+.....a
+....aa
+....a.
+...11.
+...1..
+
+frame windup anchor=0,1
+.433
+44.3
+...a
+..aa
+..a.
+.11.
+.1..
+
+frame strike anchor=0,1
+.433.
+44.33
+....a
+...aa
+...a.
+..11.
+..1..
+
+frame recover anchor=0,1
+.433.
+44.3a
+...aa
+...a.
+..11.
+..1..
+
+frame hit anchor=0,3
+...33.
+..4433
+.44..a
+44..aa
+....a.
+...11.
+...1..
+
+frame faint anchor=0,6
+.1..
+.11.
+..a.
+..aa
+...3
+.433
+44..
+
+frame alert anchor=0,1
+.433.
+44.3.
+...33
+....a
+...aa
+...a.
+..11.
+..1..
+
+part crustacean/nearLimbs/hind-ventcrab/small/v0
+frame rest anchor=0,2
+...33aa.
+.444..11
+44.....1
+.......1
+
+frame approach anchor=0,4
+......aa.
+....33311
+...33...1
+.444....1
+44.......
+
+frame windup anchor=0,3
+....aa.
+...3311
+.444..1
+44....1
+
+frame strike anchor=0,4
+....33aa.
+...44..11
+..44....1
+.44.....1
+44.......
+
+frame recover anchor=0,2
+...33aa.
+.444..11
+44.....1
+.......1
+
+frame hit anchor=0,4
+....33aa.
+...44..11
+..44....1
+.44.....1
+44.......
+
+frame faint anchor=0,5
+....1.
+....11
+.....a
+....3a
+..433.
+444...
+
+frame alert anchor=0,3
+.....3aa.
+...333.11
+.444....1
+44......1
+
+part crustacean/nearLimbs/mid-ventcrab/small/v0
+frame rest anchor=0,1
+..baa.
+bbb.aa
+.....9
+.....9
+.....7
+....77
+....7.
+....7.
+
+frame restouter anchor=0,1
+..877..
+888.766
+......6
+......5
+......5
+......5
+......5
+
+frame approach anchor=0,1
+..baa..
+bbb.aa.
+.....aa
+......9
+......9
+......7
+.....77
+.....7.
+.....7.
+
+frame approachouter anchor=0,2
+.....766
+..8777.6
+888....5
+.......5
+.......5
+.......5
+
+frame windup anchor=0,1
+..baa
+bbb.a
+....9
+....9
+....7
+...77
+...7.
+...7.
+
+frame windupouter anchor=0,1
+..8766
+888..6
+.....5
+.....5
+.....5
+.....5
+
+frame strike anchor=0,1
+..bbaa.
+bbb..aa
+......9
+......9
+......7
+.....77
+.....7.
+.....7.
+
+frame strikeouter anchor=0,3
+....77..
+..888766
+.88....6
+88.....5
+.......5
+.......5
+.......5
+
+frame recover anchor=0,1
+..baa..
+bbb.aaa
+......9
+......9
+......7
+.....77
+.....7.
+.....7.
+
+frame recoverouter anchor=0,1
+..8777..
+888..766
+.......6
+.......5
+.......5
+.......5
+.......5
+
+frame hit anchor=0,3
+....aa.
+..bbbaa
+.bb...9
+bb....9
+......7
+.....77
+.....7.
+.....7.
+
+frame hitouter anchor=0,3
+....77..
+..888766
+.88....6
+88.....5
+.......5
+.......5
+.......5
+
+frame faint anchor=0,5
+.......7
+.......7
+.......7
+.......9
+.....a99
+bbbaaa..
+
+frame faintouter anchor=0,2
+........5
+........5
+88.....55
+.888.766.
+...777...
+
+frame alert anchor=0,1
+..baa.
+bbb.a.
+....aa
+.....9
+.....9
+.....7
+....77
+....7.
+....7.
+
+frame alertouter anchor=0,1
+..877766
+888....6
+.......5
+.......5
+.......5
+.......5
+
+part crustacean/torso/ventcrab/small/v0
+frame rest anchor=9,5 attach=far0:5,6,far1:5,4,far2:5,5,far3:4,5,near0:13,6,near1:13,4,near2:13,5,near3:14,5,back:9,5,eye0:6,3,eye1:12,3
+888.............777
+..88...........77..
+...88...444...77...
+....883444b3377....
+.....3244b33232....
+....23433333332....
+......2baaa912.....
+.......169961......
+
+frame approach anchor=9,5 attach=far0:5,6,far1:5,4,far2:5,5,far3:4,5,near0:13,6,near1:13,4,near2:13,5,near3:14,5,back:9,5,eye0:6,3,eye1:12,3
+888.............777
+..88...........77..
+...88...444...77...
+....883444b3377....
+.....3244b33232....
+....23433333332....
+......2baaa912.....
+.......169961......
+
+frame windup anchor=8,7 attach=far0:4,8,far1:4,6,far2:4,7,far3:3,7,near0:12,8,near1:12,6,near2:12,7,near3:13,7,back:8,7,eye0:5,5,eye1:11,5
+8...............7
+8...............7
+88.............77
+.88...........77.
+..88...444...77..
+...883444b3377...
+....3244b33232...
+...23433333332...
+.....2baaa912....
+......169961.....
+
+frame strike anchor=9,5 attach=far0:5,6,far1:5,4,far2:5,5,far3:4,5,near0:13,6,near1:13,4,near2:13,5,near3:14,5,back:9,5,eye0:6,3,eye1:12,3
+888.............777
+..88...........77..
+...88...444...77...
+....883444b3377....
+.....3244b33232....
+....23433333332....
+......2baaa912.....
+.......169961......
+
+frame recover anchor=9,5 attach=far0:5,6,far1:5,4,far2:5,5,far3:4,5,near0:13,6,near1:13,4,near2:13,5,near3:14,5,back:9,5,eye0:6,3,eye1:12,3
+888.............777
+..88...........77..
+...88...444...77...
+....883444b3377....
+.....3244b33232....
+....23433333332....
+......2baaa912.....
+.......169961......
+
+frame hit anchor=9,5 attach=far0:5,6,far1:5,4,far2:5,5,far3:4,5,near0:13,6,near1:13,4,near2:13,5,near3:14,5,back:9,5,eye0:6,3,eye1:12,3
+888.............777
+..88...........77..
+...88...444...77...
+....883444b3377....
+.....3244b33232....
+....23433333332....
+......2baaa912.....
+.......169961......
+
+frame faint anchor=5,3 attach=far0:1,4,far1:1,2,far2:1,3,far3:0,2,near0:9,4,near1:9,2,near2:9,3,near3:10,2,back:5,3,eye0:3,3,eye1:7,3
+...99999...
+.2aaaaaaa2.
+2abbcccbba2
+2aa9bbb9aa2
+.19aaa9a91.
+...61116...
+
+frame alert anchor=8,7 attach=far0:4,8,far1:4,6,far2:4,7,far3:3,7,near0:12,8,near1:12,6,near2:12,7,near3:13,7,back:8,7,eye0:5,5,eye1:11,5
+8...............7
+8...............7
+88.............77
+.88...........77.
+..88...444...77..
+...883444b3377...
+....3244b33232...
+...23433333332...
+.....2baaa912....
+......169961.....
+
+part crustacean/back/ventcrab/small/v0
+frame rest anchor=5,0
+......
+.a3...
+3cca..
+abcaa.
+.a3.a.
+..1...
+
+frame approach anchor=5,0
+.a3...
+3cca..
+abcaa.
+.a3.a.
+..1...
+
+frame windup anchor=5,1
+2..2..
+34.3..
+3442..
+.32...
+..21..
+
+frame strike anchor=5,0
+......
+.a3...
+3cca..
+abcaa.
+.a3.a.
+..1...
+
+frame recover anchor=5,0
+......
+.a3...
+3cca..
+abcaa.
+.a3.a.
+..1...
+
+frame hit anchor=5,0
+......
+.a3...
+3cca..
+abcaa.
+.a3.a.
+..1...
+
+frame faint anchor=4,0
+......
+..22..
+.a342.
+a33332
+..2211
+
+frame alert anchor=7,7
+c..b....
+bc.c....
+abc4....
+.abb....
+..ab....
+..23....
+..21....
+........
+
+part crustacean/bodyFeature/ventcrab/small/v0
+frame rest anchor=0,0
+......
+...3a.
+..acc3
+.aacba
+.a.3a.
+...1..
+
+frame approach anchor=0,0
+......
+...3a.
+..acc3
+.aacba
+.a.3a.
+...1..
+
+frame windup anchor=0,1
+..2..2
+..3.43
+..2443
+...23.
+..12..
+
+frame strike anchor=0,0
+.................
+.................
+......3..........
+....233443..333..
+.....222334442232
+........22332....
+...........23332.
+
+frame recover anchor=0,0
+......
+...33.
+..acc3
+..ac3.
+..a3a.
+..1a..
+...1..
+
+frame hit anchor=0,2
+...3a.
+..acc3
+.aacba
+.a.3a.
+...1..
+
+frame faint anchor=0,0
+..........
+......22..
+.....a342.
+....a33332
+......2211
+
+frame alert anchor=0,7
+....b..c
+....c.cb
+....4cba
+....bba.
+....ba..
+....32..
+....12..
+........
+
+part crustacean/eyes/ventcrab/small/v0
+frame rest0 anchor=0,0
+d
+
+frame rest1 anchor=0,0
+d
+
+frame approach0 anchor=0,0
+d
+
+frame approach1 anchor=0,0
+d
+
+frame windup0 anchor=0,0
+d
+
+frame windup1 anchor=0,0
+d
+
+frame strike0 anchor=0,0
+d
+
+frame strike1 anchor=0,0
+d
+
+frame recover0 anchor=0,0
+d
+
+frame recover1 anchor=0,0
+d
+
+frame hit0 anchor=0,0
+d
+
+frame hit1 anchor=0,0
+d
+
+frame faint0 anchor=1,0
+dd
+
+frame faint1 anchor=0,0
+dd
+
+frame alert0 anchor=0,0
+d
+
+frame alert1 anchor=0,0
+d

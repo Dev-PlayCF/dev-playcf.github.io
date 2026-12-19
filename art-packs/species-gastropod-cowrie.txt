@@ -1,0 +1,283 @@
+# Cowrie. Spotted shell dome, mantle and sole, cheek, paired feelers and basal eye.
+palette
+colour 13080 4b2e15
+colour 13081 98602f
+colour 13082 d39856
+colour 13083 f0c594
+colour 13084 411d0f
+colour 13085 844619
+colour 13086 b8752f
+colour 13087 e8a75c
+colour 13088 6a583f
+colour 13089 9a8363
+colour 13090 c3b39b
+colour 13091 f4dfb8
+ramp cowrie 13080 13081 13082 13083
+ramp cowrie-accent 13084 13085 13086 13087
+ramp cowrie-under 13088 13089 13090 13091
+
+species cowrie gastropod small legs=0 eyes=1 iris=0 tail=0 head=1 template=gastropod eyeHighlight=82
+
+scaffold gastropod/cowrie/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry back 0 rest 0 0
+entry head 0 rest 0 0
+entry headFeature 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry back 0 approach 0 0
+entry head 0 approach 0 0
+entry headFeature 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry back 0 recover 0 0
+entry head 0 recover 0 0
+entry headFeature 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry back 0 hit 0 0
+entry head 0 hit 0 0
+entry headFeature 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry back 0 faint 0 0
+entry head 0 faint 0 0
+entry headFeature 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry back 0 alert 0 0
+entry head 0 alert 0 0
+entry headFeature 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part gastropod/torso/cowrie/small/v0
+
+frame rest anchor=14,-9 attach=head:19,0,back:12,0
+...babbaaaabbaaaaaba..
+.9a44bba996bbaa9abbbba
+aabbba9999abbba999abbb
+..99aaa9aaaa99aaaaaa..
+
+frame approach anchor=16,-9 attach=head:24,0,back:14,0
+.....bbbaa9bbba99aabbaa..
+...bba43999bba99aaabbbba.
+.bbaaba9aabbaaaa99bbbaaaa
+aa9999aaaaa...aa999aaaa..
+
+frame recover anchor=12,-9 attach=head:17,0,back:10,0
+...baaa99aaa99aabbaa..
+.bbbaaa9baabbbbaa9bb..
+ba439baa9aabba999bbbba
+..aa99aaaa999aaaabbaa.
+
+frame hit anchor=10,-9 attach=head:12,1,back:8,0
+..abbb99aabba..
+.aaa9bbaaa9bba.
+bba9abbaaba9bba
+.99aaa9999aaaa.
+
+frame faint anchor=10,-10 attach=head:14,1,back:8,-1
+...999aa99aa99aa.
+aabbaaa9999a9aaaa
+..99aaa9999aaa99.
+
+frame alert anchor=14,-9 attach=head:19,-1,back:12,0
+....bbbaa9aabbba99b..
+.bba43aa999bba99bbbaa
+aabbaa99abbbba9aabbb.
+..aaaaa999aaa99aaa...
+
+part gastropod/back/cowrie/small/v0
+
+frame rest anchor=11,8
+.........4333........
+......443344662......
+...443344345663332...
+..4456433446634662...
+.c46664b45664365632..
+bc4346344656b4344332.
+bb4665644463443663322
+.ab4664b66665636343ba
+..bba43bc344b3466bba.
+...abbbba4bbbbaabba..
+......999aa999999....
+
+frame approach anchor=10,9
+.........4333........
+......443344662......
+...443344345663332...
+..4456433446634662...
+.c46664b45664365632..
+bc4346344656b4344332.
+bb4665644463443663322
+.ab4664b66665636343ba
+..bba43bc344b3466bba.
+...abbbba4bbbbaabba..
+......999aa999999....
+
+frame recover anchor=10,8
+.........4333........
+......443344662......
+...443344345663332...
+..4456433446634662...
+.c46664b45664365632..
+bc4346344656b4344332.
+bb4665644463443663322
+.ab4664b66665636343ba
+..bba43bc344b3466bba.
+...abbbba4bbbbaabba..
+......999aa999999....
+
+frame hit anchor=13,8
+.........4333.........
+......443344662.......
+...443344345663332....
+..4456433446634662....
+.c46664b45664365632...
+bc4346344656b4344332..
+.bb4665644463443663322
+..ab4664b66665636343ba
+...bba43bc344b3466bba.
+....abbbba4bbbbaabba..
+.......999aa999999....
+
+frame faint anchor=11,7
+.........4333.........
+......443344662.......
+...443344345663332....
+..4456433446634662....
+.c46664b45664365632...
+bc4346344656b4344332..
+.bb4665644463443663322
+..ab4664b66665636343ba
+...bba43bc344b3466bba.
+....abbbba4bbbbaabba..
+.......999aa999999....
+
+frame alert anchor=12,8
+.........4333........
+......443344662......
+...443344345663332...
+..4456433446634662...
+.c46664b45664365632..
+bc4346344656b4344332.
+bb4665644463443663322
+.ab4664b66665636343ba
+..bba43bc344b3466bba.
+...abbbba4bbbbaabba..
+......999aa999999....
+
+part gastropod/head/cowrie/small/v0
+
+frame rest anchor=0,1 attach=feature:3,1,eye0:3,1
+.ab3
+abc3
+b4b2
+.aa9
+
+frame approach anchor=0,2 attach=feature:3,1,eye0:3,1
+..b43
+.bb43
+ab4a2
+bab99
+
+frame recover anchor=0,2 attach=feature:3,0,eye0:3,1
+..b3
+.ab3
+b4a2
+baaa
+
+frame hit anchor=0,2 attach=feature:2,1,eye0:2,1
+.bb.
+.b32
+abb2
+.a9.
+
+frame faint anchor=0,1 attach=feature:2,1,eye0:2,1
+.ba.
+ab32
+.a99
+
+frame alert anchor=0,3 attach=feature:3,-2,eye0:3,1
+..b43
+.bb43
+.b4a2
+ab3a.
+aaa9.
+
+part gastropod/headFeature/cowrie/small/v0
+
+frame rest anchor=0,2
+...aa
+.aaa.
+aa...
+bbbbb
+
+frame approach anchor=0,3
+...aa.
+..aa..
+.aa...
+aa..bb
+bbbbb.
+
+frame recover anchor=0,4
+...a..
+..aa..
+.aa...
+.a....
+aa..bb
+abbbb.
+bb....
+
+frame hit anchor=0,2
+.aa
+.a.
+aa.
+bbb
+
+frame faint anchor=0,1
+.aaa
+aa..
+bbbb
+...b
+
+frame alert anchor=0,2
+.a....
+.a....
+aa..bb
+a..bb.
+a.bb..
+a.b...
+abb...
+
+part gastropod/eyes/cowrie/small/v0
+
+frame rest anchor=0,0
+d
+
+frame approach anchor=0,0
+d
+
+frame recover anchor=0,0
+d
+
+frame hit anchor=0,0
+d
+
+frame faint anchor=0,0
+d
+
+frame alert anchor=0,0
+d

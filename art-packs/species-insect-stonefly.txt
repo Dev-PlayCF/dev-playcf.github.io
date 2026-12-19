@@ -1,0 +1,788 @@
+palette
+colour 581300 5d371c
+colour 581301 966329
+colour 581302 c99643
+colour 581303 e5c57b
+colour 581304 38251d
+colour 581305 67412b
+colour 581306 926946
+colour 581307 b89569
+colour 581308 696351
+colour 581309 a49a7f
+colour 581310 cec19c
+colour 581311 f3e8c8
+ramp stonefly 581300 581301 581302 581303
+ramp stonefly-accent 581304 581305 581306 581307
+ramp stonefly-under 581308 581309 581310 581311
+
+species stonefly insect small legs=6 eyes=1 iris=0 tail=1 eyeHighlight=82
+
+scaffold insect/stonefly/small origin=24,16
+
+pose rest
+entry farWings 0 rest 0 0
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry tail 0 rest 0 0
+entry torso 0 rest 0 0
+entry nearWings 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farWings 0 approach 0 0
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry farLimbs 2 approach 0 0
+entry tail 0 approach 0 0
+entry torso 0 approach 0 0
+entry nearWings 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 2 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farWings 0 windup 0 0
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry tail 0 windup 0 0
+entry torso 0 windup 0 0
+entry nearWings 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=39,16
+entry farWings 0 strike 0 0
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry tail 0 strike 0 0
+entry torso 0 strike 0 0
+entry nearWings 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farWings 0 recover 0 0
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry tail 0 recover 0 0
+entry torso 0 recover 0 0
+entry nearWings 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farWings 0 hit 0 0
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry farLimbs 2 hit 0 0
+entry tail 0 hit 0 0
+entry torso 0 hit 0 0
+entry nearWings 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 2 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farWings 0 faint 0 0
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry tail 0 faint 0 0
+entry torso 0 faint 0 0
+entry nearWings 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farWings 0 alert 0 0
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry farLimbs 2 alert 0 0
+entry tail 0 alert 0 0
+entry torso 0 alert 0 0
+entry nearWings 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 2 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part insect/farWings/stonefly/small/v0
+frame rest anchor=2,1
+..aa888877
+77........
+
+frame approach anchor=2,3
+77aa8.......
+..7778887...
+.....77777..
+.........777
+
+frame windup anchor=2,2
+..aa......
+777788887.
+.......777
+.........7
+
+frame strike anchor=2,3
+77aa.8......
+..778788....
+....7.7777..
+........77..
+...........7
+
+frame recover anchor=2,2
+..aa......
+7777888877
+.......777
+
+frame hit anchor=2,5
+77aa.88.....
+..77877877..
+....7...77..
+..........77
+............
+............
+
+frame faint anchor=2,0
+77........
+..aa888877
+
+frame alert anchor=2,2
+..aa888..7
+777777787.
+..........
+
+part insect/farLimbs/fore-stonefly/small/v0
+frame rest anchor=0,0
+6.
+.6
+
+frame approach anchor=0,0
+66.
+.66
+..6
+
+frame windup anchor=0,0
+6
+
+frame strike anchor=0,0
+7..
+7..
+.7.
+..7
+
+frame recover anchor=0,0
+66
+.6
+
+frame hit anchor=0,0
+6...
+66..
+.6..
+.66.
+..66
+...6
+
+frame faint anchor=0,1
+.6
+66
+
+frame alert anchor=0,0
+6..
+66.
+.66
+..6
+
+part insect/farLimbs/hind-stonefly/small/v0
+frame rest anchor=0,0
+6
+
+frame approach anchor=2,0
+..6
+.66
+66.
+6..
+
+frame windup anchor=0,0
+6
+
+frame strike anchor=5,0
+...6.6
+..66..
+.66...
+66....
+6.....
+
+frame recover anchor=1,0
+.6
+66
+6.
+
+frame hit anchor=2,0
+..6
+..6
+.6.
+6..
+
+frame faint anchor=1,2
+6.
+66
+.6
+
+frame alert anchor=1,0
+.6
+6.
+
+part insect/farLimbs/mid-stonefly/small/v0
+frame rest anchor=3,0
+..66
+666.
+6...
+
+frame approach anchor=1,0
+.6
+6.
+
+frame windup anchor=2,0
+666
+6..
+
+frame strike anchor=2,0
+..6.
+..66
+...6
+..66
+666.
+6...
+
+frame recover anchor=0,0
+6
+6
+
+frame hit anchor=5,0
+....66
+....6.
+...66.
+..66..
+666...
+6.....
+
+frame faint anchor=0,1
+6
+6
+
+frame alert anchor=4,0
+...66
+...6.
+..66.
+666..
+6....
+
+part insect/tail/stonefly/small/v0
+frame rest anchor=4,1
+77....
+.7777.
+..7777
+777...
+
+frame approach anchor=5,1
+777....
+..7777.
+.777777
+77.....
+
+frame windup anchor=5,1
+777....
+..7777.
+.777777
+77.....
+
+frame strike anchor=5,1
+77....
+.77777
+..7777
+777...
+
+frame recover anchor=5,1
+77....
+.77777
+..7777
+777...
+
+frame hit anchor=4,1
+77....
+.7777.
+..7777
+777...
+
+frame faint anchor=4,2
+777...
+..7777
+.7777.
+77....
+
+frame alert anchor=4,1
+777....
+..777..
+.777777
+77.....
+
+part insect/torso/stonefly/small/v0
+frame rest anchor=10,0 attach=far0:15,9,far1:3,9,far2:9,9,tail:0,7,wing:2,5,near0:14,7,near1:6,7,near2:11,7,head:15,5
+.................
+.................
+.................
+.................
+.................
+..........34444..
+.......3332223387
+..333332222222267
+....22221119911..
+.................
+
+frame approach anchor=8,0 attach=far0:11,8,far1:2,7,far2:10,8,tail:0,6,wing:1,3,near0:13,6,near1:5,6,near2:10,6,head:14,4
+................
+................
+................
+................
+.........34444..
+......3332223387
+.333332222222267
+...22221119911..
+................
+
+frame windup anchor=10,0 attach=far0:16,9,far1:3,10,far2:6,10,tail:0,8,wing:1,5,near0:16,10,near1:5,8,near2:10,9,head:13,7
+.................
+.................
+.................
+.................
+.................
+.................
+.................
+......33.34444...
+.33333223222387..
+...222212222267..
+........119911...
+
+frame strike anchor=8,0 attach=far0:14,5,far1:4,6,far2:10,6,tail:0,5,wing:1,0,near0:13,3,near1:5,4,near2:10,4,head:15,1
+.................
+............44...
+.........34433287
+......33322222267
+....3322222211...
+.33322211199.....
+...2.............
+
+frame recover anchor=9,0 attach=far0:13,9,far1:2,8,far2:6,10,tail:0,7,wing:1,4,near0:13,7,near1:5,7,near2:10,7,head:14,5
+................
+................
+................
+................
+................
+.........34444..
+......3332223387
+.333332222222267
+...22221119911..
+................
+................
+
+frame hit anchor=11,0 attach=far0:15,5,far1:7,6,far2:9,6,tail:0,5,wing:2,3,near0:14,4,near1:6,4,near2:11,4,head:14,1
+................
+.............44.
+..........344387
+.......333222267
+.....3322222211.
+..33322211199...
+....2...........
+
+frame faint anchor=10,0 attach=far0:14,3,far1:3,4,far2:7,2,tail:0,5,wing:2,7,near0:14,5,near1:6,5,near2:11,5,head:15,7
+.................
+.................
+.................
+.................
+....22221119911..
+..33333222222222.
+.......3332223387
+..........3444483
+
+frame alert anchor=10,0 attach=far0:14,7,far1:4,8,far2:10,7,tail:0,6,wing:2,4,near0:14,5,near1:6,6,near2:11,5,head:15,2
+.................
+.................
+.................
+..........3444487
+.........32223367
+.......332222222.
+..3333322119911..
+....22221........
+.................
+
+part insect/nearWings/stonefly/small/v0
+frame rest anchor=2,0
+..aaa88888877.
+78888776677777
+.77776.6662...
+
+frame approach anchor=2,0
+..aaa88.......
+7888877888877.
+.7777666677777
+.......666....
+
+frame windup anchor=2,0
+..aaa88......
+788887788....
+.777766668877
+.......667777
+.........62..
+
+frame strike anchor=2,0
+..a..88.......
+788aa778888...
+.7788666677777
+...77..6662777
+
+frame recover anchor=2,0
+..aaa88.......
+7888877888877.
+.7777666677777
+.......666....
+
+frame hit anchor=2,3
+.......8......
+.......8......
+.....88888877.
+..aaa776677777
+78888..6662...
+.7777.........
+
+frame faint anchor=2,2
+.77776.666....
+78888776677777
+..aaa88888877.
+
+frame alert anchor=2,1
+.........8877.
+..aaa888877777
+78888776662...
+.77776.66.....
+
+part insect/nearLimbs/fore-stonefly/small/v0
+frame rest anchor=0,0
+3.....
+.3....
+..33..
+...33.
+....33
+
+frame approach anchor=0,0
+3.......
+.3..3...
+....33..
+.....33.
+......33
+
+frame windup anchor=0,0
+3.
+33
+
+frame strike anchor=0,0
+33.......
+.33......
+..3......
+..33.....
+...33....
+....33...
+.....33..
+......33.
+.......33
+
+frame recover anchor=0,0
+3......
+.3.....
+...33..
+....33.
+.....33
+
+frame hit anchor=0,0
+3...
+3...
+3...
+3...
+3...
+33..
+.33.
+..33
+
+frame faint anchor=0,4
+.....33
+....33.
+...33..
+.3.....
+3......
+
+frame alert anchor=0,0
+33......
+..33....
+...333..
+.....33.
+......33
+
+part insect/nearLimbs/hind-stonefly/small/v0
+frame rest anchor=4,0
+....3
+...33
+..33.
+333..
+3....
+
+frame approach anchor=2,0
+..3.
+..33
+...3
+..33
+333.
+3...
+
+frame windup anchor=5,0
+....33
+..333.
+333...
+3.....
+
+frame strike anchor=1,0
+.3..
+.33.
+..3.
+..33
+....
+....
+3...
+3...
+
+frame recover anchor=3,0
+...3
+...3
+..33
+333.
+3...
+
+frame hit anchor=6,0
+.....33
+.....3.
+....33.
+....3..
+...33..
+..33...
+333....
+3......
+
+frame faint anchor=3,4
+3...
+333.
+..33
+...3
+...3
+
+frame alert anchor=4,0
+....3
+...33
+...3.
+..33.
+333..
+3....
+
+part insect/nearLimbs/mid-stonefly/small/v0
+frame rest anchor=2,0
+..a
+..a
+.aa
+aa.
+a..
+
+frame approach anchor=4,0
+...aa
+...a.
+..aa.
+.aa..
+aa...
+a....
+
+frame windup anchor=1,0
+.aa
+aa.
+a..
+
+frame strike anchor=5,0
+....aa
+....a.
+...aa.
+...a..
+..aa..
+.aa...
+aa....
+a.....
+
+frame recover anchor=3,0
+..aa
+..a.
+.aa.
+aa..
+a...
+
+frame hit anchor=0,0
+a..
+aa.
+.a.
+.aa
+..a
+.aa
+aa.
+a..
+
+frame faint anchor=3,4
+a...
+aa..
+.aa.
+..a.
+..aa
+
+frame alert anchor=2,0
+..a
+..a
+..a
+..a
+.aa
+aa.
+a..
+
+part insect/head/stonefly/small/v0
+frame rest anchor=1,4 attach=eye0:2,5
+....3...
+....3...
+...33...
+..33..22
+.83.222.
+78722...
+.672....
+..62....
+
+frame approach anchor=1,4 attach=eye0:2,5
+....3...
+....3...
+...33...
+..33..22
+.83.222.
+78722...
+.672....
+..62....
+
+frame windup anchor=1,4 attach=eye0:2,5
+....3...
+...33...
+...3....
+...3..22
+.833222.
+78722...
+.672....
+..62....
+
+frame strike anchor=1,4 attach=eye0:2,5
+....3...
+...33...
+...3....
+...3..22
+.833222.
+78722...
+.672....
+..62....
+
+frame recover anchor=1,4 attach=eye0:2,5
+....3...
+....3...
+...33...
+..33..22
+.83.222.
+78722...
+.672....
+..62....
+
+frame hit anchor=1,4 attach=eye0:2,5
+....3...
+...33...
+...3....
+...3..22
+.833222.
+78722...
+.672....
+..62....
+
+frame faint anchor=1,3 attach=eye0:2,2
+..62....
+.672....
+78722...
+.83.222.
+..33..22
+...33...
+....3...
+....3...
+
+frame alert anchor=1,5 attach=eye0:2,6
+...3....
+...3....
+...3....
+...3...2
+..33..22
+.83.222.
+78722...
+.672....
+..62....
+
+part insect/eyes/stonefly/small/v0
+frame rest anchor=1,0
+ed
+
+frame approach anchor=1,0
+ed
+
+frame windup anchor=1,0
+ed
+
+frame strike anchor=1,0
+ed
+
+frame recover anchor=1,0
+ed
+
+frame hit anchor=1,0
+ed
+
+frame faint anchor=1,0
+dd
+
+frame alert anchor=1,0
+ed

@@ -1,0 +1,186 @@
+palette
+colour 9500 70543e
+colour 9501 8f7155
+colour 9502 ab8a69
+colour 9503 c9a67f
+colour 9504 503c33
+colour 9505 694f40
+colour 9506 7f604b
+colour 9507 977357
+colour 9508 958579
+colour 9509 b09f8f
+colour 9510 c7b6a2
+colour 9511 e1d0b7
+ramp barnacle 9500 9501 9502 9503
+ramp barnacle-accent 9504 9505 9506 9507
+ramp barnacle-under 9508 9509 9510 9511
+
+species barnacle radial small legs=0 eyes=0 iris=0 tail=0 head=0
+
+scaffold radial/barnacle/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+
+pose strike contact=35,14
+entry torso 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+
+part radial/torso/barnacle/small/v0
+
+frame rest anchor=8,4
+...........3333.
+...........3....
+..........33....
+..........47777.
+........247....7
+.....225547....7
+....225242733333
+....25b442a7...3
+...2bb244aa7....
+..2bbb447aa777..
+..2cb1447aaa277.
+.2bc14447aaaa...
+.2cb14447aaaa2..
+2bbb1447aaaa22..
+.22b1447aaaa2...
+....22422222....
+
+frame approach anchor=8,5
+...........3333..
+...........3.....
+..........33777..
+..........37..77.
+.........34....7.
+........24..33333
+.....22554733...3
+....22524257.....
+....25b442a27777.
+...2bb244aa2...7.
+..2bbb447aaa2....
+..2cb1447aaa2....
+.2bc14447aaaa....
+.2cb14447aaaa2...
+2bbb1447aaaa22...
+.22b1447aaaa2....
+....22422222.....
+
+frame windup anchor=9,3
+.........3333..
+.........3.....
+.........347777
+........24....7
+.....225547....
+....22524273333
+....25b44272..3
+...2bb244a777..
+..2bbb447aaa27.
+..2cb1447aaa2..
+.2bc14447aaaa..
+.2cb14447aaaa2.
+2bbb1447aaaa22.
+.22b1447aaaa2..
+....22422222...
+
+frame strike anchor=8,4
+..............3333.
+.............33....
+...........33777777
+..........4777....7
+........247........
+.....22554733333333
+....22524257......3
+....25b442a2777....
+...2bb244aa2..7777.
+..2bbb447aaa2....7.
+..2cb1447aaa2......
+.2bc14447aaaa......
+.2cb14447aaaa2.....
+2bbb1447aaaa22.....
+.22b1447aaaa2......
+....22422222.......
+
+frame recover anchor=9,3
+............3333.
+...........33....
+..........43.....
+........247777777
+.....225547.....7
+....22524273.....
+....25b442723333.
+...2bb244a72...3.
+..2bbb447a777....
+..2cb1447aaa27...
+.2bc14447aaaa....
+.2cb14447aaaa2...
+2bbb1447aaaa22...
+.22b1447aaaa2....
+....22422222.....
+
+frame hit anchor=8,3
+........3333..
+........3.....
+........37477.
+........24..7.
+.....22554333.
+....2252425.3.
+....25b442a2..
+...2bb244aa2..
+..2bbb447aaa2.
+..2cb1447aaa2.
+.2bc14447aaaa.
+.2cb14447aaaa2
+2bbb1447aaaa22
+.22b1447aaaa2.
+....22422222..
+
+frame faint anchor=7,0
+........44....
+.....224564...
+....2246625...
+....246442a2..
+...2bb244aa2..
+..2bbb447aaa2.
+..2cb1447aaa2.
+.2bc14447aaaa.
+.2cb14447aaaa2
+2bbb1447aaaa22
+.22b1447aaaa2.
+....22422222..
+
+frame alert anchor=8,6
+.......3333.....
+.......3..7777..
+.......33.7..7..
+........3.7.....
+........37..3333
+.........7433..3
+........24.3....
+.....22554777777
+....2252425....7
+....25b442a2....
+...2bb244aa2....
+..2bbb447aaa2...
+..2cb1447aaa2...
+.2bc14447aaaa...
+.2cb14447aaaa2..
+2bbb1447aaaa22..
+.22b1447aaaa2...
+....22422222....

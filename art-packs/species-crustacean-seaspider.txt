@@ -1,0 +1,161 @@
+palette
+colour 9532 7b5827
+colour 9533 9f7a47
+colour 9534 c8a065
+colour 9535 e0be87
+colour 9536 985221
+colour 9537 b9733e
+colour 9538 dd9356
+colour 9539 fcbb82
+colour 9540 865f2c
+colour 9541 bb9965
+colour 9542 d7c595
+colour 9543 f1debb
+ramp seaspider 9532 9533 9534 9535
+ramp seaspider-accent 9536 9537 9538 9539
+ramp seaspider-under 9540 9541 9542 9543
+
+species seaspider crustacean small legs=0 eyes=1 iris=0 tail=0 head=0
+
+scaffold crustacean/seaspider/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry eyes 0 rest 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry eyes 0 rest 0 0
+
+pose strike contact=35,18
+entry torso 0 strike 0 0
+entry eyes 0 rest 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry eyes 0 rest 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry eyes 0 rest 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry eyes 0 closed 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry eyes 0 rest 0 0
+
+part crustacean/torso/seaspider/small/v0
+frame rest anchor=9,0 attach=eye0:10,4
+...aaa......baa..
+.aaa.ab.....a.aa.
+.a....a....aa..aa
+..aba.a...aa.abaa
+aaa.aaaab4caaa.aa
+a.34335623677...a
+..3...33..33773..
+.33...4....4..3..
+33...33....33.33.
+3....3......3..3.
+.....3......3....
+
+frame approach anchor=9,0 attach=eye0:11,4
+...aaa......baa...
+..aa.ab.....a.aa..
+aaa...a.....a..aaa
+a.aba.aa...aa.b..a
+.aa.aaaaab4caaaa..
+..343335623677.a..
+..3...333.33377a..
+.33..34....433....
+.33..3......33....
+....33.......33...
+....3.........3...
+
+frame windup anchor=9,0 attach=eye0:9,5
+....aa......baa.
+...aaab....aa.a.
+..aa..a....a..a.
+..ab..a...aa..ba
+.aaaaaa...aaaaaa
+aa343aab4caa...a
+a.3.3562367774.a
+.33...4...34733.
+.3...33....3..3.
+.3...3.....3..3.
+...........3....
+
+frame strike anchor=10,0 attach=eye0:13,4
+...aaaa......baa....
+..aa..ab.....a.aaa..
+.aa....aa....a...aaa
+...aba..aa...a.baa..
+aaaa.aaaaa.b4caa.aaa
+a..343333562367777..
+...3...3333.3.43....
+..33...4....43.33...
+.33....3.....3..333.
+33....33.....33...3.
+3.....3.......3.....
+......3.............
+
+frame recover anchor=10,0 attach=eye0:11,5
+....aaa......baa...
+...aa.ab.....a.aa..
+..aa...a....aa..a..
+..aab..a....a..baa.
+aaaaaaaaa..aaaaaaa.
+a..343aaab4caa...aa
+...3.33562367773..a
+..33..34....4.7733.
+.33..33.....33...3.
+.3...3.......3.....
+.............3.....
+
+frame hit anchor=9,0 attach=eye0:9,3
+..aaaa......baa..
+..a..ab....aa.aa.
+......a...aa...a.
+aaaba.ab4caaaabaa
+....356236777....
+..343.33.3337....
+..3...3...33343..
+.33...4....4..3..
+33....3....3.....
+......3....3.....
+......3..........
+
+frame faint anchor=10,-6 attach=eye0:11,3
+....aaa......baa...
+3.aaa.ab....aa.aaa.
+33aa3aaa..1221a333a
+.3a333333b2111433a.
+.333..356252157..a.
+..............77...
+
+frame alert anchor=9,1 attach=eye0:10,4
+............ba....
+...aaa......aaa...
+.aaa.ab....aa.aaaa
+.a....a...aa.a7aa.
+..abaaaab4ca777.aa
+aaa.335623677.....
+a.343..3..3333....
+..3...33..33.43...
+.33...4....43.333.
+33...33.....3...3.
+3....3......33....
+.....3.......3....
+
+part crustacean/eyes/seaspider/small/v0
+frame rest anchor=0,0
+d
+
+frame closed anchor=0,0
+cc

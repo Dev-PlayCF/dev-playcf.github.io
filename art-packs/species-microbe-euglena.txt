@@ -1,0 +1,105 @@
+palette
+ramp euglena 56 124 125 126
+ramp euglena-accent 48 49 50 51
+ramp euglena-under 4 5 6 7
+ramp euglena-bone 32 33 34 35
+ramp euglena-iris 32 33 34 35
+
+species euglena microbe small legs=0 eyes=0 iris=0 tail=1 head=0 template=plant
+scaffold microbe/euglena/small origin=24,16
+pose rest
+entry tail 0 rest 0 0
+entry torso 0 rest 0 0
+
+pose disturb
+entry tail 0 disturb 0 0
+entry torso 0 disturb 0 0
+
+pose harvest
+entry tail 0 harvest 0 0
+entry torso 0 harvest 0 0
+
+pose grow
+entry tail 0 grow 0 0
+entry torso 0 grow 0 0
+
+pose alert
+entry tail 0 alert 0 0
+entry torso 0 alert 0 0
+
+part microbe/tail/euglena/small/v0
+frame rest anchor=-2,-4
+.44.4
+4.444
+
+frame disturb anchor=-1,-5
+444...
+..44..
+...444
+
+frame harvest anchor=0,-4
+.4..
+4.44
+...4
+
+frame grow anchor=-4,-2
+..44.
+.4444
+.4...
+4....
+
+frame alert anchor=0,-1
+..4444
+.44...
+.4....
+44....
+4.....
+
+part microbe/torso/euglena/small/v0
+frame rest anchor=7,-4 attach=tail:7,-4
+........48.
+......4878b
+....48332n7
+...473mn328
+..4332mn347
+.432343287.
+43233387...
+33887......
+
+frame disturb anchor=7,-4 attach=tail:7,-4
+......488.
+....4877ba
+..48332387
+.433mn3438
+4333mn328.
+38343238..
+.88778....
+
+frame harvest anchor=7,-4 attach=tail:7,-4
+.....488.
+...4837ba
+..473mn8.
+.4323mn8.
+4334337..
+33887....
+
+frame grow anchor=7,-4 attach=tail:7,-4
+..........48.
+........487bb
+......4833378
+....483mn3238
+...4733mn347.
+.43323233487.
+4323433387...
+33887887.....
+
+frame alert anchor=7,-4 attach=tail:7,-4
+......48.
+.....487b
+....43378
+...43mn38
+..433mn28
+.4333438.
+.323387..
+433287...
+3887.....

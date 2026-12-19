@@ -1,0 +1,807 @@
+palette
+colour 4336 483320
+colour 4337 5d442b
+colour 4338 866643
+colour 4339 b8966e
+colour 4340 5e4325
+colour 4341 825b39
+colour 4342 a77d4e
+colour 4343 c79e6d
+colour 4344 695036
+colour 4345 917151
+colour 4346 be9e79
+colour 4347 dac1a0
+ramp harvestman 4336 4337 4338 4339
+ramp harvestman-accent 4340 4341 4342 4343
+ramp harvestman-under 4344 4345 4346 4347
+
+species harvestman insect small legs=8 eyes=2 iris=0 tail=0 head=0 eyeHighlight=82
+
+scaffold insect/harvestman/small origin=24,16
+
+pose rest
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry farLimbs 3 restb 0 0
+entry torso 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 3 restb 0 0
+entry eyes 0 rest0 0 0
+entry eyes 1 rest1 0 0
+
+pose approach
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry farLimbs 2 approach 0 0
+entry farLimbs 3 approachb 0 0
+entry torso 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 2 approach 0 0
+entry nearLimbs 3 approachb 0 0
+entry eyes 0 approach0 0 0
+entry eyes 1 approach1 0 0
+
+pose windup
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry farLimbs 3 windupb 0 0
+entry torso 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry nearLimbs 3 windupb 0 0
+entry eyes 0 windup0 0 0
+entry eyes 1 windup1 0 0
+
+pose strike contact=40,15
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry farLimbs 3 strikeb 0 0
+entry torso 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry nearLimbs 3 strikeb 0 0
+entry eyes 0 strike0 0 0
+entry eyes 1 strike1 0 0
+
+pose recover
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry farLimbs 3 recoverb 0 0
+entry torso 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry nearLimbs 3 recoverb 0 0
+entry eyes 0 recover0 0 0
+entry eyes 1 recover1 0 0
+
+pose hit
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry farLimbs 2 hit 0 0
+entry farLimbs 3 hitb 0 0
+entry torso 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 2 hit 0 0
+entry nearLimbs 3 hitb 0 0
+entry eyes 0 hit0 0 0
+entry eyes 1 hit1 0 0
+
+pose faint
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry farLimbs 3 faintb 0 0
+entry torso 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry nearLimbs 3 faintb 0 0
+entry eyes 0 faint0 0 0
+entry eyes 1 faint1 0 0
+
+pose alert
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry farLimbs 2 alert 0 0
+entry farLimbs 3 alertb 0 0
+entry torso 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 2 alert 0 0
+entry nearLimbs 3 alertb 0 0
+entry eyes 0 alert0 0 0
+entry eyes 1 alert1 0 0
+
+part insect/farLimbs/fore-harvestman/small/v0
+frame rest anchor=0,6
+....32...
+...3322..
+...3..22.
+..33...22
+.33.....2
+.3.......
+33.......
+
+frame approach anchor=0,6
+...32..
+..332..
+..3.22.
+..3..22
+.33...2
+33.....
+3......
+
+frame windup anchor=0,8
+....32..
+...332..
+...3.22.
+...3..2.
+..33..22
+..3....2
+.33.....
+.3......
+33......
+
+frame strike anchor=0,5
+.....322....
+...333.2222.
+..333.....22
+..3.........
+.33.........
+33..........
+
+frame recover anchor=0,6
+....32....
+...3322...
+...3..222.
+..33....22
+.33......2
+.3........
+33........
+
+frame hit anchor=0,5
+...32..
+..332..
+..3.22.
+..3..2.
+333...2
+33....2
+
+frame faint anchor=0,0
+33.......
+.3.......
+.33.....2
+..33...22
+...3..22.
+...3322..
+....32...
+
+frame alert anchor=0,8
+....32....
+...3322222
+...3...2.2
+..33......
+..3.......
+..3.......
+.3........
+.3........
+33........
+
+part insect/farLimbs/hind-harvestman/small/v0
+frame rest anchor=8,6
+...23....
+..2233...
+.22..3...
+22...33..
+2.....33.
+.......3.
+.......33
+
+frame approach anchor=6,6
+..23...
+.2233..
+22..3..
+2...3..
+....33.
+.....33
+......3
+
+frame windup anchor=7,6
+..23....
+..233...
+.22.33..
+.2..33..
+22...33.
+2.....3.
+......33
+
+frame strike anchor=9,7
+....23....
+...2233...
+.222..3...
+22....3...
+2.....33..
+.......33.
+........3.
+........33
+
+frame recover anchor=8,6
+...23....
+..2233...
+.22..3...
+22...33..
+2.....33.
+.......3.
+.......33
+
+frame hit anchor=6,6
+..23...
+.2233..
+222.3..
+2...3..
+....33.
+.....33
+......3
+
+frame faint anchor=9,0
+........33
+........3.
+2......33.
+22....33..
+.222..3...
+...2233...
+....23....
+
+frame alert anchor=8,6
+...23....
+..2233...
+..2..3...
+..2..33..
+.22...3..
+22....33.
+2......33
+.......3.
+
+part insect/farLimbs/mid-harvestman/small/v0
+frame rest anchor=9,2
+...233....
+..22.333..
+.22....333
+22........
+2.........
+
+frame restb anchor=0,3
+....32....
+...3322...
+.333..22..
+33.....22.
+........22
+.........2
+
+frame approach anchor=10,2
+....233....
+...22.333..
+.222....333
+22.........
+2..........
+
+frame approachb anchor=0,3
+....32.....
+...33222...
+.333...22..
+33......222
+..........2
+
+frame windup anchor=11,1
+....233.33..
+...22.33.333
+.222........
+22..........
+2...........
+
+frame windupb anchor=0,4
+.....2.....
+....322....
+...33.222..
+.333....22.
+33.......22
+..........2
+
+frame strike anchor=6,3
+2232...
+...22..
+....33.
+.....33
+
+frame strikeb anchor=0,3
+....3....
+...332...
+.333.22..
+33....2..
+......22.
+.......22
+........2
+
+frame recover anchor=10,2
+....233....
+...22.333..
+.222....333
+22.........
+2..........
+
+frame recoverb anchor=0,3
+....32....
+...3322...
+.333..22..
+33.....22.
+........22
+.........2
+
+frame hit anchor=10,4
+....2......
+...2233....
+2222..333..
+22......33.
+..........3
+
+frame hitb anchor=0,2
+....32.....
+.3.3322....
+3333..2....
+......222..
+........22.
+.........22
+..........2
+
+frame faint anchor=8,2
+2........
+22.......
+.2....333
+.22.333..
+..233....
+
+frame faintb anchor=0,2
+...........2
+..........22
+33.......22.
+.333...222..
+...33322....
+.....32.....
+
+frame alert anchor=10,1
+....233....
+...22.33333
+...2....3..
+.22........
+22.........
+2..........
+
+frame alertb anchor=0,4
+....32.....
+...3322....
+...3..2222.
+.33.....222
+33........2
+
+part insect/torso/harvestman/small/v0
+frame rest anchor=4,0 attach=far0:5,4,far1:1,4,far2:2,5,far3:4,5,near0:5,5,near1:1,5,near2:2,5,near3:3,5,eye0:3,4,eye1:5,4
+......
+......
+......
+.4433.
+433332
+.32221
+..112.
+
+frame approach anchor=3,0 attach=far0:5,3,far1:1,3,far2:2,4,far3:4,4,near0:5,4,near1:1,4,near2:2,4,near3:3,4,eye0:3,3,eye1:5,3
+......
+......
+.4433.
+433332
+.32221
+..112.
+
+frame windup anchor=5,0 attach=far0:5,3,far1:1,3,far2:2,4,far3:4,4,near0:5,4,near1:1,4,near2:2,4,near3:3,4,eye0:3,3,eye1:5,3
+......
+......
+.4433.
+433332
+.32221
+..112.
+
+frame strike anchor=2,0 attach=far0:5,2,far1:1,2,far2:2,3,far3:4,3,near0:5,3,near1:1,3,near2:2,3,near3:3,3,eye0:3,2,eye1:5,2
+......
+.4433.
+433332
+.32221
+..112.
+
+frame recover anchor=4,0 attach=far0:5,4,far1:1,4,far2:2,5,far3:4,5,near0:5,5,near1:1,5,near2:2,5,near3:3,5,eye0:3,4,eye1:5,4
+......
+......
+......
+.4433.
+433332
+.32221
+..112.
+
+frame hit anchor=5,0 attach=far0:5,2,far1:1,1,far2:2,3,far3:4,3,near0:5,3,near1:1,2,near2:2,3,near3:3,3,eye0:3,2,eye1:5,2
+.4....
+43433.
+.33332
+..2221
+..112.
+
+frame faint anchor=4,0 attach=far0:5,5,far1:1,5,far2:2,4,far3:4,4,near0:5,4,near1:1,4,near2:2,4,near3:3,4,eye0:3,5,eye1:5,5
+......
+......
+......
+..112.
+.32c2c
+43c3c2
+.44c3.
+
+frame alert anchor=4,0 attach=far0:5,3,far1:1,3,far2:2,4,far3:4,4,near0:5,4,near1:1,4,near2:2,4,near3:3,4,eye0:3,3,eye1:5,3
+......
+......
+.4433.
+.33332
+432221
+..112.
+
+part insect/nearLimbs/fore-harvestman/small/v0
+frame rest anchor=0,1
+..444...
+444.33..
+.....3..
+.....33.
+......3.
+......33
+.......3
+.......3
+
+frame approach anchor=0,1
+...4443...
+4444..3...
+......33..
+.......33.
+........3.
+........33
+.........3
+
+frame windup anchor=0,3
+....4..
+....4..
+.44433.
+44...3.
+.....3.
+.....33
+......3
+......3
+......3
+
+frame strike anchor=0,1
+...4.......
+4444443....
+......33...
+.......33..
+........33.
+.........33
+..........3
+
+frame recover anchor=0,1
+..4443...
+444..3...
+.....33..
+......3..
+......33.
+.......3.
+.......33
+........3
+
+frame hit anchor=0,0
+4.44..
+.4433.
+....3.
+....3.
+....3.
+....33
+.....3
+.....3
+
+frame faint anchor=0,6
+.......3
+.......3
+......33
+......3.
+.....33.
+.....3..
+444.33..
+..444...
+
+frame alert anchor=0,3
+....43...
+..4443...
+.4...33..
+44....33.
+.......33
+.......33
+
+part insect/nearLimbs/hind-harvestman/small/v0
+frame rest anchor=8,1
+..3444...
+..3..4444
+..3......
+.33......
+33.......
+3........
+3........
+
+frame approach anchor=10,1
+...88888...
+...8...8888
+..88.......
+.88........
+.8.........
+88.........
+8..........
+
+frame windup anchor=7,1
+..44.4..
+.3344444
+.3......
+.3......
+.3......
+33......
+3.......
+3.......
+
+frame strike anchor=9,2
+...3444...
+...3..4...
+..33...444
+.33.......
+.3........
+33........
+3.........
+
+frame recover anchor=8,1
+..3444...
+..3..4444
+..3......
+.33......
+33.......
+3........
+3........
+
+frame hit anchor=6,1
+.8888..
+.88.888
+.8.....
+88.....
+8......
+8......
+
+frame faint anchor=9,5
+3.........
+33........
+.3........
+.33.......
+..33......
+...3..4444
+...3444...
+
+frame alert anchor=8,1
+...44....
+..33444.4
+..3...44.
+..3......
+.3.......
+.3.......
+33.......
+3........
+3........
+
+part insect/nearLimbs/mid-harvestman/small/v0
+frame rest anchor=6,0
+....444
+..444..
+.33....
+.3.....
+33.....
+3......
+3......
+
+frame restb anchor=0,0
+4.
+44
+.4
+.4
+33
+3.
+3.
+
+frame approach anchor=5,0
+...444
+.444..
+33....
+3.....
+3.....
+3.....
+
+frame approachb anchor=1,0
+.4.
+.44
+..4
+.34
+.3.
+33.
+3..
+
+frame windup anchor=8,0
+.....4444
+.....4...
+..344....
+..3......
+.33......
+.3.......
+33.......
+3........
+
+frame windupb anchor=0,0
+4.
+44
+.4
+.4
+.3
+.3
+.3
+
+frame strike anchor=4,0
+..444
+.44..
+33...
+33...
+3....
+3....
+
+frame strikeb anchor=1,0
+.4.
+.44
+..4
+.34
+.3.
+33.
+3..
+
+frame recover anchor=7,0
+.....444
+..3444..
+..3.....
+.33.....
+.3......
+33......
+3.......
+
+frame recoverb anchor=0,0
+4.
+44
+.4
+.4
+33
+3.
+3.
+
+frame hit anchor=7,1
+.....44.
+..3444.4
+.33.....
+.33.....
+33......
+3.......
+
+frame hitb anchor=0,0
+4.
+44
+.4
+.4
+.3
+.3
+.3
+
+frame faint anchor=5,6
+3.....
+3.....
+3.....
+33....
+.3....
+.444..
+...444
+
+frame faintb anchor=0,6
+..3
+..3
+..3
+..4
+.44
+.4.
+44.
+
+frame alert anchor=7,0
+......44
+.....4..
+..3444..
+..3.....
+.33.....
+.3......
+33......
+3.......
+
+frame alertb anchor=0,0
+4.
+44
+.4
+.4
+.3
+.3
+.3
+
+part insect/eyes/harvestman/small/v0
+frame rest0 anchor=0,0
+d
+
+frame rest1 anchor=0,0
+d
+
+frame approach0 anchor=0,0
+d
+
+frame approach1 anchor=0,0
+d
+
+frame windup0 anchor=0,0
+d
+
+frame windup1 anchor=0,0
+d
+
+frame strike0 anchor=0,0
+d
+
+frame strike1 anchor=0,0
+d
+
+frame recover0 anchor=0,0
+d
+
+frame recover1 anchor=0,0
+d
+
+frame hit0 anchor=0,0
+d
+
+frame hit1 anchor=0,0
+d
+
+frame faint0 anchor=0,0
+e
+
+frame faint1 anchor=0,0
+e
+
+frame alert0 anchor=0,0
+d
+
+frame alert1 anchor=0,0
+d

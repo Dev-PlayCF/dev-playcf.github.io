@@ -1,0 +1,314 @@
+palette
+colour 5100 101110
+colour 5101 171818
+colour 5102 1b1d1e
+colour 5103 1a232d
+colour 5104 212225
+colour 5105 2b2330
+colour 5106 22343c
+colour 5107 393736
+colour 5108 4c3848
+colour 5109 414b4d
+colour 5110 56585b
+colour 5111 8a8c83
+colour 5115 d5d3c7
+ramp dragonfish 5100 5101 5102 5103
+ramp dragonfish-accent 5104 5105 5106 5107
+ramp dragonfish-under 5108 5109 5110 5111
+ramp dragonfish-bone 24 53 27 5115
+
+species dragonfish fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/dragonfish/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=42,13
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/dragonfish/small/v0
+
+frame rest anchor=10,4 attach=head:16,3,tail:0,4
+....777............
+...77777..........3
+..77773333377777777
+7777777777733aa3333
+4443aaaaaaaaa33333.
+............3......
+
+frame approach anchor=10,4 attach=head:16,2,tail:0,5
+......7...........3
+....7777.....777777
+...7773333377aa3333
+..7777777773333333.
+777777aaaaaaa......
+4443aa......3......
+
+frame windup anchor=10,4 attach=head:16,4,tail:0,2
+....77.............
+3.77777...........8
+47777777.........38
+.4477733.....777779
+...3aa7733377aa333.
+......aa7773333333.
+........aaaaa....3.
+............3......
+
+frame strike anchor=10,5 attach=head:18,2,tail:0,6
+....................3
+.....7777.....7777777
+....7777333377aa33333
+....7773777733333333.
+..777777aaaaaa.......
+77773aaa.....3.......
+4444.................
+
+frame recover anchor=10,5 attach=head:16,4,tail:0,5
+......7............
+....7777...........
+...7773333377.....3
+..77777777733777777
+777777aaaaaaaaa3333
+4443aa......333333.
+
+frame hit anchor=9,7 attach=head:15,4,tail:0,6
+.....77...........
+....7777337.......
+...77733773777....
+...77777aaa3aa7773
+..777aaa...a333337
+7773a......3..3333
+444...............
+..................
+
+frame faint anchor=10,3 attach=head:16,4,tail:0,4
+....77.............
+...7777............
+..777777........333
+7777773333377773333
+4443aa7777733aa3333
+......aaaaaaa337777
+............3...383
+
+frame alert anchor=10,5 attach=head:16,2,tail:0,6
+..................3
+......7........7777
+....7777...7777333.
+...7773333333aa333.
+..777777777aa33....
+777777aaaaa.3......
+4443aa.............
+
+part fish/head/dragonfish/small/v0
+
+frame rest anchor=1,2 attach=eye0:4,0
+...3833...
+.7778993..
+.333933m93
+3333333333
+...338333.
+......88..
+.......n..
+
+frame approach anchor=1,2 attach=eye0:4,0
+...3833...
+.7778993..
+.333933m93
+3333333333
+...338333.
+......88..
+.......n..
+
+frame windup anchor=1,4 attach=eye0:3,1
+.....3...
+...839393
+..3893m33
+.7793333.
+3333333..
+3333888..
+..3...n..
+
+frame strike anchor=1,2 attach=eye0:4,0
+...3833...
+.7778993..
+.333933m93
+3333333333
+...3383...
+......333.
+......88..
+.......n..
+
+frame recover anchor=1,2 attach=eye0:4,0
+...383....
+.777893...
+.3339393..
+3333333m93
+...3383333
+......333.
+......88..
+.......n..
+
+frame hit anchor=0,1 attach=eye0:3,0
+77383....
+337893...
+3339393..
+..3333m..
+..3383393
+.....3333
+.....883.
+......n..
+
+frame faint anchor=0,2 attach=eye0:1,2
+3333m....
+33333m...
+33393m3..
+777899393
+383383333
+.....883.
+......n..
+
+frame alert anchor=1,3 attach=eye0:4,0
+....833...
+...3899393
+.777933m33
+333333333.
+33333833..
+...3..88..
+.......n..
+
+part fish/tail/dragonfish/small/v0
+
+frame rest anchor=6,3
+4.......
+4444....
+.4443377
+44444444
+4.......
+
+frame approach anchor=6,2
+4.......
+44443377
+.4444444
+4444....
+4.......
+
+frame windup anchor=5,5
+4......
+44.....
+.444...
+4444...
+4.4433.
+....447
+......4
+
+frame strike anchor=6,1
+4.44..77
+44443344
+.44444..
+44......
+4.......
+
+frame recover anchor=6,1
+4.44..77
+44443344
+.44444..
+44......
+4.......
+
+frame hit anchor=6,1
+......77
+4.443344
+444444..
+.444....
+44......
+4.......
+
+frame faint anchor=6,4
+4.......
+4444....
+.444....
+44443377
+4...4444
+
+frame alert anchor=6,3
+4.......
+4444....
+.4443377
+44444444
+4.......
+
+part fish/eyes/dragonfish/small/v0
+
+frame rest anchor=0,0
+e
+d
+
+frame approach anchor=0,0
+e
+d
+
+frame windup anchor=0,0
+e
+d
+
+frame strike anchor=0,0
+e
+d
+
+frame recover anchor=0,0
+e
+d
+
+frame hit anchor=0,0
+e
+d
+
+frame faint anchor=0,0
+cc
+
+frame alert anchor=0,0
+e
+d

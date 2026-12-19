@@ -1,0 +1,705 @@
+palette
+colour 517000 5a4228
+colour 517001 6a5131
+colour 517002 745230
+colour 517003 745a3b
+colour 517004 7f5c38
+colour 517005 865e33
+colour 517006 7f6947
+colour 517007 8c6841
+colour 517008 956b3b
+colour 517009 96774f
+colour 517010 9e845b
+colour 517011 aa936f
+colour 517012 fff0bf
+ramp watervole 517000 517001 517002 517003
+ramp watervole-accent 517004 517005 517006 517007
+ramp watervole-under 517008 517009 517010 517011
+
+species watervole quadruped small legs=4 eyes=1 iris=0 tail=1 eyeHighlight=517012
+
+scaffold quadruped/watervole/small origin=24,20
+
+pose rest
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry tail 0 rest 0 0
+entry torso 0 rest -1 -1
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry tail 0 approach 0 0
+entry torso 0 approach 0 -1
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry tail 0 windup 0 0
+entry torso 0 windup -2 -1
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=46,20
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry tail 0 strike 0 0
+entry torso 0 strike 0 -1
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry tail 0 recover 0 0
+entry torso 0 recover -1 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry tail 0 hit 0 0
+entry torso 0 hit -2 -2
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry tail 0 faint 0 0
+entry torso 0 faint -1 2
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry tail 0 alert 0 0
+entry torso 0 alert -1 -1
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part quadruped/farLimbs/fore-watervole/small/v0
+
+frame rest anchor=2,3
+..44
+..44
+..44
+..4.
+.44.
+.4..
+74..
+7778
+...7
+
+frame approach anchor=3,2
+....44
+....44
+...444
+..444.
+..44..
+.444..
+444...
+74....
+7778..
+...7..
+
+frame windup anchor=2,2
+..44
+..44
+.444
+.44.
+444.
+74..
+7778
+...7
+
+frame strike anchor=0,2
+44..
+44..
+44..
+44..
+74..
+7778
+...7
+
+frame recover anchor=1,2
+.44.
+.44.
+.44.
+.4..
+74..
+7778
+...7
+
+frame hit anchor=2,2
+...44
+...44
+..444
+.444.
+444..
+74...
+7778.
+...7.
+
+frame faint anchor=0,0
+44..
+44..
+74..
+7778
+...7
+
+frame alert anchor=2,2
+..44
+..44
+..44
+..4.
+.44.
+.4..
+74..
+7778
+...7
+
+part quadruped/farLimbs/hind-watervole/small/v0
+
+frame rest anchor=1,2
+..4.
+.444
+444.
+44..
+44..
+44..
+74..
+7778
+...7
+
+frame approach anchor=1,2
+..4..
+.444.
+444..
+44...
+44...
+.44..
+.74..
+.7778
+....7
+
+frame windup anchor=2,2
+...4.
+..444
+.444.
+.44..
+.44..
+44...
+74...
+7778.
+...7.
+
+frame strike anchor=5,2
+......4.
+.....444
+....444.
+444444..
+7.......
+7778....
+...7....
+
+frame recover anchor=2,2
+...4.
+..444
+.444.
+.44..
+.4...
+74...
+7778.
+...7.
+
+frame hit anchor=2,2
+...4.
+..444
+.444.
+.44..
+.44..
+44...
+74...
+7778.
+...7.
+
+frame faint anchor=3,0
+44444
+74444
+7778.
+...7.
+
+frame alert anchor=2,2
+...4.
+..444
+.444.
+.44..
+.44..
+44...
+74...
+7778.
+...7.
+
+part quadruped/tail/watervole/small/v0
+
+frame rest anchor=12,2
+876665544......
+..77666655444..
+.......66555544
+
+frame approach anchor=12,2
+876665544......
+..77666655444..
+.......66555544
+
+frame windup anchor=12,1
+....65544..44..
+876666665545544
+..77...6655....
+
+frame strike anchor=12,3
+8766...........
+..7765544......
+....6666554....
+.......665544..
+...........5544
+
+frame recover anchor=12,2
+876665544......
+..77666655444..
+.......66555544
+
+frame hit anchor=12,2
+876665544......
+..77666655444..
+.......66555544
+
+frame faint anchor=12,1
+....65544..44..
+876666665545544
+..77...6655....
+
+frame alert anchor=12,2
+876665544......
+..77666655444..
+.......66555544
+
+part quadruped/torso/watervole/small/v0
+
+frame rest anchor=10,7 attach=head:19,6,tail:2,12,near1:5,12,near0:18,10,far1:2,10,far0:16,11
+.........788877......
+......787778876655...
+....788665887666655..
+...78666558766566565.
+..766655678765565655.
+.76655667786556656555
+.76556677886655656555
+765566788876655655555
+765667788876665566655
+665677888876665566665
+655678899987655668876
+6556899aa998766788886
+.556899aa99887788998.
+..556899aabb999999...
+....55699999999......
+
+frame approach anchor=10,7 attach=head:19,7,tail:2,12,near1:5,11,near0:18,10,far1:2,10,far0:15,10
+.........788877......
+......787778876655...
+....788665887666655..
+...78666558766566556.
+..766655678765565565.
+.76655667786556656555
+.76556677886655656555
+765667788876665566655
+665677888876665566665
+655678899987655667886
+6556899aa998766788786
+.556899aa99887788997.
+..556899aabb999999...
+....55699999999......
+
+frame windup anchor=10,8 attach=head:18,6,tail:2,13,near1:5,13,near0:18,11,far1:2,11,far0:16,11
+..........8877......
+.........78876655...
+......787787666656..
+....788665766566655.
+...7866655765565655.
+..766655676556656555
+.7665566776655655555
+.7655667786655655555
+76556678886665566655
+76566778886665566665
+66567788887655668886
+65567889998766788886
+6556899aa9887788998.
+.556899aa9b999999...
+..556899aa9999......
+....556999..........
+
+frame strike anchor=11,7 attach=head:20,7,tail:2,11,near1:5,11,near0:18,10,far1:2,10,far0:16,10
+.........7788877......
+......7877778876655...
+....7886655887666655..
+...786665558766566556.
+..7666556778765565565.
+.766556677786556656555
+.765566778886655656555
+7656677888876665566655
+6656778888876665566665
+6556788999987655668786
+6556899aa9998766788876
+.556899aa999887788998.
+..556899aaabb999999...
+....556999999999......
+
+frame recover anchor=10,7 attach=head:19,7,tail:2,12,near1:5,11,near0:18,10,far1:2,10,far0:16,10
+.........788877......
+......787778876655...
+....788665887666655..
+...78666558766566556.
+..766655678765565565.
+.76655667786556656555
+.76556677886655656555
+765667788876665566655
+665677888876665566665
+655678899987655668786
+6556899aa998766788876
+.556899aa99887788998.
+..556899aabb999999...
+....55699999999......
+
+frame hit anchor=10,8 attach=head:17,6,tail:2,13,near1:5,12,near0:18,11,far1:2,11,far0:15,11
+..........8877......
+.........78876655...
+......787787666665..
+....788665766566555.
+...7866655765566555.
+..766655676556665555
+.7665566776655655555
+.7655667786655655555
+76556678886665566655
+76566778886665566665
+66567788887655668876
+65567889998766788886
+6556899aa9887788998.
+.556899aa9b999999...
+..556899aa9999......
+....556999..........
+
+frame faint anchor=11,5 attach=head:21,5,tail:2,7,near1:5,9,near0:17,8,far1:2,8,far0:16,8
+.........7788877......
+....7886655887666655..
+...786665558766566555.
+.766556677786556655566
+.765566778886655655655
+7656677888876665566655
+6656778888876665566665
+6556899aa9998766788876
+.556899aa999887788998.
+....556999999999......
+
+frame alert anchor=10,8 attach=head:19,5,tail:2,13,near1:5,13,near0:18,11,far1:2,11,far0:16,11
+..........88877......
+.........778876655...
+......7877887666665..
+....7886658766566655.
+...78666558765565655.
+..7666556786556655555
+.76655667786655655555
+.76556677876655655555
+765566788876665566655
+765667788876665566665
+665677888887655668886
+655678899998766788886
+6556899aa99887788998.
+.556899aa9bb999999...
+..556899aa99999......
+....556999...........
+
+part quadruped/nearLimbs/fore-watervole/small/v0
+
+frame rest anchor=1,1
+555...
+555...
+599...
+..9...
+..99..
+...9..
+...b9.
+....ba
+
+frame approach anchor=1,1
+555....
+555....
+559....
+.999...
+...9b9.
+....9ba
+
+frame windup anchor=1,1
+555..
+555..
+599..
+.99..
+..9..
+..99.
+..b9.
+...ba
+
+frame strike anchor=1,1
+555......
+555......
+599999b..
+.999999ba
+
+frame recover anchor=1,1
+555..
+555..
+599..
+.99..
+..99.
+..b9.
+...ba
+
+frame hit anchor=1,1
+555..
+555..
+559..
+.9b9.
+..9ba
+
+frame faint anchor=0,0
+.........
+555......
+599999b..
+.999999ba
+
+frame alert anchor=1,1
+555..
+555..
+59b..
+.99ba
+
+part quadruped/nearLimbs/hind-watervole/small/v0
+
+frame rest anchor=2,3
+..5....
+.555...
+55555..
+.595...
+.999...
+..999..
+...9b9.
+....9ba
+
+frame approach anchor=2,2
+..5..
+.555.
+55555
+.995.
+.99..
+.b9..
+..ba.
+
+frame windup anchor=2,3
+..5.....
+.555....
+55555...
+.595....
+.999....
+..9999..
+....9b9.
+.....9ba
+
+frame strike anchor=2,2
+...5
+9955
+b955
+.ba.
+
+frame recover anchor=2,2
+..5.....
+.555....
+55555...
+.955....
+.999....
+...99b..
+.....9ba
+
+frame hit anchor=2,2
+..5...
+.555..
+55555.
+.995..
+..9...
+..99..
+...9..
+...b9.
+....ba
+
+frame faint anchor=1,0
+555
+b55
+5ba
+
+frame alert anchor=2,3
+..5....
+.555...
+55555..
+.595...
+.999...
+..999..
+...9b9.
+....9ba
+
+part quadruped/head/watervole/small/v0
+
+frame rest anchor=1,4 attach=eye0:9,4
+..877666.....
+.776577665...
+77636778665..
+776567887665.
+7666778888765
+6667788788762
+6567888888762
+.667889999876
+..67889999a9.
+...68899999..
+
+frame approach anchor=1,4 attach=eye0:9,4
+..777666.....
+.776577665...
+77636778665..
+776567887665.
+7666778888765
+6667788788762
+6567888888762
+.667889999876
+..67889999a9.
+...68899999..
+
+frame windup anchor=1,6 attach=eye0:9,4
+......66.....
+..87767665...
+.7765778665..
+776367887665.
+7765678888765
+7666778788762
+6667788888762
+6567889999876
+.567889999a9.
+..678899999..
+...688.......
+
+frame strike anchor=1,4 attach=eye0:9,5
+..7776.......
+.7765766.....
+7763677665...
+77656778665..
+766677887665.
+6567888888765
+.667888888762
+..67889999876
+...6889999a9.
+......99999..
+
+frame recover anchor=1,4 attach=eye0:9,5
+..7776.......
+.7765766.....
+7763677665...
+77656778665..
+766677887665.
+6567888888765
+.667888888762
+..67889999876
+...6889999a9.
+......99999..
+
+frame hit anchor=1,6 attach=eye0:9,3
+...77666.5...
+..865776665..
+.77367786665.
+7765678878765
+7766778888762
+7667788788762
+6667888889876
+6567889999a9.
+.5678899999..
+..6688999....
+
+frame faint anchor=1,2 attach=eye0:8,3
+..7776.......
+77636778.....
+76667788876..
+6667788788765
+.667888998762
+...6889999876
+......99999..
+
+frame alert anchor=1,6 attach=eye0:9,3
+...77666.5...
+..865776665..
+.87367786665.
+7765678878765
+7766778888762
+7667788788762
+6667888889876
+6567889999a9.
+.5678899999..
+..6688999....
+
+part quadruped/eyes/watervole/small/v0
+
+frame rest anchor=0,0
+ed
+dd
+
+frame approach anchor=0,0
+ed
+dd
+
+frame windup anchor=0,0
+ed
+dd
+
+frame strike anchor=0,0
+ed
+dd
+
+frame recover anchor=0,0
+ed
+dd
+
+frame hit anchor=0,0
+dd
+
+frame faint anchor=1,0
+ddd
+
+frame alert anchor=0,0
+ed
+dd

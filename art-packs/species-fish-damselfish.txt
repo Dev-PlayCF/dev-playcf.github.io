@@ -1,0 +1,406 @@
+palette
+colour 5060 222e46
+colour 5061 294174
+colour 5062 245aab
+colour 5063 395f97
+colour 5064 49627f
+colour 5065 2479c6
+colour 5066 4d7baf
+colour 5067 687d8e
+colour 5068 398fcf
+colour 5069 24abe5
+colour 5070 7891a5
+colour 5071 7ca2bd
+ramp damselfish 5060 5061 5062 5063
+ramp damselfish-accent 5064 5065 5066 5067
+ramp damselfish-under 5068 5069 5070 5071
+
+species damselfish fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/damselfish/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=40,12
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/damselfish/small/v0
+
+frame rest anchor=8,7 attach=head:12,7,tail:0,7
+......44444....
+....436633346..
+...43322992296.
+...429922992299
+..3229922992299
+..3399922992299
+443999822992299
+322369822982299
+322366922992299
+..536992298229.
+...53667798278.
+...44447777776.
+....44.....56..
+...........56..
+
+frame approach anchor=7,8 attach=head:12,8,tail:0,8
+......44444....
+.....366333....
+....432299246..
+...43992299296.
+...429922992299
+..3229922992299
+..3399822992299
+443999822982299
+322366922992299
+322369922982299
+..536667798229.
+...53447777278.
+...444.....776.
+....4......56..
+...........56..
+
+frame windup anchor=9,6 attach=head:12,6,tail:0,5
+....434444446..
+...43366333296.
+..3429229922299
+..3229922992299
+443399922992299
+322999922992299
+322369822992299
+..536682298229.
+...36992299229.
+...53692298278.
+...4446779877..
+....444777756..
+...........56..
+
+frame strike anchor=5,7 attach=head:13,6,tail:0,8
+......4444446...
+....4366333296..
+....332299222996
+...4299229922992
+...4299229922992
+..32999229922992
+..33998229922992
+443969822982299.
+322366922992299.
+322369922982788.
+..533667798776..
+...54447777566..
+...444.....56...
+
+frame recover anchor=8,7 attach=head:12,8,tail:0,6
+......44444....
+...44366333....
+...4332299246..
+..322992299296.
+..3329922992299
+443999922992299
+322399822992299
+322369822982299
+..5366922992299
+...569922982299
+...43667798229.
+....4447777278.
+....44.....776.
+...........56..
+...........56..
+
+frame hit anchor=10,9 attach=head:12,8,tail:0,10
+......444.......
+......66344.....
+.....32293346...
+....439229229...
+...43992299226..
+...429922992299.
+..32298229922996
+..33998229922992
+..3999922982299.
+442366922992299.
+322369677982299.
+325366477982799.
+...534...775688.
+...44......566..
+
+frame faint anchor=8,4 attach=head:12,6,tail:0,7
+...........56...
+....44.....566..
+....44477777766.
+...4366779827888
+...56992298229c.
+..536692299229c.
+32236982298229c.
+32239982299229c.
+44399992299229c.
+..332992299229..
+..322992299229..
+...43322992296..
+...4436633346...
+......44444.....
+
+frame alert anchor=8,7 attach=head:12,6,tail:0,8
+......4444446..
+....4366333296.
+....33229922299
+...429922992299
+...429922992299
+..3299922992299
+..3399822992299
+44396982298229.
+32236692299229.
+32236992298278.
+..53366779877..
+...5444777756..
+...444.....56..
+
+part fish/head/damselfish/small/v0
+
+frame rest anchor=1,5 attach=eye0:5,4
+..6.....
+..99....
+.29969..
+.299296.
+.2992886
+.2992666
+.2992666
+.299686.
+.78886..
+7766....
+566.....
+56......
+
+frame approach anchor=1,5 attach=eye0:5,4
+..6.....
+..99....
+.29969..
+.299296.
+.2992886
+.2992666
+.2992666
+.299686.
+278886..
+7766....
+566.....
+56......
+
+frame windup anchor=2,5 attach=eye0:6,3
+...6.....
+..299....
+..299696.
+..2992886
+..2992966
+..2992666
+..299266.
+.229968..
+..78886..
+.7766....
+7566.....
+.56......
+
+frame strike anchor=2,4 attach=eye0:5,2
+..9969...
+..9929666
+..992886.
+..992666.
+..99266..
+.299686..
+.29986...
+.788.....
+.766.....
+.66......
+56.......
+
+frame recover anchor=1,5 attach=eye0:5,4
+..6.....
+..99....
+.29969..
+.299296.
+.2992886
+.2992666
+.2992666
+.299686.
+278886..
+7766....
+566.....
+56......
+
+frame hit anchor=1,3 attach=eye0:5,5
+..99....
+..996...
+..9929..
+.29929..
+.299296.
+.2992886
+.7996666
+.6888866
+5666.66.
+
+frame faint anchor=2,5 attach=eye0:6,5
+...6.....
+...66....
+...88866.
+..29ccccc
+..29ccccc
+..29ccccc
+..29cccc.
+..29ccc..
+.229969..
+.2299....
+.296.....
+346......
+4........
+
+frame alert anchor=2,5 attach=eye0:6,3
+...6.....
+..29969..
+..2992966
+..2992886
+..2992666
+..299266.
+..299686.
+.229986..
+..788....
+.7766....
+7566.....
+.56......
+
+part fish/tail/damselfish/small/v0
+
+frame rest anchor=4,3
+3.....
+663...
+..6344
+...332
+..6332
+663...
+3.....
+
+frame approach anchor=4,1
+363344
+..6332
+..6332
+..6...
+363...
+
+frame windup anchor=4,6
+3.....
+6.....
+66....
+.33...
+..63..
+...344
+666332
+6.3.32
+3.....
+
+frame strike anchor=4,2
+3.....
+663344
+..6332
+..6332
+..6...
+663...
+3.....
+
+frame recover anchor=4,4
+3.....
+663...
+..6...
+..6344
+..6332
+663332
+3.....
+
+frame hit anchor=4,1
+3.3.44
+666332
+...332
+..63..
+.33...
+66....
+3.....
+
+frame faint anchor=4,4
+3.....
+663...
+..6...
+..6332
+..6332
+663344
+3.....
+
+frame alert anchor=4,2
+3.....
+666344
+...332
+663332
+3.....
+
+part fish/eyes/damselfish/small/v0
+
+frame rest anchor=0,0
+ed
+
+frame approach anchor=0,0
+ed
+
+frame windup anchor=0,0
+ed
+
+frame strike anchor=0,0
+ed
+
+frame recover anchor=0,0
+ed
+
+frame hit anchor=0,0
+ed
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,0
+ed

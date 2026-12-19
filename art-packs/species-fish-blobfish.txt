@@ -1,0 +1,414 @@
+palette
+colour 20560 7f564d
+colour 20561 916c66
+colour 20562 987973
+colour 20563 ab7b6e
+colour 20564 af857a
+colour 20565 af8f87
+colour 20566 bf8d83
+colour 20567 c0978b
+colour 20568 bea197
+colour 20569 cfa69a
+colour 20570 d4b1a7
+colour 20571 dcc0b9
+ramp blobfish 20560 20561 20562 20563
+ramp blobfish-accent 20564 20565 20566 20567
+ramp blobfish-under 20568 20569 20570 20571
+
+species blobfish fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/blobfish/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=42,17
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/blobfish/small/v0
+
+frame rest anchor=11,6 attach=head:18,6,tail:0,6
+..................7777
+............7....7aaaa
+........777777777aaaa.
+.......777aaaaaaaaaaa.
+7.....77aaaaaaaaaaaab.
+777777aaaaa6aaaaaa777.
+7557777766666677a7747.
+57777777766666674444..
+7...7777776666664447..
+.........77776744444..
+...........77774447...
+..............444.7...
+
+frame approach anchor=11,6 attach=head:18,6,tail:0,5
+..................7777
+............7....7aaaa
+........777777777aaaa.
+7.....7777aaaaaaaaaaa.
+7..7..a7aaaaaaaaaaaab.
+7777777aaaa6aaaaaa777.
+5557777766666677a7747.
+777.7777766666674444..
+....77.7776666664447..
+.........77776744444..
+...........77774447...
+..............444.7...
+
+frame windup anchor=11,7 attach=head:18,7,tail:0,4
+...................777
+..................7aaa
+7...........7....7aaa.
+7.......777777777aaaa.
+7777..7777aaaaaaaaaab.
+555777a7aaaaaaaaaaa77.
+7777777aaaa6aaaaaa747.
+....777766666677a774..
+....7777766666674447..
+.......7776666664444..
+.........7777674444...
+...........77774447...
+..............444.7...
+
+frame strike anchor=11,6 attach=head:18,6,tail:0,8
+............7.....7777
+...........777..77aaaa
+........777aaa77aaaaa.
+.......777aaaaaaaaaaa.
+......77aaa6aaaaaaaab.
+......aaaaa666aaaa777.
+777.77776666667747747.
+75577777766666674444..
+77777777776776664447..
+5..777...77777744444..
+7.............74447...
+..............44..7...
+
+frame recover anchor=11,7 attach=head:18,6,tail:0,8
+..................777.
+.................7aaa7
+.................aaaaa
+........777777777aaaa.
+........77aa7aaaaaaab.
+.......7aaaaaaaaaa777.
+7..77.77aaa6aaaaa7747.
+777777aa6666a677a4447.
+75577777766666674447..
+577.7777776666664444..
+7....777.77766744479..
+...........777744.7...
+............7.444.....
+
+frame hit anchor=11,8 attach=head:18,6,tail:0,10
+............7.....7777
+...........7777777aaaa
+........777aaaaaaaaaa.
+.......777aaaaaaaaaaa.
+.......7aaa6aaaaaaaab.
+......7aaaa66677aa777.
+.....7a76666666747747.
+...77777766666664444..
+77777777776776744447..
+7557777..77777744444..
+777.7.........44447...
+5.................7...
+7.....................
+
+frame faint anchor=11,7 attach=head:18,6,tail:0,7
+...........77.44..7...
+...........777744.7977
+..........766674444499
+.........7666666444747
+........7766666744447.
+7.777..77666a677447cc.
+5757777766aaaaaaa77cc.
+75777777aaaaaaaaaaacc.
+77..777aaaa77aaaaaaaa.
+7....7a7777.7777aaaa..
+......7777......7aaa..
+.................777..
+
+frame alert anchor=11,8 attach=head:18,7,tail:0,9
+....................77
+..................77aa
+.................7aaa.
+............7..77aaaa.
+.........777777aaaaab.
+........77aaaaaaaaaa7.
+7......77aaaaaaaaa777.
+7.....77aaa6aaa7a774..
+.77777aaa66666774444..
+75577777666666664447..
+5777777777666664444...
+7...777777777674447...
+...........777744.7...
+..............4.......
+
+part fish/head/blobfish/small/v0
+
+frame rest anchor=2,6 attach=eye0:5,4
+...7777.....
+...aaaa7....
+..aaaaaa77..
+..aaaaaab7..
+..aab8bbbb7.
+..7778bbbbb.
+..747bbbbbbb
+.44474447b7.
+.4474797447.
+.44499799...
+4479777.....
+4.7.........
+
+frame approach anchor=2,6 attach=eye0:5,4
+...7777.....
+...aaaa7....
+..aaaaaa77..
+..aaaaaab7..
+..aab8bbbb7.
+..7778bbbbb.
+..747bbbbbbb
+.44474447b7.
+.4474797447.
+.44499799...
+4479777.....
+4.7.........
+
+frame windup anchor=2,7 attach=eye0:5,4
+...77777....
+...aaaaa77..
+..aaaaaab7..
+..aaaaabbb7.
+..aab8bbbbbb
+..a778bbbbb.
+..747bb47b7.
+.7747447447.
+.44747999...
+.444997.....
+4449777.....
+447.........
+4.7.........
+
+frame strike anchor=2,6 attach=eye0:5,4
+...7777.....
+...aaaa.....
+..aaaaa7....
+..aaaaaa77..
+..aab8bab7..
+..7778bbbb7.
+..747bbbbbb.
+.444744bbbbb
+.4474794....
+.44499777b7.
+44797779447.
+..7.....9...
+
+frame recover anchor=2,6 attach=eye0:5,5
+...77.......
+...aa77.....
+...aaaa7....
+..aaaaaa77..
+..aabaaab7..
+..7778bbbb7.
+..7478bbbbb.
+..447bbbbbbb
+.44744447b7.
+.4449797447.
+.47979799...
+4.7..77.....
+4...........
+
+frame hit anchor=2,6 attach=eye0:5,4
+...777......
+...aaa7.....
+..aaaaa7....
+..aaaaaa7...
+..aab8aab7..
+..7778bbb7..
+..747bbbbb7.
+.44474bbbbb.
+.44747447bbb
+.44499974b7.
+44797779947.
+..7...7.....
+
+frame faint anchor=1,5 attach=eye0:3,5
+.79777.....
+..4997.....
+..747999...
+.4474474...
+.7cccc474..
+.7ccccbbb7.
+.accccbbb7b
+.aaaaabbbb.
+aaaaaaabbb.
+aaaaaaa777.
+7777777.7..
+
+frame alert anchor=2,7 attach=eye0:5,4
+....777.....
+...7aaa777..
+..aaaaaab7..
+..aaaaaabb7.
+..aab8bbbbb.
+..aa78bbbbbb
+..777bbb7b7.
+.7747444447.
+.44447979...
+.4479979....
+4444777.....
+4479........
+4.7.........
+
+part fish/tail/blobfish/small/v0
+
+frame rest anchor=6,3
+..7777..
+.777777.
+77777777
+77777775
+75577557
+.775577.
+..777...
+
+frame approach anchor=6,3
+..7777..
+.777777.
+7777777.
+77777777
+75577555
+.7755777
+..777...
+
+frame windup anchor=6,4
+...777..
+..7777..
+.777777.
+7777777.
+77777577
+75555755
+.7777.77
+..7.....
+
+frame strike anchor=6,4
+.....7..
+..7777..
+.7777777
+77777775
+77777577
+7557775.
+.7755.7.
+..777...
+
+frame recover anchor=6,3
+..7777..
+..77777.
+.7777777
+77777775
+77577557
+7575577.
+.7777...
+
+frame hit anchor=6,3
+..7777..
+.7777777
+77777775
+77777777
+7557755.
+.775577.
+..777...
+
+frame faint anchor=6,4
+....7...
+..775...
+.775777.
+75577557
+77777775
+77777777
+.777777.
+..77.7..
+
+frame alert anchor=6,4
+..7777..
+.777777.
+7777777.
+77777777
+77777775
+75577557
+.775577.
+..777...
+
+part fish/eyes/blobfish/small/v0
+
+frame rest anchor=0,0
+e
+d
+
+frame approach anchor=0,0
+e
+d
+
+frame windup anchor=0,0
+e
+d
+
+frame strike anchor=0,0
+e
+d
+
+frame recover anchor=0,0
+e
+d
+
+frame hit anchor=0,0
+e
+d
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,0
+e
+d

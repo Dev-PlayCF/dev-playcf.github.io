@@ -1,0 +1,284 @@
+palette
+colour 5608 bd8677
+colour 5609 c69684
+colour 5610 c3a391
+colour 5611 d1a592
+colour 5612 c5ab9e
+colour 5613 d5ad9c
+colour 5614 d1bbaf
+colour 5615 d7b7a6
+colour 5616 dec3b1
+colour 5617 ddc9bd
+colour 5618 e5d4c2
+colour 5619 ede4d6
+ramp blindfish 5608 5609 5610 5611
+ramp blindfish-accent 5612 5613 5614 5615
+ramp blindfish-under 5616 5617 5618 5619
+
+species blindfish fish small legs=0 eyes=0 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/blindfish/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+
+pose strike contact=40,14
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+
+part fish/torso/blindfish/small/v0
+
+frame rest anchor=8,5 attach=head:12,5,tail:0,4
+......9........
+......9b.......
+.....9bbc......
+...9bbbbbbbbbbc
+aaab777aaaa8aab
+...855551112888
+....95552112258
+.....88a9998aab
+.....9a...b9...
+
+frame approach anchor=7,4 attach=head:12,5,tail:0,2
+......9........
+.....99b.......
+aaa9bbbbc......
+...b77bbbbbbbbc
+...8557aaaa8aab
+....95551112888
+.....8552112258
+.....98a9998aa.
+......a...b9...
+
+frame windup anchor=10,4 attach=head:12,5,tail:0,2
+......9........
+a.....9........
+aaa9b9bb......c
+...b7bbbc.bbbbb
+...8577bbba8aa8
+....955aaa12888
+.....555111225b
+.....8852198aa.
+.....9aa99b9...
+
+frame strike anchor=5,5 attach=head:13,4,tail:0,6
+......9..........
+......9b.........
+......bbc.bbbbccc
+.....9bbbba8aabc.
+...9bb7aaa12888a.
+...b775511122588.
+aaa855552198aaba.
+....958a99b9.....
+.....8a..........
+.....9...........
+
+frame recover anchor=8,6 attach=head:12,6,tail:0,6
+......9........
+......9b.......
+......bbc......
+.....9bbbb.....
+...9bb7aaabbbbc
+...b775511a8aab
+aaa855552112888
+....958a9912258
+.....8a...98aab
+.....9....b9...
+
+frame hit anchor=10,7 attach=head:12,5,tail:0,7
+......9b.......
+......9bc......
+.....9bbbb.....
+.....bbaaabbbb.
+....b77511a8aac
+...97555211288b
+...b555a9912258
+aaa8988...98aa8
+.....9a...b9..b
+
+frame faint anchor=8,1 attach=head:12,4,tail:0,4
+.....9a........
+.....88a99b9...
+....95552198aab
+...855551112258
+aaab777aaa12888
+...9bbbbbba8aab
+.....9bbc.bbbbc
+......9b.......
+......9........
+
+frame alert anchor=8,5 attach=head:12,4,tail:0,4
+......9.........
+......9b......cc
+.....9bbc.bbbbb.
+...9bbbbbba8aa8.
+aaab777aaa12888.
+...85555111225b.
+....95552198aa..
+.....88a99b9....
+.....9a.........
+
+part fish/head/blindfish/small/v0
+
+frame rest anchor=0,2
+bbcc...
+.abcc..
+.88aabc
+.588aa.
+.aba...
+
+frame approach anchor=0,2
+bbccc..
+.abcabc
+.88aaa.
+.588...
+.aba...
+
+frame windup anchor=0,3
+..cc...
+bbbccbc
+.a8aaa.
+.888a..
+.5ba...
+.a.....
+
+frame strike anchor=0,2
+.ccc...
+abcabcc
+88aaa..
+588....
+aba....
+
+frame recover anchor=0,2
+bbcc...
+.abc...
+.88ac..
+.588abc
+.abaaa.
+
+frame hit anchor=0,2
+.b.....
+.acc...
+.8bc...
+.58ac..
+.a88ab.
+..baaac
+
+frame faint anchor=0,2
+.aba...
+.588aa.
+.88aabc
+.abcc..
+bbcc...
+
+frame alert anchor=0,3
+..cc...
+bbbccbc
+.a8aaa.
+.888a..
+.5ba...
+.a.....
+
+part fish/tail/blindfish/small/v0
+
+frame rest anchor=4,3
+c.....
+ccc...
+..ba..
+...8aa
+..ba..
+.bc...
+cc....
+
+frame approach anchor=4,3
+c.....
+ccb...
+..ba..
+..b8aa
+ccca..
+
+frame windup anchor=4,6
+c.....
+c.....
+ccc...
+..b...
+..ba..
+..b8a.
+cbcaaa
+.c....
+
+frame strike anchor=4,1
+c..a..
+ccb8aa
+.c.a..
+.bc...
+cc....
+
+frame recover anchor=4,2
+c.....
+ccca..
+..b8aa
+..ba..
+..b...
+.bc...
+cc....
+
+frame hit anchor=4,2
+c.....
+ccca..
+..b8aa
+..ba..
+..b...
+.bc...
+cc....
+
+frame faint anchor=4,4
+cc....
+.bc...
+..b...
+..ba..
+..b8aa
+ccca..
+c.....
+
+frame alert anchor=4,2
+c.....
+ccca..
+..b8aa
+..ba..
+..b...
+.bc...
+cc....

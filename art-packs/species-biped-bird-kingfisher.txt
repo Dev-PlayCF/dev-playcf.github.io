@@ -1,0 +1,667 @@
+# Wings, tail, feet, head and eye on the species’ own scaffold.
+palette
+colour 510200 443d37
+colour 510201 305f6c
+colour 510202 5c5b56
+colour 510203 935329
+colour 510204 786a60
+colour 510205 678085
+colour 510206 b46a36
+colour 510207 a58b72
+colour 510208 d28440
+colour 510209 a09d97
+colour 510210 deac7f
+colour 510211 e1c2a1
+colour 510212 76c5d2
+colour 510213 155468
+colour 510214 2e2825
+colour 510215 2c6365
+ramp kingfisher 510200 510201 510202 510203
+ramp kingfisher-accent 510204 510205 510206 510207
+ramp kingfisher-under 510208 510209 510210 510211
+ramp kingfisher-bone 510212 510213 510214 510215
+
+species kingfisher biped-bird small legs=2 eyes=1 iris=0 tail=1 head=1 template=biped-bird
+
+scaffold biped-bird/kingfisher/small origin=24,20
+
+pose rest
+entry farWings 0 rest 0 0
+entry farLimbs 0 rest 0 0
+entry tail 0 rest 0 0
+entry torso 0 rest 0 0
+entry nearWings 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farWings 0 approach 0 0
+entry farLimbs 0 approach 0 0
+entry tail 0 approach 0 0
+entry torso 0 approach 0 -1
+entry nearWings 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farWings 0 windup 0 0
+entry farLimbs 0 windup 0 0
+entry tail 0 windup 0 0
+entry torso 0 windup -1 1
+entry nearWings 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=41,25
+entry farWings 0 strike 0 0
+entry farLimbs 0 strike 0 0
+entry tail 0 strike 0 0
+entry torso 0 strike 0 -2
+entry nearWings 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farWings 0 recover 0 0
+entry farLimbs 0 recover 0 0
+entry tail 0 recover 0 0
+entry torso 0 recover 0 0
+entry nearWings 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farWings 0 hit 0 0
+entry farLimbs 0 hit 0 0
+entry tail 0 hit 0 0
+entry torso 0 hit -1 -2
+entry nearWings 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farWings 0 faint 0 0
+entry farLimbs 0 faint 0 0
+entry tail 0 faint 0 0
+entry torso 0 faint 0 1
+entry nearWings 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farWings 0 alert 0 0
+entry farLimbs 0 alert 0 0
+entry tail 0 alert 0 0
+entry torso 0 alert 0 -1
+entry nearWings 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part biped-bird/farWings/kingfisher/small/v0
+
+frame rest anchor=0,2
+............6aa.
+..........66a885
+.......2666a8bc5
+......222668bc5.
+.....22268bcc5..
+....222688bc5...
+...222688bc5....
+...2268bc5......
+
+frame approach anchor=0,1
+.............6..
+.......26666aaaa
+.....222266a8885
+....22226668bbc5
+..22226888bccc5.
+..226688bbc5....
+.....8bc5c5.....
+
+frame windup anchor=0,2
+..........aa85
+..........a8c5
+........668bc.
+.......66a8bc.
+......2666cc5.
+.....2228bc5..
+.....22688b5..
+.....2268bc...
+....2268c5....
+...22288b.....
+....22........
+
+frame strike anchor=0,5
+......a55..
+......a8c..
+.....68bb5.
+......a8b5.
+.....66a8c5
+......66cc5
+......66bbc
+.....62688b
+.....222885
+......2268c
+......2268b
+.......226.
+.......222.
+.......22..
+
+frame recover anchor=0,0
+................
+......222.......
+...2.222266666a.
+..222222266aa8aa
+..2226688b888b85
+....8b888bccc555
+.....bcbc5555...
+.......5.5......
+
+frame hit anchor=0,4
+...........aa5
+..........6a85
+..........aabc
+.........6a8c5
+........6688c5
+......2226bcc.
+......2228bcc.
+......22288c5.
+......2268b...
+.....2266bc...
+.....2268b....
+.....226......
+
+frame faint anchor=5,4
+...6666...
+..6655a6..
+.25558886.
+225588cc85
+22558bcc85
+.22cc8855.
+
+frame alert anchor=0,1
+...........6aa5.
+.........66a88c5
+.........66a8b5.
+.......26668bc..
+......2226bcc5..
+.....22268bc5...
+.....22688bc5...
+.....226885.....
+....2268bc......
+....22..........
+
+part biped-bird/farLimbs/hind-kingfisher/small/v0
+
+frame rest anchor=2,0
+..4.
+.44.
+.4..
+aaaa
+
+frame approach anchor=3,0
+..44
+..4.
+aaaa
+
+frame windup anchor=4,1
+.....4
+....44
+....4.
+...aa.
+.aaa..
+aaaaa.
+
+frame strike anchor=4,0
+..444
+aa4..
+.aa..
+
+frame recover anchor=2,0
+..4.
+.44.
+.4..
+aaaa
+
+frame hit anchor=2,0
+..4.
+..4.
+..4.
+aaaa
+
+frame faint anchor=3,0
+..44
+..4.
+..a.
+aaaa
+
+frame alert anchor=3,0
+...4.
+..44.
+..4..
+aaaaa
+
+part biped-bird/tail/kingfisher/small/v0
+
+frame rest anchor=4,1
+...m222
+..mm222
+.mm223.
+m2222..
+m22....
+
+frame approach anchor=6,1
+...mm222
+..mmm222
+.m2m2232
+m22222..
+
+frame windup anchor=3,1
+..m222
+..m22.
+.m223.
+mm222.
+m22...
+m22...
+
+frame strike anchor=6,1
+mmmmmm2.
+m22m2222
+.2222322
+
+frame recover anchor=6,1
+...mm222
+..mmm222
+.m2m2232
+m22222..
+
+frame hit anchor=3,1
+..m222
+.mm222
+.m223.
+m222..
+m22...
+m2....
+
+frame faint anchor=6,0
+...6222
+.m62222
+mm2222.
+m222...
+
+frame alert anchor=4,1
+...m222
+..mm222
+.mm223.
+m2222..
+m22....
+
+part biped-bird/torso/kingfisher/small/v0
+
+frame rest anchor=4,3 attach=head:6,1,wing:0,4,tail:1,6,far0:2,7,near0:5,7
+.....22cc
+...m22bcc
+..mm7799b
+.m227799b
+m22777aaa
+227777997
+277447797
+.4444777.
+..44477..
+
+frame approach anchor=4,3 attach=head:7,1,wing:0,4,tail:2,6,far0:1,7,near0:5,8
+......22cc
+...m22bcc.
+..mm7799b.
+.m227799b.
+m22777aaa.
+227777997.
+277447797.
+.4444777..
+..44477...
+
+frame windup anchor=4,4 attach=head:6,2,wing:1,3,tail:1,7,far0:1,8,near0:5,8
+.......c.
+....22cc.
+..m22bcb.
+.mm77a99b
+.m2277aaa
+.m2777997
+m27777997
+22744777.
+27444777.
+.4444477.
+
+frame strike anchor=4,2 attach=head:8,3,wing:1,1,tail:2,5,far0:1,6,near0:3,7
+....mm2....
+.m22mm222c.
+22222777bcc
+277777799b.
+447477a99b.
+.444779a9..
+.44477a77..
+...77797...
+....7......
+
+frame recover anchor=4,3 attach=head:7,2,wing:0,3,tail:2,6,far0:1,7,near0:5,8
+......22..
+....m22bcc
+.mmmm779cc
+m2227799b.
+222777aab.
+27777799a.
+.47447797.
+.44447797.
+.4447777..
+
+frame hit anchor=4,4 attach=head:5,2,wing:0,4,tail:1,7,far0:1,9,near0:5,9
+.....cc..
+...22bcc.
+..m22b9b.
+..m7799b.
+.m27799a9
+.m2777a97
+m22777797
+22744777.
+27744477.
+..44447..
+
+frame faint anchor=8,2 attach=head:12,4,wing:6,4,tail:0,5,far0:3,6,near0:7,6
+.......m..m....
+.....22m2m222..
+....22222277bcc
+.....77777799cc
+.....47477999b.
+....44447799bb.
+.....44777979..
+.......77797...
+.........7.....
+
+frame alert anchor=4,4 attach=head:6,2,wing:0,3,tail:1,7,far0:2,9,near0:5,9
+.......c.
+....22cc.
+..m22bcb.
+.mm77a99b
+.m2277aa9
+.m2777997
+m27777997
+22744777.
+27444777.
+.4444477.
+
+part biped-bird/nearWings/kingfisher/small/v0
+
+frame rest anchor=12,6
+5666.........
+a85566.......
+.cc855662....
+.5bc8556622..
+..aab85566222
+...5c85532222
+....a855322m2
+.....553222m.
+......5322m..
+........22...
+
+frame approach anchor=11,8
+5666........
+a855........
+.cc866......
+.5bc55662...
+..aa855662..
+..5c855662..
+...a85532222
+....85532222
+....553222m2
+.....5322mm.
+.......22m..
+
+frame windup anchor=11,8
+.5..........
+a8666.......
+.c556.......
+.5c856......
+.acc8566....
+..ab8566....
+..5c855622..
+..aa855662..
+...555322222
+....53222m2.
+....53222m2.
+.....22mm...
+
+frame strike anchor=5,12
+..a5...
+..866..
+.5c56..
+.bc85..
+.ac56..
+5a885..
+ac8566.
+a85566.
+555566.
+535362.
+3332222
+222222.
+2222m22
+..mm22.
+
+frame recover anchor=12,6
+5666.........
+a85566.......
+.cc8556......
+.5bc85662....
+..aab856622..
+...5c85566222
+....a85532222
+.....555322m2
+......53222m.
+......5322m..
+........22...
+
+frame hit anchor=11,8
+.5..........
+aa666.......
+.c5566......
+.5c8556.....
+..bc85662...
+..aab856622.
+..5c8555662.
+...a85532222
+....55532222
+.....53222m2
+......322mm.
+......22....
+
+frame faint anchor=10,2
+....66222222
+..566a665222
+.5a8cc886622
+aa8bcc855632
+58bc8553222.
+.855332222..
+...22222....
+
+frame alert anchor=12,3
+5666.........
+a85566662....
+.cc85556622..
+.5bc855566222
+..aab85532222
+...5c855322m2
+....a853222m.
+.....55322m..
+........22...
+
+part biped-bird/nearLimbs/hind-kingfisher/small/v0
+
+frame rest anchor=0,0
+4....
+4....
+4....
+aa...
+.aaaa
+
+frame approach anchor=0,0
+4...
+4...
+aaa.
+..aa
+
+frame windup anchor=0,1
+4....
+44...
+.4...
+.aaaa
+
+frame strike anchor=3,0
+...44
+...4.
+aaaa.
+
+frame recover anchor=0,1
+4....
+44...
+.4...
+.aaa.
+...aa
+
+frame hit anchor=0,0
+4....
+44...
+.aaaa
+
+frame faint anchor=3,0
+...44
+...4.
+aaaa.
+
+frame alert anchor=0,0
+4....
+44...
+.4...
+.aaa.
+...aa
+
+part biped-bird/head/kingfisher/small/v0
+
+frame rest anchor=3,5 attach=eye0:6,3
+...6lll.........
+..6lllll........
+.2mm22998.......
+.mm2244111111125
+mmm7799ccc11....
+.m77ccbcc.......
+..22ccc.........
+...77a..........
+
+frame approach anchor=3,5 attach=eye0:5,4
+...6ll.........
+..6llll........
+.2mm2lll.......
+.mm222998......
+mm77944111.....
+m77cc9ccc111125
+.22ccbcc..1....
+..77ac.........
+
+frame windup anchor=3,6 attach=eye0:5,3
+..6llll........
+.6llll98...1125
+2mm229111111...
+mm22449ccc11...
+mmm779bcc......
+mm77ccc........
+..22cc.........
+...77a.........
+
+frame strike anchor=1,3 attach=eye0:5,4
+.....6.......
+.m2mlll......
+mmmm2lll.....
+mm7222ll.....
+27774499.....
+.2cc9918.....
+77ccbcc1.....
+..9c.ccc11...
+........1111.
+...........11
+............5
+
+frame recover anchor=3,6 attach=eye0:6,4
+....6..........
+..6llll........
+.2mm2lll.......
+mmm222998......
+mmm774411......
+.77cc9cc11111..
+.22ccbccc11.125
+..77cc.........
+....a..........
+
+frame hit anchor=4,7 attach=eye0:5,4
+.............55
+....l.....1112.
+..lllll8.11....
+..lll9911111...
+.6m2241ccc.....
+2mm2299cc......
+.mm77cbc.......
+.mm77ccc.......
+..m22ca........
+...277.........
+
+frame faint anchor=3,2 attach=eye0:6,3
+..66lll........
+.22lllll.......
+.mm22229.......
+.m7799411111...
+mm77bccb1111111
+.22ccc.........
+....79.........
+
+frame alert anchor=4,8 attach=eye0:6,4
+..............5
+....l......1125
+..lllll8..11...
+..lll9911111...
+.6m22441cc.....
+.2m2299cc......
+.mm77cbc.......
+mmm77ccc.......
+..m22ca........
+....77.........
+
+part biped-bird/eyes/kingfisher/small/v0
+
+frame rest anchor=0,0
+d
+
+frame approach anchor=0,0
+d
+
+frame windup anchor=0,0
+d
+
+frame strike anchor=0,0
+d
+
+frame recover anchor=0,0
+d
+
+frame hit anchor=0,0
+d
+
+frame faint anchor=0,0
+d
+
+frame alert anchor=0,0
+d

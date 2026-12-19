@@ -1,0 +1,660 @@
+palette
+colour 59016 6d3526
+colour 59017 8e5239
+colour 59018 ac6c49
+colour 59019 cc895b
+colour 59020 4f5828
+colour 59021 6e7836
+colour 59022 899442
+colour 59023 a7b350
+colour 59024 855f46
+colour 59025 a57c5e
+colour 59026 c19573
+colour 59027 e0b18a
+ramp leafcutterant 59016 59017 59018 59019
+ramp leafcutterant-accent 59020 59021 59022 59023
+ramp leafcutterant-under 59024 59025 59026 59027
+
+species leafcutterant insect small legs=6 eyes=1 iris=0 tail=0
+
+scaffold insect/leafcutterant/small origin=24,16
+
+pose rest
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry torso 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry farLimbs 2 approach 0 0
+entry torso 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 2 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry torso 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=38,24
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry torso 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry torso 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry farLimbs 2 hit 0 0
+entry torso 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 2 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry torso 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry farLimbs 2 alert 0 0
+entry torso 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 2 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part insect/farLimbs/fore-leafcutterant/small/v0
+frame rest anchor=0,0
+22...
+.222.
+...2.
+...22
+....2
+
+frame approach anchor=0,0
+2..
+22.
+.2.
+.22
+..2
+..2
+
+frame windup anchor=0,0
+222..
+..22.
+...22
+....2
+
+frame strike anchor=0,0
+22......
+.22.....
+..22....
+...222..
+.....22.
+......22
+
+frame recover anchor=0,0
+22....
+.222..
+...22.
+....22
+.....2
+
+frame hit anchor=0,0
+22.
+.2.
+.22
+..2
+..2
+
+frame faint anchor=0,4
+......2
+.....22
+....22.
+..222..
+222....
+
+frame alert anchor=0,0
+2222..
+...22.
+....22
+.....2
+
+part insect/farLimbs/hind-leafcutterant/small/v0
+frame rest anchor=6,0
+....222
+..222..
+222....
+2......
+
+frame approach anchor=4,0
+...22
+...2.
+2.22.
+222..
+
+frame windup anchor=5,0
+....22
+...22.
+..22..
+222...
+2.....
+
+frame strike anchor=8,0
+.....2222
+...222...
+2222.....
+2........
+
+frame recover anchor=7,0
+....2222
+..222...
+222.....
+2.......
+
+frame hit anchor=5,0
+...222
+2222..
+
+frame faint anchor=5,3
+2.....
+222...
+..222.
+....22
+
+frame alert anchor=7,0
+....2222
+..222...
+222.....
+2.......
+
+part insect/farLimbs/mid-leafcutterant/small/v0
+frame rest anchor=3,0
+.222
+22..
+2...
+2...
+
+frame approach anchor=4,0
+...22
+.222.
+22...
+2....
+
+frame windup anchor=4,0
+...22
+.222.
+.2...
+22...
+2....
+
+frame strike anchor=2,0
+.22
+.2.
+22.
+2..
+2..
+
+frame recover anchor=3,0
+.222
+22..
+2...
+2...
+
+frame hit anchor=5,0
+...222
+.222..
+.2....
+22....
+2.....
+
+frame faint anchor=4,3
+2....
+22...
+.22..
+..222
+
+frame alert anchor=4,0
+..222
+.22..
+22...
+2....
+
+part insect/torso/leafcutterant/small/v0
+frame rest anchor=9,0 attach=far0:12,7,far1:7,8,far2:10,8,near0:12,8,near1:8,8,near2:10,8,head:12,7
+..............
+..............
+..............
+..............
+..............
+..4333....43..
+.433333..3432.
+32222332333222
+222221..22222.
+.1111....11...
+
+frame approach anchor=8,0 attach=far0:12,6,far1:7,7,far2:10,7,near0:12,7,near1:8,7,near2:10,7,head:13,5
+..............
+..............
+..............
+..............
+..4333....43..
+.433333..34322
+32222332333222
+222221..22222.
+.1111....11...
+
+frame windup anchor=10,0 attach=far0:12,6,far1:7,7,far2:10,7,near0:12,7,near1:8,7,near2:10,7,head:11,4
+..............
+..............
+..............
+..............
+..........42..
+..43333..34222
+.433333233322.
+322223..22222.
+222221...11...
+.1111.........
+
+frame strike anchor=7,0 attach=far0:12,5,far1:7,6,far2:10,6,near0:12,6,near1:8,6,near2:10,6,head:13,6
+..............
+..............
+..............
+..4333....43..
+.433333..3432.
+32222332333232
+222221..222222
+.1111....11...
+
+frame recover anchor=9,0 attach=far0:12,7,far1:7,8,far2:10,8,near0:12,8,near1:8,8,near2:10,8,head:12,7
+..............
+..............
+..............
+..............
+..............
+..4333....43..
+.433333..3432.
+32222332333222
+222221..22222.
+.1111....11...
+
+frame hit anchor=10,0 attach=far0:12,6,far1:7,6,far2:10,6,near0:12,7,near1:8,6,near2:10,6,head:11,4
+..............
+..4...........
+.43333........
+3223333...43..
+2222233..342..
+.11221.233322.
+...11...222222
+.........11.2.
+
+frame faint anchor=9,0 attach=far0:12,3,far1:7,2,far2:10,2,near0:12,2,near1:8,2,near2:10,2,head:12,3
+..............
+.1111....11...
+222221..22222.
+32222332333222
+.433333..3432.
+..4333....43..
+
+frame alert anchor=9,0 attach=far0:12,7,far1:7,8,far2:10,8,near0:12,8,near1:8,8,near2:10,8,head:12,5
+..............
+..............
+..............
+..............
+..............
+..4333....432.
+.433333..3432.
+32222332333222
+222221..22222.
+.1111....11...
+
+part insect/nearLimbs/fore-leafcutterant/small/v0
+frame rest anchor=0,0
+33..
+.33.
+..3.
+..33
+...3
+
+frame approach anchor=0,0
+33....
+.333..
+...333
+.....3
+
+frame windup anchor=0,0
+33.
+.33
+..3
+..3
+
+frame strike anchor=0,0
+33.....
+.333...
+...3333
+
+frame recover anchor=0,0
+333..
+..33.
+...3.
+...33
+....3
+
+frame hit anchor=0,0
+3.
+3.
+33
+.3
+.3
+
+frame faint anchor=0,4
+..3
+.33
+.3.
+.3.
+33.
+
+frame alert anchor=0,0
+333..
+..33.
+...33
+
+part insect/nearLimbs/hind-leafcutterant/small/v0
+frame rest anchor=5,0
+...333
+.333..
+.3....
+33....
+3.....
+
+frame approach anchor=7,0
+.....333
+..3333..
+.33.....
+33......
+3.......
+
+frame windup anchor=4,0
+...33
+..33.
+.33..
+.3...
+33...
+3....
+
+frame strike anchor=7,0
+....3333
+..333...
+.33.....
+33......
+3.......
+
+frame recover anchor=6,0
+....333
+..333..
+.33....
+33.....
+3......
+
+frame hit anchor=4,0
+..333
+.33..
+33...
+3....
+
+frame faint anchor=4,4
+3....
+33...
+.3...
+.33..
+..333
+
+frame alert anchor=6,0
+....333
+..333..
+.33....
+33.....
+3......
+
+part insect/nearLimbs/mid-leafcutterant/small/v0
+frame rest anchor=1,0
+33
+3.
+3.
+3.
+3.
+
+frame approach anchor=0,0
+3
+3
+3
+3
+
+frame windup anchor=2,0
+.33
+.3.
+33.
+3..
+3..
+
+frame strike anchor=0,0
+3
+3
+3
+3
+3
+
+frame recover anchor=1,0
+33
+3.
+3.
+3.
+3.
+
+frame hit anchor=3,0
+.333
+.3..
+33..
+3...
+3...
+
+frame faint anchor=2,4
+3..
+3..
+33.
+.3.
+.33
+
+frame alert anchor=2,0
+.33
+.3.
+33.
+3..
+3..
+
+part insect/head/leafcutterant/small/v0
+frame rest anchor=0,9 attach=eye0:2,8
+....8.
+...887
+..8877
+.88776
+.87722
+.772..
+.762..
+.523..
+43232.
+33222.
+.22213
+
+frame approach anchor=0,9 attach=eye0:2,8
+....8.
+...887
+..8877
+.88776
+.87722
+.772..
+.762..
+.523..
+43232.
+33222.
+.22213
+
+frame windup anchor=0,10 attach=eye0:2,8
+....8.
+...887
+..8877
+..8776
+.87722
+.872..
+.762..
+.723..
+.5232.
+43222.
+332213
+.2....
+
+frame strike anchor=0,9 attach=eye0:2,8
+....8..
+...887.
+..8877.
+.88776.
+.87722.
+.772...
+.762...
+.523...
+23232..
+33222..
+.23333.
+.....33
+
+frame recover anchor=0,9 attach=eye0:2,8
+....8.
+...887
+..8877
+.88776
+.87722
+.772..
+.762..
+.523..
+43232.
+33222.
+.22213
+
+frame hit anchor=0,8 attach=eye0:2,8
+....8.
+...88.
+..8877
+.88777
+.87726
+.772.2
+.762..
+4523..
+33232.
+.3222.
+.2221.
+....33
+
+frame faint anchor=0,8 attach=eye0:2,9
+.....8.
+....887
+...8877
+..88776
+..8776.
+..776..
+..76...
+.25213.
+33222..
+43232..
+.323...
+...2...
+...2...
+...222.
+
+frame alert anchor=0,9 attach=eye0:2,8
+....8.
+...887
+..8877
+.88776
+.87722
+.772..
+.762..
+.523..
+43232.
+33222.
+.22213
+
+part insect/eyes/leafcutterant/small/v0
+frame rest anchor=0,1
+e
+d
+
+frame approach anchor=0,1
+e
+d
+
+frame windup anchor=0,1
+e
+d
+
+frame strike anchor=0,1
+e
+d
+
+frame recover anchor=0,1
+e
+d
+
+frame hit anchor=0,1
+e
+d
+
+frame faint anchor=0,0
+d
+
+frame alert anchor=0,1
+e
+d

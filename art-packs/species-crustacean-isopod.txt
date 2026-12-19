@@ -1,0 +1,160 @@
+palette
+colour 9300 5e5551
+colour 9301 7a6f66
+colour 9302 938679
+colour 9303 afa08e
+colour 9304 4c4c52
+colour 9305 67666d
+colour 9306 7f7c85
+colour 9307 9a95a0
+colour 9308 877961
+colour 9309 a19379
+colour 9310 b8aa8e
+colour 9311 d2c3a5
+colour 9312 fff0bf
+ramp isopod 9300 9301 9302 9303
+ramp isopod-accent 9304 9305 9306 9307
+ramp isopod-under 9308 9309 9310 9311
+
+species isopod crustacean small legs=0 eyes=1 iris=0 tail=0 head=0 eyeHighlight=9312
+
+scaffold crustacean/isopod/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry eyes 0 open0 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry eyes 0 open0 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry eyes 0 open0 0 0
+
+pose strike contact=39,16
+entry torso 0 strike 0 0
+entry eyes 0 open0 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry eyes 0 open0 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry eyes 0 open0 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry eyes 0 closed0 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry eyes 0 open0 0 0
+
+part crustacean/torso/isopod/small/v0
+
+frame rest anchor=8,0 attach=eye0:14,4
+.................
+.................
+................7
+.....344344333.77
+...3243243233cc7.
+..21321321321bbaa
+b1121121121abb..a
+333aa.aa.aa.aa...
+...a..a..a..a....
+
+frame approach anchor=8,0 attach=eye0:14,4
+..................
+.................7
+................77
+........344333.77.
+.....34443233cc7..
+...3243221321bbaa.
+..213213121abb..a.
+b11211211aa..a....
+33aaa..aaa...a....
+..a....a..........
+
+frame windup anchor=8,0 attach=eye0:12,5
+...............
+...............
+....3443443....
+....43243233...
+...32132132cc..
+...1121121abb7.
+..221aa..abbbaa
+b111a....aaa..a
+333.a.........a
+3..............
+
+frame strike anchor=8,0 attach=eye0:16,2
+....................77
+..............33..777.
+......344344333cc77...
+......432432331bbaa...
+...3232132132abb..a...
+..2133121121aa.a......
+b112111.aaaa...a......
+333aa...aa............
+..aa..................
+
+frame recover anchor=9,0 attach=eye0:15,5
+..................
+..................
+..................
+.....3444344333...
+....2432243233cc77
+...33213321321bb7.
+..2111211121abbbaa
+.1122.aa...a.aa..a
+b333aaa....aaa....
+33................
+
+frame hit anchor=9,0 attach=eye0:14,4
+.................
+.....34433.....7.
+..222432444333.7.
+b111321322233cc7.
+33b2112111321bba.
+.333a.aa.21abbbaa
+....aaa...aaaa..a
+..........aa.....
+
+frame faint anchor=8,0 attach=eye0:14,10
+..................
+..................
+..................
+..................
+...a..............
+333aa.a..a..a.....
+b1122.aa.aa.a.....
+..211121121abb....
+...332132132bbcba.
+....2432432bbcccb.
+.....344344bccccc.
+...........bbcccb7
+............bbcb..
+
+frame alert anchor=8,3 attach=eye0:14,5
+................7
+................7
+...............77
+...............7.
+............3377.
+.........4433ccaa
+.....34433231bb.a
+...324324132bb...
+..213213221aaa...
+b112112111a..a...
+333aa..aaa.......
+..aa...aa........
+
+part crustacean/eyes/isopod/small/v0
+
+frame open0 anchor=1,0
+ed
+
+frame closed0 anchor=1,0
+dd

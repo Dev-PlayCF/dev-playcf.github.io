@@ -1,0 +1,681 @@
+# Folded wing, tail, feet, head and eye on the species’ own scaffold.
+palette
+colour 94860 55453b
+colour 94861 6b5d52
+colour 94862 77695c
+colour 94863 827163
+colour 94864 8e7763
+colour 94865 908072
+colour 94866 9a8878
+colour 94867 a28e7c
+colour 94868 a59587
+colour 94869 b29e8d
+colour 94870 bfac9c
+colour 94871 d3bfad
+ramp dove 94860 94861 94862 94863
+ramp dove-accent 94864 94865 94866 94867
+ramp dove-under 94868 94869 94870 94871
+colour 94877 241921
+ramp dove-bone 94877 94877 94877 94877
+
+species dove biped-bird small legs=2 eyes=1 iris=0 tail=1 head=1 template=biped-bird
+
+scaffold biped-bird/dove/small origin=24,16
+
+pose rest
+entry farLimbs 0 rest 0 0
+entry tail 0 rest 0 0
+entry torso 0 rest 2 0
+entry nearWings 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 0 approach 0 0
+entry tail 0 approach 0 0
+entry torso 0 approach 3 0
+entry nearWings 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 0 windup 0 0
+entry tail 0 windup 0 0
+entry torso 0 windup 0 -1
+entry nearWings 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=44,8
+entry farLimbs 0 strike 0 0
+entry tail 0 strike 0 0
+entry torso 0 strike 4 -1
+entry nearWings 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 0 recover 0 0
+entry tail 0 recover 0 0
+entry torso 0 recover 2 1
+entry nearWings 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 0 hit 0 0
+entry tail 0 hit 0 0
+entry torso 0 hit 1 0
+entry nearWings 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 0 faint 0 0
+entry tail 0 faint 0 0
+entry torso 0 faint 3 5
+entry nearWings 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 0 alert 0 0
+entry tail 0 alert 0 0
+entry torso 0 alert 2 1
+entry nearWings 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part biped-bird/farLimbs/hind-dove/small/v0
+
+frame rest anchor=2,1
+..2.
+..2.
+..2.
+.2..
+.2..
+.2..
+.1..
+1122
+
+frame approach anchor=5,1
+.....2
+.....2
+....2.
+....2.
+....2.
+...22.
+...2..
+.122..
+1122..
+
+frame windup anchor=1,1
+.2..
+.2..
+.2..
+.2..
+.2..
+.2..
+.1..
+1122
+
+frame strike anchor=5,1
+......2
+.....2.
+.....2.
+....2..
+....2..
+...22..
+...2...
+..22...
+1122...
+
+frame recover anchor=1,2
+..2.
+..2.
+.2..
+.2..
+.2..
+.2..
+.1..
+1122
+
+frame hit anchor=3,1
+....2
+...2.
+..2..
+.2...
+.2...
+.1...
+1122.
+
+frame faint anchor=6,2
+.......2.
+......222
+.2....22.
+21222222.
+.212222..
+
+frame alert anchor=3,1
+...2
+...2
+..2.
+..2.
+..2.
+.11.
+1122
+
+part biped-bird/tail/dove/small/v0
+
+frame rest anchor=13,2
+.............3344
+.........33344555
+......2334444455.
+...233444444333..
+.56655443333.....
+998877655........
+bb987............
+
+frame approach anchor=14,2
+..............33..
+..........33344544
+....23323344444555
+..566554444443335.
+9988776443333.....
+bb987..55.........
+
+frame windup anchor=11,2
+............344
+...........3555
+.........34455.
+.......3344433.
+.....2334443...
+.....444433....
+..2334433......
+..655455.......
+568877.........
+99987..........
+bb.............
+
+frame strike anchor=13,1
+....2..23.33..33..
+996653344344344344
+bb8875444444444555
+..98776533333335..
+........5.........
+
+frame recover anchor=14,2
+..............33..
+..........33344544
+....23.23344444555
+..566534444443335.
+9988875443333.....
+bb987.655.........
+
+frame hit anchor=12,3
+...............4
+............3345
+..........344555
+.........3444455
+......233444333.
+.....3444443....
+...23544333.....
+.56655655.......
+998877..........
+.bb987..........
+
+frame faint anchor=14,4
+.95622............
+b996653433.3......
+.b987554434333.3..
+...87764344444434.
+.......55334344554
+...........3.335.5
+
+frame alert anchor=13,2
+.............3344
+.........33344555
+......2334444455.
+...233444444333..
+.56655443333.....
+998877655........
+bb987............
+
+part biped-bird/torso/dove/small/v0
+
+frame rest anchor=10,7 attach=head:17,2,wing:8,7,tail:4,10,far0:8,12,near0:13,11
+................6889.
+..............6889abb
+............67799abbb
+.........6778799abbbc
+.......56778899aabbcc
+.....4667788899aabbcc
+....456677888899abbbc
+...345566778899aabbc.
+..3344556667889aabbb.
+.22334455667789aabb..
+223333444556789aab...
+.22334445567789aa....
+...344455677899......
+......4556668........
+........345..........
+
+frame approach anchor=11,7 attach=head:18,3,wing:8,6,tail:4,8,far0:7,11,near0:13,10
+.................6....
+...............688889.
+..........67.677999abb
+........5677787999abbb
+....456667788899aabbbc
+...345667788899aabbbcc
+..33445667788899abbcc.
+.22334556668899aabbbc.
+223333455667889aabbc..
+.22333444557789aabbb..
+..3444455666789aabb...
+.....455677789aa......
+.....455666899........
+.......345.8..........
+
+frame windup anchor=10,8 attach=head:16,3,wing:8,9,tail:4,12,far0:8,14,near0:13,12
+.................89..
+...............68abb.
+.............6889bbb.
+...........67899abbc.
+...........8799abbcc.
+........677799aabbcc.
+......5677889aaabbbbc
+.....66677888899abbc.
+.....5667788899aabbb.
+....45566778889aabb..
+...344556667789aab...
+..3344455667789aab...
+.22333444556789aa....
+2233334455667899.....
+..223344556768.......
+....34.45566.........
+.........345.........
+
+frame strike anchor=11,5 attach=head:20,2,wing:8,3,tail:3,3,far0:6,8,near0:12,9
+.....4.4.5667.6.66.6...
+....345667777787878989.
+2223445567788898999aab.
+2233345566788899aabbbbb
+2233344566788899aabbbb.
+..33444556678999abbbcc.
+..3444445677889aabbcc..
+....4555556789aabbbbc..
+....4556777789aabbc....
+......5667889aaabbb....
+......4566899aab.......
+
+frame recover anchor=11,7 attach=head:19,3,wing:8,6,tail:4,8,far0:7,12,near0:13,11
+.................67...
+...............678989.
+..........67.678999abb
+........567778899aabbb
+....456677888899aabbbc
+...345667788899aabbbb.
+..33455667788899abbcc.
+.22334556667899aabbbc.
+223334455667889aabbc..
+.22333444556789aabbb..
+..3444445566789aabb...
+.....455677789aa......
+.....455666899........
+.......345.8..........
+
+frame hit anchor=9,8 attach=head:14,2,wing:7,10,tail:3,13,far0:7,14,near0:12,12
+.............688bb.
+............889abb.
+...........699abbc.
+.........6789abbccc
+.........778aaabbcc
+.......678899aabbbc
+.....567788999abbc.
+.....67788889aabbbb
+...46677778899aabb.
+...45566767889aab..
+..345556667789aab..
+..344555666789aaa..
+.33344444567789....
+.2333344557789.....
+2223344556668......
+.2.34445565........
+.........3.........
+
+frame faint anchor=11,6 attach=head:19,5,wing:8,3,tail:4,3,far0:5,7,near0:9,9
+..23.3454.5............
+.2223455666667.........
+2233344567777776.6.....
+..3334556678888778868..
+.333444567788899999988.
+...444456668889aaa9aab.
+....44545678889aaabbbbb
+...45555567889a9abbbbb.
+.....567767899aabbbcc..
+....346677889aabbbbcc..
+......568989aaabbccc...
+........8.9.aabbbb.....
+
+frame alert anchor=10,8 attach=head:16,2,wing:8,8,tail:4,11,far0:8,13,near0:13,12
+...............6889..
+.............6789abb.
+.............799abbb.
+...........6799abbbc.
+........6778899aabbcc
+.......56778899aabbcc
+.....46677888899abbbc
+....45667788899aabbc.
+....45566778889aabbb.
+...344556667889aabb..
+..3334455667789aab...
+.22333444556789aa....
+223334445567799......
+.223444556778........
+...3...4556668.......
+.........345.........
+
+part biped-bird/nearWings/dove/small/v0
+
+frame rest anchor=12,5
+.............7888..
+...........7789998.
+.........6788776888
+.......667887678887
+......4566755677977
+....334566445676667
+..2333443344556656.
+.1223332233344455..
+1222221122333444...
+11111112222333.....
+
+frame approach anchor=12,5
+..............78....
+............778988..
+........66678877998.
+......45668887676888
+..23334566755677887.
+.122334433445677977.
+1222333223445566667.
+111122112233444656..
+....1112223334455...
+.........2333..4....
+
+frame windup anchor=12,6
+...............8...
+............78898..
+..........77899888.
+........6788776887.
+........67887678977
+.......666755677667
+......456644567656.
+....3345634455665..
+..23334433334445...
+..22333222333444...
+.1222211222333.....
+121111122..........
+.1.................
+
+frame strike anchor=12,4
+.............7.78...
+.......466777878988.
+...23334566887776998
+11223334566755678888
+12223334334445677887
+.1112212234456769777
+....111122334566667.
+.......22233344556..
+..........33344.....
+
+frame recover anchor=12,5
+..............78....
+..........6.778988..
+........66778877998.
+....3345667887676888
+..23334566455677887.
+1122334433445676977.
+1222223223345566667.
+.11111112233444656..
+......22223344455...
+..........333.......
+
+frame hit anchor=10,7
+...........88....
+.........789988..
+.........8996887.
+........78778887.
+......67876779777
+......7885667666.
+....66667456665..
+....45664455455..
+....45634434444..
+..33444233334....
+.233332223333....
+.223211222.......
+12222112.........
+12111............
+11...............
+
+frame faint anchor=11,4
+.1.2.3.466.6.......
+12223334567777778..
+122233456668887998.
+.11223343645577799.
+...1111234445678688
+....122233456677888
+......2233345669787
+........2334466667.
+.........3344556.7.
+
+frame alert anchor=12,5
+............7888...
+...........77899988
+.........6788776887
+.......667887678887
+......4566755677977
+......456644567666.
+....33443344556656.
+..233332233344455..
+.122331122333444...
+12222212222333.....
+1111111............
+
+part biped-bird/nearLimbs/hind-dove/small/v0
+
+frame rest anchor=0,1
+4.....
+4.....
+4.....
+.4....
+.4....
+.4....
+.4....
+.22...
+.23333
+
+frame approach anchor=0,0
+4.......
+4.......
+.4......
+.4......
+.4......
+.44.....
+..4.....
+..222333
+
+frame windup anchor=2,1
+..4..
+..4..
+..4..
+...4.
+...4.
+...4.
+...4.
+..2..
+.24..
+22333
+
+frame strike anchor=5,1
+.....4
+.....4
+....4.
+....4.
+....4.
+....4.
+...44.
+...4..
+.244..
+22333.
+
+frame recover anchor=0,1
+4......
+4......
+4......
+44.....
+.4.....
+.4.....
+.442...
+..23333
+
+frame hit anchor=0,1
+4.....
+4.....
+.4....
+.4....
+.22333
+
+frame faint anchor=7,1
+.........4
+.......444
+.4...444..
+423344....
+.42.......
+
+frame alert anchor=0,2
+4....
+4....
+4....
+4....
+4....
+4....
+4....
+22...
+23333
+
+part biped-bird/head/dove/small/v0
+
+frame rest anchor=3,6 attach=eye0:5,2
+...79bb..
+..6899bc.
+..567a9b.
+..6689bb6
+..688abc1
+.5689ac..
+.6789bc..
+677aabb..
+
+frame approach anchor=3,6 attach=eye0:6,2
+....79bb.
+...6899b.
+...567abc
+...66899b
+.5688abb6
+.6789acc1
+67789bc..
+..7aabb..
+
+frame windup anchor=4,5 attach=eye0:5,2
+...79bb..
+..6899bc.
+..567a9b.
+..6689bb6
+..688abc1
+.6689ac..
+.6789bc..
+6779abb..
+
+frame strike anchor=3,6 attach=eye0:6,2
+...679bb.
+...6899b.
+...567a9c
+..66689bb
+.5688abc6
+.6789acc1
+67889bc..
+...aabb..
+
+frame recover anchor=3,6 attach=eye0:6,2
+....79b...
+...6899b..
+...567abc.
+...66899b.
+.6688abbb6
+.6689abc1.
+67789bc...
+..7aabc...
+
+frame hit anchor=3,6 attach=eye0:4,2
+..79bb..
+.6899bc.
+.567a9b.
+.6689bb6
+.688abc1
+.689ac..
+5789bc..
+679abb..
+6.......
+
+frame faint anchor=4,3 attach=eye0:7,2
+.....587....
+..666669b...
+666688792b..
+.7788899b2..
+.9999abbb222
+..abbcbb6...
+...bc..1....
+
+frame alert anchor=2,7 attach=eye0:3,3
+...b...
+79bbc..
+899a9b6
+5679bb6
+6689bc1
+6888ac.
+.689bc.
+6789bb.
+679a...
+6......
+
+part biped-bird/eyes/dove/small/v0
+
+frame rest anchor=0,0
+ed
+
+frame approach anchor=0,0
+ed
+
+frame windup anchor=0,0
+ed
+
+frame strike anchor=0,0
+ed
+
+frame recover anchor=0,0
+ed
+
+frame hit anchor=0,0
+d
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,0
+ed

@@ -1,0 +1,374 @@
+palette
+colour 24100 32231f
+colour 24101 453f3a
+colour 24102 834512
+colour 24103 c04303
+colour 24104 bf570d
+colour 24105 de5a01
+colour 24106 c46d1a
+colour 24107 f27205
+colour 24108 ab9878
+colour 24109 f78a10
+colour 24110 c1b7a4
+colour 24111 e5e5d7
+ramp clownfish 24100 24101 24102 24103
+ramp clownfish-accent 24104 24105 24106 24107
+ramp clownfish-under 24108 24109 24110 24111
+
+species clownfish fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/clownfish/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=40,12
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/clownfish/small/v0
+
+frame rest anchor=8,6 attach=head:12,5,tail:0,5
+.........3663...
+...3663..36883..
+..3688832cc28833
+.38888832cc2888.
+3c388883cc3288c.
+8c388883cc3288c.
+3c368883cc2388c.
+..366883cc2368c.
+...33332cc2338..
+........366336..
+........3663....
+
+frame approach anchor=7,5 attach=head:12,5,tail:0,3
+..3366...3663..
+.386883..36883.
+3c3888832cc2883
+8c3888832cc2888
+3c388883cc3288c
+..368883cc3288c
+...66883cc2388c
+...33383cc2368.
+......32cc2338.
+........366336.
+........3663...
+
+frame windup anchor=10,5 attach=head:12,5,tail:0,2
+..336.....663...
+3386863..3688333
+8c38888..3c2888.
+3c3888832cc288c.
+.c3888832c3288c.
+..368883cc3288c.
+...66883cc2388c.
+...33883cc2368..
+.....333cc2338..
+.......2cc6336..
+........3663....
+........36......
+
+frame strike anchor=5,7 attach=head:13,5,tail:0,8
+..........663...
+.........36883..
+......3..3c28833
+...366832cc2888c
+...688832c3288cc
+..388883cc3288c2
+.3888883cc2388c2
+3c388883cc2368c.
+8c368883cc23388.
+3c366832cc63366.
+..3333..3663....
+........36......
+
+frame recover anchor=8,7 attach=head:12,6,tail:0,7
+.........3......
+......3..3663...
+...366832c6883..
+...688832cc28833
+..388883ccc2888c
+.3888883cc3288c.
+3c388883cc3288c.
+8c368883cc2388c.
+3c366832cc2368c.
+..3333..3623388.
+........366336..
+..........63....
+
+frame hit anchor=10,9 attach=head:12,6,tail:0,9
+.........3......
+.........3663...
+.....6332c6883..
+....68832cc288..
+...38883ccc28833
+...68883cc32888c
+..388883cc3288c.
+.3888883cc2388c.
+3c388882cc2368c.
+8c36633.362338c.
+3c363...3663368.
+..33......63....
+
+frame faint anchor=8,2 attach=head:12,7,tail:0,5
+........36......
+........3663....
+...33332cc633663
+..366883cc23388.
+3c368883cc2368c.
+8c388883cc2388c.
+3c388883cc3288c.
+.38888832c3288c.
+..3688832cc288..
+...3663..3c288..
+.........36883..
+..........663...
+
+frame alert anchor=8,7 attach=head:12,5,tail:0,6
+..........663...
+.........3688333
+...3663..3c2888.
+..3688832cc288c.
+.38888832c3288c.
+3c388883cc3288c.
+8c388883cc2388c.
+3c368883cc2368..
+..366883cc2338..
+...33332cc6336..
+........3663....
+........36......
+
+part fish/head/clownfish/small/v0
+
+frame rest anchor=1,4 attach=eye0:5,4
+..3.....
+..833...
+..88c28.
+..8cc288
+..8c2888
+.88c2866
+.68cc268
+3388c28.
+33663...
+3.......
+
+frame approach anchor=2,4 attach=eye0:6,3
+...3.....
+...83328.
+...88c288
+...8cc888
+...8c2866
+..88c2268
+.368cc28.
+.3388c...
+.33663...
+63.......
+
+frame windup anchor=2,4 attach=eye0:6,3
+...333.8.
+...88c288
+...8cc288
+...8c2866
+...8c2868
+..88cc28.
+.3688c2..
+.33863...
+.336.....
+63.......
+
+frame strike anchor=2,3 attach=eye0:5,2
+..83328..
+..88c2888
+..8cc888.
+..8c2866.
+.88c2268.
+.68cc28..
+.388c....
+.3663....
+3........
+
+frame recover anchor=1,4 attach=eye0:5,5
+..3.....
+..833...
+..88c...
+..8cc28.
+..8c2288
+.88c2888
+.68cc866
+.388c268
+3366328.
+3.......
+
+frame hit anchor=1,3 attach=eye0:5,5
+..8.....
+..833...
+..88c...
+..8cc28.
+.88c228.
+.68c2888
+.38cc868
+.368c266
+3..63288
+
+frame faint anchor=2,5 attach=eye0:6,3
+...663...
+..388c28.
+..68ccccc
+..88ccccc
+...8ccccc
+...8cc288
+c2888c28.
+c28833...
+6883.....
+663......
+
+frame alert anchor=2,4 attach=eye0:6,3
+...333.8.
+...88c288
+...8cc288
+...8c2866
+...8c2868
+..88cc28.
+.3688c2..
+.33863...
+.336.....
+63.......
+
+part fish/tail/clownfish/small/v0
+
+frame rest anchor=4,2
+.333.3
+36883c
+38888c
+36883c
+.333..
+
+frame approach anchor=4,2
+3683.3
+38883c
+33388c
+...83c
+...3..
+
+frame windup anchor=4,3
+333...
+3683..
+388833
+.6888c
+.3383c
+...3.c
+
+frame strike anchor=4,2
+...3.3
+...83c
+36888c
+38883c
+3333..
+
+frame recover anchor=4,2
+...3.3
+.3383c
+36888c
+38883c
+3683..
+.33...
+
+frame hit anchor=4,2
+...3.3
+.3383c
+36888c
+38883c
+3683..
+.33...
+
+frame faint anchor=4,3
+.33...
+3683..
+38883c
+36888c
+.3383c
+...3.3
+
+frame alert anchor=4,2
+...3.3
+.3383c
+36888c
+38883c
+3683..
+.33...
+
+part fish/eyes/clownfish/small/v0
+
+frame rest anchor=0,0
+ed
+d.
+
+frame approach anchor=0,0
+ed
+d.
+
+frame windup anchor=0,1
+.d
+e.
+d.
+
+frame strike anchor=0,0
+ed
+d.
+
+frame recover anchor=0,0
+ed
+d.
+
+frame hit anchor=0,0
+ed
+d.
+
+frame faint anchor=0,0
+33
+
+frame alert anchor=0,1
+.d
+e.
+d.

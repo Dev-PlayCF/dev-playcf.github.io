@@ -1,0 +1,513 @@
+palette
+colour 4057360 ab8254
+colour 4057361 c29d6c
+colour 4057362 d6b582
+colour 4057363 eccf9a
+colour 4057364 794329
+colour 4057365 945c37
+colour 4057366 ac7244
+colour 4057367 c78a52
+colour 4057368 a18770
+colour 4057369 b9a289
+colour 4057370 cebaa0
+colour 4057371 e5d5b8
+ramp termite 4057360 4057361 4057362 4057363
+ramp termite-accent 4057364 4057365 4057366 4057367
+ramp termite-under 4057368 4057369 4057370 4057371
+
+species termite insect small legs=6 eyes=1 iris=0 tail=0
+
+scaffold insect/termite/small origin=24,16
+
+pose rest
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry torso 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry farLimbs 2 approach 0 0
+entry torso 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 2 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry torso 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=39,20
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry torso 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry torso 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry farLimbs 2 hit 0 0
+entry torso 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 2 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry torso 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry farLimbs 2 alert 0 0
+entry torso 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 2 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part insect/farLimbs/fore-termite/small/v0
+frame rest anchor=0,0
+666.666
+..666..
+
+frame approach anchor=0,1
+......66
+666.666.
+..666...
+
+frame windup anchor=1,0
+..
+..
+6.
+66
+
+frame strike anchor=0,1
+.6....
+666666
+
+frame recover anchor=1,0
+..
+..
+6.
+66
+
+frame hit anchor=0,0
+66...
+.66..
+..666
+
+frame faint anchor=0,1
+..666
+.....
+
+frame alert anchor=0,0
+.6..
+..66
+
+part insect/farLimbs/hind-termite/small/v0
+frame rest anchor=6,0
+.......
+66.....
+
+frame approach anchor=6,0
+.......
+666....
+
+frame windup anchor=6,0
+.......
+666....
+
+frame strike anchor=0,0
+..6
+.6.
+
+frame recover anchor=3,0
+....
+....
+.6..
+66..
+
+frame hit anchor=0,0
+66.
+.66
+.66
+
+frame faint anchor=5,1
+666...
+......
+
+frame alert anchor=6,2
+66.....
+.......
+.......
+
+part insect/farLimbs/mid-termite/small/v0
+frame rest anchor=0,0
+.6
+66
+
+frame approach anchor=0,0
+666
+.66
+
+frame windup anchor=1,0
+6666
+666.
+
+frame strike anchor=0,0
+666
+.66
+
+frame recover anchor=1,0
+6666
+666.
+
+frame hit anchor=1,1
+...6
+6666
+666.
+
+frame faint anchor=0,1
+.66
+666
+
+frame alert anchor=0,0
+66.
+.66
+.66
+
+part insect/torso/termite/small/v0
+frame rest anchor=11,0 attach=head:13,8,far0:13,9,far1:6,10,far2:10,10,near0:13,10,near1:7,10,near2:10,10
+...............
+...............
+...............
+...............
+...............
+...............
+....ccb34....3.
+..ccb3434333433
+.cb343434323332
+bb3343423..222.
+aa22222........
+
+frame approach anchor=10,0 attach=head:14,7,far0:13,9,far1:6,10,far2:10,10,near0:13,10,near1:7,10,near2:10,10
+...............
+...............
+...............
+...............
+...............
+...............
+....ccb34....33
+..ccb3434334332
+.cb34343432333.
+bb3343423..222.
+aa22222........
+
+frame windup anchor=12,0 attach=head:12,7,far0:13,8,far1:6,9,far2:10,9,near0:13,9,near1:7,9,near2:10,9
+...............
+...............
+...............
+...............
+...............
+....ccb34....4.
+..ccb343433443.
+.cb343434323333
+bb3343423..2222
+aa22222........
+
+frame strike anchor=9,0 attach=head:15,7,far0:13,9,far1:6,10,far2:10,10,near0:13,10,near1:7,10,near2:10,10
+................
+................
+................
+................
+................
+................
+....ccb34....33.
+..ccb34343344378
+.cb34343432388..
+bb3343423..222..
+aa22222.........
+
+frame recover anchor=11,0 attach=head:13,7,far0:13,7,far1:6,8,far2:10,8,near0:13,8,near1:7,8,near2:10,8
+...............
+...............
+...............
+...............
+....ccb34....4.
+..ccb3434334333
+.cb343434323332
+bb3343423..222.
+aa22222........
+
+frame hit anchor=12,0 attach=head:12,4,far0:13,6,far1:6,9,far2:10,8,near0:13,7,near1:7,9,near2:10,8
+...............
+...............
+...............
+.............4.
+........4...433
+.....cb34333232
+....c343432322.
+..ccb3433..2...
+.cb34432.......
+.b34322........
+ba222..........
+a..............
+
+frame faint anchor=11,0 attach=head:13,9,far0:13,8,far1:6,7,far2:10,7,near0:13,7,near1:7,7,near2:10,7
+...............
+...............
+...............
+...............
+...............
+...............
+...............
+aa22222........
+bb3343423..222.
+.cb343434323332
+..ccb3434333433
+....ccb34....3.
+
+frame alert anchor=11,0 attach=head:13,5,far0:13,7,far1:6,9,far2:10,8,near0:13,8,near1:7,9,near2:10,8
+...............
+...............
+...............
+...............
+.............4.
+....ccb34.34333
+...cb3434323322
+..c3434343.222.
+.cb343423......
+bb32222........
+aa2............
+
+part insect/nearLimbs/fore-termite/small/v0
+frame rest anchor=0,0
+77....
+.77777
+
+frame approach anchor=0,1
+.7......
+77777777
+
+frame windup anchor=0,0
+77..
+.7..
+.777
+
+frame strike anchor=0,1
+.7......
+77777777
+
+frame recover anchor=0,0
+77....
+.77777
+
+frame hit anchor=0,2
+..77
+..7.
+777.
+.7..
+
+frame faint anchor=0,1
+.7777
+77...
+
+frame alert anchor=0,0
+77..777
+.7777..
+
+part insect/nearLimbs/hind-termite/small/v0
+frame rest anchor=5,0
+....77
+77777.
+
+frame approach anchor=6,0
+777..77
+..7777.
+
+frame windup anchor=4,0
+...77
+7777.
+
+frame strike anchor=6,0
+.....77
+777777.
+
+frame recover anchor=4,0
+...77
+7777.
+
+frame hit anchor=4,0
+...77
+..77.
+777..
+
+frame faint anchor=3,1
+777.
+..77
+
+frame alert anchor=6,0
+.....77
+..7777.
+777....
+
+part insect/nearLimbs/mid-termite/small/v0
+frame rest anchor=2,0
+.77
+77.
+
+frame approach anchor=1,0
+77
+77
+
+frame windup anchor=3,0
+..77
+777.
+
+frame strike anchor=2,0
+.77
+77.
+
+frame recover anchor=2,0
+.77
+77.
+
+frame hit anchor=1,0
+77
+77
+
+frame faint anchor=2,1
+77.
+.77
+
+frame alert anchor=3,0
+...7
+..77
+777.
+
+part insect/head/termite/small/v0
+frame rest anchor=1,3 attach=eye0:4,2
+.......7
+..788.77
+77887777
+.766677.
+..6577..
+
+frame approach anchor=1,3 attach=eye0:4,2
+.......7
+..888.77
+.7887777
+7766677.
+..5577..
+
+frame windup anchor=1,2 attach=eye0:4,2
+..8....
+77888.7
+.768777
+..66677
+...577.
+
+frame strike anchor=1,3 attach=eye0:4,2
+.......77
+..888.77.
+778877777
+.766677..
+..5577...
+
+frame recover anchor=1,2 attach=eye0:4,1
+..788.77
+77887777
+.7666777
+..5577..
+
+frame hit anchor=1,5 attach=eye0:4,3
+......7
+......7
+....8.7
+..88777
+.788677
+776677.
+..65...
+
+frame faint anchor=1,1 attach=eye0:4,2
+..6577..
+.7666777
+77887777
+..788.77
+
+frame alert anchor=1,6 attach=eye0:4,5
+.......7
+.......7
+......77
+......77
+..88877.
+7788777.
+.76667..
+..657...
+
+part insect/eyes/termite/small/v0
+frame rest anchor=0,0
+d
+
+frame approach anchor=0,0
+d
+
+frame windup anchor=0,0
+d
+
+frame strike anchor=0,0
+d
+
+frame recover anchor=0,0
+d
+
+frame hit anchor=0,0
+d
+
+frame faint anchor=1,0
+ee
+
+frame alert anchor=0,0
+d

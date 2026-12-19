@@ -1,0 +1,168 @@
+palette
+colour 8240 966139
+colour 8241 b27b4a
+colour 8242 cb9159
+colour 8243 e6aa69
+colour 8244 654d43
+colour 8245 7e6253
+colour 8246 957561
+colour 8247 ad8a71
+colour 8248 92796a
+colour 8249 af927a
+colour 8250 c9a789
+colour 8251 e5bf99
+colour 8252 fff0bf
+ramp fairyshrimp 8240 8241 8242 8243
+ramp fairyshrimp-accent 8244 8245 8246 8247
+ramp fairyshrimp-under 8248 8249 8250 8251
+
+species fairyshrimp crustacean small legs=0 eyes=2 iris=0 tail=0 head=0 eyeHighlight=8252
+
+scaffold crustacean/fairyshrimp/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry eyes 0 eye0 0 0
+entry eyes 1 eye1 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry eyes 0 eye0 0 0
+entry eyes 1 eye1 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry eyes 0 eye0 0 0
+entry eyes 1 eye1 0 0
+
+pose strike contact=40,15
+entry torso 0 strike 0 0
+entry eyes 0 eye0 0 0
+entry eyes 1 eye1 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry eyes 0 eye0 0 0
+entry eyes 1 eye1 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry eyes 0 eye0 0 0
+entry eyes 1 eye1 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry eyes 0 lid0 0 0
+entry eyes 1 lid1 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry eyes 0 eye0 0 0
+entry eyes 1 eye1 0 0
+
+part crustacean/torso/fairyshrimp/small/v0
+
+frame rest anchor=13,5 attach=eye0:20,4,eye1:22,6
+................44........
+............44..3433......
+............3433.433......
+........44...343.343......
+222.44...343.34333423.....
+..2..37733773.72bbb2222..3
+..2222bbbbbbbbbb2222222.33
+2222222222222222222222333.
+....................2.....
+
+frame approach anchor=14,5 attach=eye0:22,4,eye1:24,6
+...................444......
+...............44..33433....
+...............343334333....
+222........44..43333433.....
+..2....44..4333433.4323.....
+..222..7733773.72bbb22222..3
+2222222bbbbbbbbbb22222222.33
+.............22222222222333.
+......................2.....
+
+frame windup anchor=11,5 attach=eye0:17,5,eye1:19,7
+...............44......
+...........44..34......
+...........3433343.....
+.......44..3433.43.....
+.......3433.433.43.....
+....443.773.72bbb3.....
+22...772bbbbbb222222..3
+.2222bbb222222222222.33
+.2222...........222333.
+22...............2.....
+
+frame strike anchor=15,5 attach=eye0:23,3,eye1:26,5
+................44............
+22..........44...3433.........
+.2244..44....343..3433........
+...2344.34....343..43323......
+222222377344..3433332222222..3
+......2bbbb3773372bbbb22222.33
+..........2bbbbbbb22222222333.
+..............2222222222......
+
+frame recover anchor=12,5 attach=eye0:19,5,eye1:21,7
+..............44.........
+..........44...433.......
+...........343.343.......
+22244.44...3433.433......
+..2.34.343..343.343......
+..2227733773372bbb23.....
+22222bbbbbbbbbb2222222..3
+...........22222222222.33
+..................222333.
+...................2.....
+
+frame hit anchor=12,4 attach=eye0:18,4,eye1:20,7
+............44..44......
+............343.343.....
+........44..3433343.....
+........3433.433.43.....
+.....4...773.722223.....
+.....7732bbbbbbbbb2.....
+222..bbbb222222222222..3
+..2222222.......22222.33
+..2222............22333.
+222.....................
+
+frame faint anchor=13,0 attach=eye0:20,4,eye1:22,2
+222222..............23333.
+2.2222bbbb2222222222333333
+2.2..37733bbbbbb2222333333
+2...44...3473.72bb33333333
+........4433.343333333333.
+.............343.3333333..
+............3433.433333...
+............44..3433......
+................44........
+
+frame alert anchor=13,6 attach=eye0:20,3,eye1:22,5
+...............44.........
+................433.......
+...........44...3433......
+............343..4323....3
+.......44...3433.222222.33
+........343..3422bb222233.
+222444773377222bb222223...
+..2...bbbbbbbbb222222.....
+..22222222222.............
+222222....................
+
+part crustacean/eyes/fairyshrimp/small/v0
+
+frame eye0 anchor=0,0
+d
+
+frame eye1 anchor=0,0
+d
+
+frame lid0 anchor=0,0
+dd
+
+frame lid1 anchor=0,0
+dd

@@ -1,0 +1,290 @@
+palette
+colour 4080 5b4630
+colour 4081 7d4a33
+colour 4082 6e614b
+colour 4083 766c58
+colour 4084 826d54
+colour 4085 8e6d4c
+colour 4086 8b7f6e
+colour 4087 a08366
+colour 4088 a29177
+colour 4089 a79a85
+colour 4090 b2a791
+colour 4091 c5bfa7
+ramp killifish 4080 4081 4082 4083
+ramp killifish-accent 4084 4085 4086 4087
+ramp killifish-under 4088 4089 4090 4091
+
+species killifish fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/killifish/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=40,10
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/killifish/small/v0
+
+frame rest anchor=7,4 attach=head:12,3,tail:0,3
+...a8..........
+...a88777777779
+544788848888888
+544828842882488
+..9aaba9aabaabb
+...a88...a8.ba.
+...a8....a.....
+
+frame approach anchor=6,4 attach=head:12,3,tail:0,3
+...a887777.....
+...a88848877779
+544788842888888
+54482ba9aa82488
+..9aa8...abaabb
+...a8....a8.ba.
+...a8..........
+
+frame windup anchor=8,4 attach=head:12,3,tail:0,2
+...a8..........
+544a88....77779
+544788777788888
+..9828848882488
+...aab8428baabb
+...a88a9aa8.ba.
+...a8....a.....
+.........a.....
+
+frame strike anchor=4,5 attach=head:12,3,tail:0,5
+..............9
+....8......7778
+...a88777778888
+...a8884888248b
+54472884288aab.
+5448aba9aab.ba.
+..9a88...a8....
+...a8....a.....
+...a...........
+
+frame recover anchor=7,5 attach=head:12,5,tail:0,3
+...a...........
+...a8..........
+54478877777....
+544888848887779
+..9a28842888888
+...aaba9aab2488
+...a88...a8aabb
+....8....a..ba.
+
+frame hit anchor=9,5 attach=head:12,4,tail:0,5
+......777......
+...a88848777...
+...a88842888779
+..4788a9a882889
+544828...a8a488
+549a8....a..bab
+...a8..........
+
+frame faint anchor=7,1 attach=head:12,3,tail:0,5
+....8....a.....
+...a88...a8.ba.
+...aaba9aabaccc
+..9a28842882ccc
+544888848888ccc
+544788777777ccc
+...a8..........
+...a...........
+
+frame alert anchor=7,5 attach=head:12,3,tail:0,5
+..............9
+....8......7778
+...a88777778888
+...a8884888248b
+54472884288aab.
+5448aba9aab.ba.
+..9a88...a8....
+...a8....a.....
+...a...........
+
+part fish/head/killifish/small/v0
+
+frame rest anchor=0,2 attach=eye0:2,1
+77999b
+8888a9
+.88a9.
+.bbb..
+ba....
+
+frame approach anchor=0,2 attach=eye0:2,1
+77999b
+8888a9
+.88a9.
+.bbb..
+ba....
+
+frame windup anchor=0,3 attach=eye0:2,2
+....9b
+7799a9
+88889.
+.88a..
+.bbb..
+ba....
+
+frame strike anchor=0,4 attach=eye0:2,2
+.....bb
+..9999.
+7788a..
+888a9..
+.8bb...
+.b.....
+ba.....
+
+frame recover anchor=0,2 attach=eye0:2,1
+77999b
+8888a9
+.88a9.
+.bbb..
+ba....
+
+frame hit anchor=0,2 attach=eye0:2,2
+779...
+.899..
+.8889b
+babaa9
+...b9.
+
+frame faint anchor=0,2 attach=eye0:2,3
+.a....
+.cccc.
+.ccccc
+cccccc
+cccc..
+
+frame alert anchor=0,4 attach=eye0:2,2
+.....b
+..9999
+7788a.
+888a9.
+.8bb..
+.b....
+ba....
+
+part fish/tail/killifish/small/v0
+
+frame rest anchor=4,2
+.99...
+998854
+998854
+.998..
+
+frame approach anchor=4,1
+...854
+998854
+9988..
+.99...
+
+frame windup anchor=4,4
+.9....
+999...
+9988..
+.98854
+..9854
+
+frame strike anchor=4,1
+.99854
+998854
+9988..
+.99...
+
+frame recover anchor=4,3
+.99...
+998...
+998854
+.99854
+...8..
+
+frame hit anchor=4,1
+..9.54
+.98854
+9988..
+9998..
+.9....
+
+frame faint anchor=4,3
+.99...
+9988..
+998854
+.99854
+
+frame alert anchor=4,1
+998854
+998854
+.998..
+
+part fish/eyes/killifish/small/v0
+
+frame rest anchor=0,0
+ed
+
+frame approach anchor=0,0
+ed
+
+frame windup anchor=0,0
+ed
+
+frame strike anchor=0,0
+ed
+
+frame recover anchor=0,0
+ed
+
+frame hit anchor=0,0
+ed
+
+frame faint anchor=0,0
+11
+
+frame alert anchor=0,0
+ed

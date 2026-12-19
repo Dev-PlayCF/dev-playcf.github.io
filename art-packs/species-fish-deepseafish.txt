@@ -1,0 +1,291 @@
+palette
+colour 5080 0e0d06
+colour 5081 16160e
+colour 5082 1e1c13
+colour 5083 232116
+colour 5084 302117
+colour 5085 2a2c23
+colour 5086 322f25
+colour 5087 492f2c
+colour 5088 393e34
+colour 5089 533d38
+colour 5090 564c44
+colour 5091 737365
+colour 5092 e7a7b9
+colour 5093 cac5bb
+colour 5094 dae1e3
+colour 5095 26383d
+ramp deepseafish 5080 5081 5082 5083
+ramp deepseafish-accent 5084 5085 5086 5087
+ramp deepseafish-under 5088 5089 5090 5091
+ramp deepseafish-bone 5092 5093 5094 5095
+
+species deepseafish fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/deepseafish/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=40,10
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/deepseafish/small/v0
+
+frame rest anchor=7,3 attach=head:12,2,tail:0,2
+......7.....779
+...666777776699
+662222333223559
+..222222223458a
+....3..3...355.
+
+frame approach anchor=6,4 attach=head:12,3,tail:0,3
+......7........
+.....67777..779
+...662333276699
+662222222223559
+..222..3..3458a
+....3......355.
+
+frame windup anchor=8,3 attach=head:12,2,tail:0,1
+............779
+6626667...76699
+..2222777723559
+...22233323458a
+....3.2222.355.
+.......3.......
+
+frame strike anchor=4,5 attach=head:12,3,tail:0,5
+..............9
+............779
+......7....6699
+....6677777355a
+...62233322458.
+66222222223355.
+..223..3.......
+
+frame recover anchor=7,3 attach=head:12,3,tail:0,1
+...6..7........
+66226677777.779
+..2222333226699
+....22222233559
+....3..3...458a
+...........355.
+
+frame hit anchor=9,5 attach=head:12,4,tail:0,5
+......7........
+......777......
+.....6222776779
+...662.3.234699
+.2222......3589
+66..3.......55a
+..............8
+
+frame faint anchor=7,0 attach=head:12,2,tail:0,3
+....3..3...3558c
+....22222234333.
+..2222333223333.
+662266777776333.
+...6..7.....333.
+
+frame alert anchor=7,5 attach=head:12,3,tail:0,5
+..............9
+............779
+......7....6699
+....6677777355a
+...62233322458.
+66222222223355.
+..223..3.......
+
+part fish/head/deepseafish/small/v0
+
+frame rest anchor=1,2 attach=eye0:4,1
+.779bcc
+.699882
+..598l.
+458a..m
+3558ccc
+
+frame approach anchor=1,2 attach=eye0:4,1
+.779bcc
+.699882
+..598l.
+458a..m
+3558ccc
+
+frame windup anchor=1,3 attach=eye0:4,2
+.....cc
+.779b82
+.6998l.
+..598.m
+458aacc
+3558c..
+
+frame strike anchor=2,4 attach=eye0:5,2
+.......cc
+....9bc2.
+..77988..
+..6998lm.
+...5a..c.
+24588cc..
+.355.....
+
+frame recover anchor=1,2 attach=eye0:4,1
+.779bcc
+.699882
+..598l.
+458a..m
+3558ccc
+
+frame hit anchor=1,2 attach=eye0:4,2
+.779...
+..99b..
+35898cc
+.55a882
+...88l.
+....ccm
+.....cc
+
+frame faint anchor=0,3 attach=eye0:2,4
+....cc
+.58ccm
+.33.3.
+333333
+333333
+3333..
+
+frame alert anchor=2,4 attach=eye0:5,2
+.......c
+....9bc2
+..77988.
+..6998lm
+...5a..c
+24588cc.
+.355....
+
+part fish/tail/deepseafish/small/v0
+
+frame rest anchor=4,2
+5.....
+775...
+..4666
+555...
+5.....
+
+frame approach anchor=4,0
+575666
+..4...
+555...
+5.....
+
+frame windup anchor=4,4
+5.....
+77....
+.55...
+5546..
+5.5666
+
+frame strike anchor=4,1
+5.....
+775666
+..4...
+555...
+5.....
+
+frame recover anchor=4,3
+5.....
+775...
+..4...
+555666
+5.....
+
+frame hit anchor=4,1
+.....2
+5.5666
+7746..
+.75...
+55....
+5.....
+
+frame faint anchor=4,3
+5.....
+555...
+..4...
+775666
+5.....
+
+frame alert anchor=4,1
+575...
+..4666
+555...
+5.....
+
+part fish/eyes/deepseafish/small/v0
+
+frame rest anchor=0,0
+de
+
+frame approach anchor=0,0
+de
+
+frame windup anchor=0,1
+.e
+d.
+
+frame strike anchor=0,0
+de
+
+frame recover anchor=0,0
+de
+
+frame hit anchor=0,0
+d.
+.e
+
+frame faint anchor=0,0
+cc
+
+frame alert anchor=0,0
+de

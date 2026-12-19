@@ -1,0 +1,1105 @@
+palette
+colour 16087 3b4845
+colour 16088 576866
+colour 16089 738178
+colour 16090 939d8e
+colour 16091 633b29
+colour 16092 895531
+colour 16093 b07a47
+colour 16094 ce9c6a
+colour 16095 726650
+colour 16096 90816a
+colour 16097 b5a187
+colour 16098 d3bda0
+ramp lobster 16087 16088 16089 16090
+ramp lobster-accent 16091 16092 16093 16094
+ramp lobster-under 16095 16096 16097 16098
+
+species lobster earth-crustacean small legs=8 eyes=1 iris=0 tail=1 head=0 template=crustacean eyeHighlight=82
+
+scaffold earth-crustacean/lobster/small origin=24,16
+
+pose rest
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry farLimbs 3 restouter 0 0
+entry tail 0 rest 0 0
+entry torso 0 rest 0 0
+entry bodyFeature 0 rest 0 0
+entry back 0 rest 0 0
+entry nearWings 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 3 restouter 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry farLimbs 2 approach 0 0
+entry farLimbs 3 approachouter 0 0
+entry tail 0 approach 0 0
+entry torso 0 approach 0 0
+entry bodyFeature 0 approach 0 0
+entry back 0 approach 0 0
+entry nearWings 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 2 approach 0 0
+entry nearLimbs 3 approachouter 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry farLimbs 3 windupouter 0 0
+entry tail 0 windup 0 0
+entry torso 0 windup 0 0
+entry bodyFeature 0 windup 0 0
+entry back 0 windup 0 0
+entry nearWings 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry nearLimbs 3 windupouter 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=46,19
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry farLimbs 3 strikeouter 0 0
+entry tail 0 strike 0 0
+entry torso 0 strike 0 0
+entry bodyFeature 0 strike 0 0
+entry back 0 strike 0 0
+entry nearWings 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry nearLimbs 3 strikeouter 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry farLimbs 3 recoverouter 0 0
+entry tail 0 recover 0 0
+entry torso 0 recover 0 0
+entry bodyFeature 0 recover 0 0
+entry back 0 recover 0 0
+entry nearWings 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry nearLimbs 3 recoverouter 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry farLimbs 2 hit 0 0
+entry farLimbs 3 hitouter 0 0
+entry tail 0 hit 0 0
+entry torso 0 hit 0 0
+entry bodyFeature 0 hit 0 0
+entry back 0 hit 0 0
+entry nearWings 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 2 hit 0 0
+entry nearLimbs 3 hitouter 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry farLimbs 3 faintouter 0 0
+entry tail 0 faint 0 0
+entry torso 0 faint 0 0
+entry bodyFeature 0 faint 0 0
+entry back 0 faint 0 0
+entry nearWings 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry nearLimbs 3 faintouter 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry farLimbs 2 alert 0 0
+entry farLimbs 3 alertouter 0 0
+entry tail 0 alert 0 0
+entry torso 0 alert 0 0
+entry bodyFeature 0 alert 0 0
+entry back 0 alert 0 0
+entry nearWings 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 2 alert 0 0
+entry nearLimbs 3 alertouter 0 0
+entry eyes 0 alert 0 0
+
+part earth-crustacean/farLimbs/fore-lobster/small/v0
+frame rest anchor=0,0
+55.
+.5.
+.55
+.55
+55.
+
+frame approach anchor=5,0
+.....5
+....55
+....5.
+..555.
+.55...
+55....
+
+frame windup anchor=1,0
+.5
+.5
+.5
+.5
+55
+5.
+5.
+
+frame strike anchor=0,0
+55.
+.55
+..5
+.55
+.5.
+.5.
+
+frame recover anchor=0,0
+55.
+.5.
+.55
+.55
+55.
+
+frame hit anchor=3,0
+...5
+..55
+..5.
+.55.
+55..
+5...
+
+frame faint anchor=0,4
+55.
+.55
+.55
+.5.
+55.
+
+frame alert anchor=0,0
+55.
+.55
+..5
+..5
+.55
+.5.
+.5.
+.5.
+
+part earth-crustacean/farLimbs/hind-lobster/small/v0
+frame rest anchor=4,0
+....5
+...55
+...5.
+..55.
+555..
+5....
+
+frame approach anchor=5,0
+....55
+....5.
+...55.
+.555..
+55....
+
+frame windup anchor=5,0
+....55
+...55.
+..55..
+.55...
+55....
+5.....
+
+frame strike anchor=1,0
+.5
+.5
+.5
+55
+5.
+5.
+5.
+
+frame recover anchor=4,0
+....5
+...55
+...5.
+..55.
+555..
+5....
+
+frame hit anchor=4,0
+..555
+.55..
+.5...
+55...
+5....
+5....
+5....
+
+frame faint anchor=4,4
+555..
+..555
+....5
+....5
+....5
+
+frame alert anchor=2,0
+..5
+..5
+..5
+.55
+55.
+5..
+
+part earth-crustacean/farLimbs/mid-lobster/small/v0
+frame rest anchor=3,0
+...5
+...5
+..55
+.55.
+55..
+5...
+
+frame restouter anchor=3,0
+...5
+...5
+..55
+555.
+5...
+
+frame approach anchor=0,0
+55..
+.55.
+..55
+...5
+..55
+..5.
+..5.
+
+frame approachouter anchor=4,0
+...55
+...5.
+..55.
+.55..
+55...
+5....
+
+frame windup anchor=3,0
+..55
+555.
+5...
+5...
+55..
+.5..
+.5..
+
+frame windupouter anchor=3,0
+..55
+.55.
+.5..
+55..
+5...
+5...
+5...
+
+frame strike anchor=2,0
+..5.
+..55
+...5
+..55
+555.
+5...
+
+frame strikeouter anchor=1,0
+.5
+.5
+.5
+55
+5.
+5.
+
+frame recover anchor=3,0
+...5
+...5
+..55
+.55.
+55..
+5...
+
+frame recoverouter anchor=3,0
+...5
+...5
+..55
+555.
+5...
+
+frame hit anchor=4,0
+...55
+..55.
+555..
+55...
+.5...
+.5...
+
+frame hitouter anchor=5,0
+....55
+...55.
+..55..
+.55...
+55....
+5.....
+
+frame faint anchor=3,4
+.55.
+55..
+55..
+.55.
+..55
+
+frame faintouter anchor=4,5
+5....
+555..
+..55.
+...5.
+...55
+....5
+
+frame alert anchor=0,0
+55
+.5
+.5
+.5
+55
+5.
+5.
+5.
+
+frame alertouter anchor=1,0
+.5
+.5
+.5
+55
+5.
+5.
+5.
+
+part earth-crustacean/tail/lobster/small/v0
+frame rest anchor=4,2
+.77..
+.876.
+78776
+68787
+68876
+.677.
+.66..
+
+frame approach anchor=4,2
+.77..
+.876.
+78776
+68787
+68876
+.677.
+.66..
+
+frame windup anchor=4,2
+.77..
+.876.
+78776
+68787
+68876
+.677.
+.66..
+
+frame strike anchor=4,2
+.77..
+.876.
+78776
+68787
+68876
+.677.
+.66..
+
+frame recover anchor=4,2
+.77..
+.876.
+78776
+68787
+68876
+.677.
+.66..
+
+frame hit anchor=4,2
+.77..
+.876.
+78776
+68787
+68876
+.677.
+.66..
+
+frame faint anchor=4,4
+.66..
+.677.
+68876
+68787
+78776
+.876.
+.77..
+
+frame alert anchor=4,2
+.77..
+.876.
+78776
+68787
+68876
+.677.
+.66..
+
+part earth-crustacean/torso/lobster/small/v0
+frame rest anchor=15,0 attach=far0:17,6,far1:6,6,far2:14,6,far3:10,6,tail:0,5,back:18,6,wing:19,3,near0:16,6,near1:5,6,near2:13,6,near3:9,6,eye0:19,3
+.....................
+.....................
+..............33333..
+..887887887.33444433.
+.88778777883344433323
+776676676623333332222
+667566566522222222776
+.6656656656222227777.
+..99699699..9999666..
+
+frame approach anchor=15,0 attach=far0:17,5,far1:6,6,far2:14,5,far3:10,5,tail:0,5,back:18,5,wing:19,2,near0:16,5,near1:5,6,near2:13,5,near3:9,5,eye0:19,2
+.....................
+..............33333..
+.......7887.33444433.
+..8878877883344433323
+.88778776623333332222
+776676666522222222776
+66756656656222227777.
+.665665699..9999666..
+..99699..............
+
+frame windup anchor=15,0 attach=far0:17,4,far1:6,6,far2:14,4,far3:10,5,tail:0,6,back:18,4,wing:19,1,near0:16,4,near1:5,6,near2:13,4,near3:9,5,eye0:19,1
+..............33333..
+..........7.33444433.
+.......78883344433323
+..8878877823333332222
+..8778776622222222776
+.8667666656222227777.
+7775665665..9999666..
+6665665699...........
+.699699..............
+
+frame strike anchor=15,0 attach=far0:17,5,far1:6,4,far2:14,5,far3:10,5,tail:0,3,back:18,5,wing:19,2,near0:16,5,near1:5,4,near2:13,5,near3:9,5,eye0:19,2
+.....................
+..88788.......33333..
+.8877877887.33444433.
+776676677883344433323
+667566576623333332222
+.66566566522222222776
+..996996656222227777.
+.......699..9999666..
+
+frame recover anchor=15,0 attach=far0:17,6,far1:6,5,far2:14,6,far3:10,6,tail:0,4,back:18,6,wing:19,3,near0:16,6,near1:5,5,near2:13,6,near3:9,6,eye0:19,3
+.....................
+.....................
+..8878........33333..
+.8877887887.33444433.
+776676777883344433323
+667566676623333332222
+.66566566522222222776
+..996956656222227777.
+......9699..9999666..
+
+frame hit anchor=15,0 attach=far0:17,4,far1:6,3,far2:14,4,far3:10,4,tail:0,2,back:18,4,wing:19,1,near0:16,4,near1:5,3,near2:13,4,near3:9,4,eye0:19,1
+..8878........33333..
+.8877887887.33444433.
+776676777883344433323
+667566676623333332222
+.66566566522222222776
+..996956656222227777.
+......9699..9999666..
+
+frame faint anchor=15,0 attach=far0:17,4,far1:6,4,far2:14,4,far3:10,4,tail:0,5,back:18,4,wing:19,7,near0:16,4,near1:5,4,near2:13,4,near3:9,4,eye0:19,7
+......................
+......................
+..99699699..9999666...
+.6656656656222227777..
+667566566522222222776.
+776676676623333332222.
+.887787778833444333333
+..887887887.3344434443
+..............3333444.
+
+frame alert anchor=15,1 attach=far0:17,4,far1:6,6,far2:14,4,far3:10,5,tail:0,6,back:18,4,wing:19,1,near0:16,4,near1:5,6,near2:13,4,near3:9,5,eye0:19,1
+..............33333..
+............33444433.
+......878873344433323
+...878777823333332222
+..8778676622222222776
+.8867656656222227777.
+77656656656.9999666..
+6675669699...........
+.66969...............
+..9..................
+
+part earth-crustacean/bodyFeature/lobster/small/v0
+frame rest anchor=0,6
+........77777
+.....777876..
+....776666...
+....666666777
+...66........
+.666.........
+66...........
+
+frame approach anchor=0,7
+.........77777
+......777876..
+.....776666...
+.....666666777
+....66........
+...66.........
+.666..........
+66............
+
+frame windup anchor=0,4
+...........77777
+........777876..
+...6666776666...
+.666....66666777
+66..............
+
+frame strike anchor=0,7
+...........77777
+........777876..
+.......776666...
+......6666666777
+....666.........
+...66...........
+.666............
+66..............
+
+frame recover anchor=0,7
+.........77777
+......777876..
+.....776666...
+.....666666777
+....66........
+...66.........
+.666..........
+66............
+
+frame hit anchor=0,9
+.......77777
+....777876..
+...776666...
+....66666777
+....6.......
+...66.......
+...6........
+...6........
+.666........
+66..........
+
+frame faint anchor=0,0
+66...........
+.666.........
+...66........
+....6........
+....666666777
+....776666...
+.....777876..
+........77777
+
+frame alert anchor=0,8
+........77777
+.....777876..
+....776666...
+.....66666777
+....66.......
+...66........
+...6.........
+.666.........
+66...........
+
+part earth-crustacean/back/lobster/small/v0
+frame rest anchor=0,1
+......778888777
+777777887777...
+..7788776......
+..777666.......
+..666666.......
+...6666677.....
+.....6666777777
+
+frame approach anchor=0,1
+........778888777
+777..777887777...
+..777788776......
+....777666.......
+....666666.......
+.....6666677.....
+.......6666777777
+
+frame windup anchor=0,8
+..88....8
+..78...77
+.778...76
+.7787.776
+.7787776.
+6677766..
+66666....
+667......
+777......
+..77.....
+
+frame strike anchor=0,3
+...........777888.
+........7788766777
+.......7766766....
+777..7776666777777
+..7777............
+
+frame recover anchor=0,1
+......778888777
+777777887777...
+..7788776......
+..777666.......
+..666666.......
+...6666677.....
+.....6666777777
+
+frame hit anchor=0,3
+....778888777
+.777887777...
+7788776......
+777666.......
+666666.......
+.6666677.....
+...6666777777
+
+frame faint anchor=0,3
+.......6666777777
+.....6666677.....
+..77666666.......
+777.777666.......
+....7788776......
+.....777887777...
+........778888777
+
+frame alert anchor=0,1
+.....778888777
+77777887777...
+.7788776......
+.777666.......
+.666666.......
+..6666677.....
+....6666777777
+
+part earth-crustacean/nearWings/lobster/small/v0
+frame rest anchor=0,6
+........77777
+......777....
+....777......
+...77........
+..77.........
+.77..........
+77...........
+
+frame approach anchor=0,8
+.........77777
+.......777....
+......77......
+....777.......
+...77.........
+..77..........
+..7...........
+.77...........
+77............
+
+frame windup anchor=0,10
+....77
+..777.
+.77...
+.7....
+77....
+7.....
+7.....
+7.....
+7.....
+7.....
+7.....
+
+frame strike anchor=0,7
+..........77777
+.......7777....
+.....777.......
+....77.........
+...77..........
+..77...........
+.77............
+77.............
+
+frame recover anchor=0,5
+.......777777
+......77.....
+....777......
+...77........
+.777.........
+77...........
+
+frame hit anchor=0,10
+...7777
+..77...
+..7....
+.77....
+77.....
+7......
+7......
+7......
+7......
+7......
+7......
+
+frame faint anchor=0,0
+77...........
+.777.........
+...77........
+....77.......
+.....777.....
+.......777...
+.........7777
+
+frame alert anchor=0,8
+.......7777.
+.....777..77
+...777......
+..77........
+..7.........
+.77.........
+.7..........
+77..........
+7...........
+
+part earth-crustacean/nearLimbs/fore-lobster/small/v0
+frame rest anchor=2,0
+.66
+.6.
+.8.
+66.
+7..
+
+frame approach anchor=1,0
+.6
+.6
+.8
+66
+6.
+7.
+
+frame windup anchor=3,0
+..66
+.66.
+.8..
+66..
+6...
+6...
+7...
+
+frame strike anchor=1,0
+.6
+.6
+.8
+66
+6.
+7.
+
+frame recover anchor=2,0
+.66
+.6.
+.8.
+66.
+7..
+
+frame hit anchor=4,0
+...66
+.666.
+.8...
+66...
+6....
+7....
+
+frame faint anchor=2,4
+7..
+66.
+.8.
+.6.
+.66
+
+frame alert anchor=1,0
+.6
+.6
+.8
+.6
+66
+6.
+6.
+7.
+
+part earth-crustacean/nearLimbs/hind-lobster/small/v0
+frame rest anchor=4,0
+...66
+.666.
+.8...
+66...
+6....
+7....
+
+frame approach anchor=6,0
+....666
+..666..
+.86....
+66.....
+6......
+7......
+
+frame windup anchor=5,0
+...666
+..66..
+.86...
+66....
+6.....
+7.....
+
+frame strike anchor=3,0
+..66
+.66.
+.8..
+.6..
+66..
+6...
+6...
+7...
+
+frame recover anchor=4,0
+...66
+.666.
+.8...
+66...
+6....
+6....
+7....
+
+frame hit anchor=6,0
+....666
+..666..
+.86....
+.6.....
+66.....
+6......
+6......
+7......
+
+frame faint anchor=4,5
+7....
+6....
+66...
+.8...
+.666.
+...66
+
+frame alert anchor=3,0
+..66
+.66.
+.8..
+.6..
+66..
+6...
+7...
+
+part earth-crustacean/nearLimbs/mid-lobster/small/v0
+frame rest anchor=3,0
+..66
+.66.
+.8..
+66..
+6...
+7...
+
+frame restouter anchor=4,0
+...66
+.666.
+68...
+6....
+7....
+
+frame approach anchor=2,0
+..6
+.66
+.8.
+66.
+6..
+6..
+7..
+
+frame approachouter anchor=4,0
+...66
+.666.
+.8...
+66...
+6....
+7....
+
+frame windup anchor=4,0
+...66
+.666.
+.8...
+.6...
+66...
+6....
+6....
+7....
+
+frame windupouter anchor=5,0
+....66
+.6666.
+.8....
+66....
+6.....
+7.....
+
+frame strike anchor=2,0
+..6
+.66
+.8.
+66.
+6..
+6..
+7..
+
+frame strikeouter anchor=3,0
+..66
+.66.
+.8..
+66..
+6...
+7...
+
+frame recover anchor=3,0
+..66
+.66.
+.8..
+66..
+6...
+7...
+
+frame recoverouter anchor=4,0
+...66
+.666.
+68...
+6....
+7....
+
+frame hit anchor=5,0
+...666
+..66..
+.86...
+.6....
+66....
+6.....
+7.....
+
+frame hitouter anchor=6,0
+....666
+..666..
+.86....
+66.....
+6......
+7......
+
+frame faint anchor=4,5
+7....
+6....
+66...
+.8...
+.666.
+...66
+
+frame faintouter anchor=4,4
+7....
+6....
+68...
+.666.
+...66
+
+frame alert anchor=2,0
+..6
+.66
+.8.
+.6.
+66.
+6..
+6..
+6..
+7..
+
+frame alertouter anchor=3,0
+..66
+.66.
+.8..
+.6..
+66..
+6...
+7...
+
+part earth-crustacean/eyes/lobster/small/v0
+frame rest anchor=0,0
+ed
+
+frame approach anchor=0,0
+ed
+
+frame windup anchor=0,0
+ed
+
+frame strike anchor=0,0
+ed
+
+frame recover anchor=0,0
+ed
+
+frame hit anchor=0,0
+ed
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,0
+ed

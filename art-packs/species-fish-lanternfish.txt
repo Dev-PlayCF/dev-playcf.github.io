@@ -1,0 +1,328 @@
+palette
+colour 4100 252728
+colour 4101 283439
+colour 4102 343734
+colour 4103 374349
+colour 4104 4d4a48
+colour 4105 515658
+colour 4106 576164
+colour 4107 67676c
+colour 4108 6f6f76
+colour 4109 777f7e
+colour 4110 84958f
+colour 4111 9bb4ae
+colour 4112 fdfefe
+colour 4113 92a9a4
+colour 4114 213b50
+colour 4115 0b0c07
+ramp lanternfish 4100 4101 4102 4103
+ramp lanternfish-accent 4104 4105 4106 4107
+ramp lanternfish-under 4108 4109 4110 4111
+ramp lanternfish-bone 4112 4113 4114 4115
+
+species lanternfish fish small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=82
+
+scaffold fish/lanternfish/small origin=24,16
+
+pose rest
+entry torso 0 rest 0 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry torso 0 approach 0 0
+entry head 0 approach 0 0
+entry tail 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry torso 0 windup 0 0
+entry head 0 windup 0 0
+entry tail 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=40,14
+entry torso 0 strike 0 0
+entry head 0 strike 0 0
+entry tail 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry torso 0 recover 0 0
+entry head 0 recover 0 0
+entry tail 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry torso 0 hit 0 0
+entry head 0 hit 0 0
+entry tail 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry torso 0 faint 0 0
+entry head 0 faint 0 0
+entry tail 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry torso 0 alert 0 0
+entry head 0 alert 0 0
+entry tail 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part fish/torso/lanternfish/small/v0
+
+frame rest anchor=7,4 attach=head:12,4,tail:0,4
+.......4.......
+......443......
+....34222333344
+333322222222888
+333555677665888
+..888m88mm888a8
+....9bl9bl9bc9.
+......8...99...
+
+frame approach anchor=6,3 attach=head:12,3,tail:0,3
+.......4.......
+......443.33344
+333334222322888
+333522222265888
+..88556776888a8
+....8m88mm9bc9.
+....9bl9bl99...
+......8........
+
+frame windup anchor=9,2 attach=head:12,2,tail:0,1
+333....43..3344
+333334442332888
+..8522222225888
+...8552276688a8
+....8m67mm8bc9.
+....9b88bl99...
+......l9..9....
+......8........
+
+frame strike anchor=4,3 attach=head:12,2,tail:0,5
+.......43..3344
+......442332888
+....34222225888
+....222276688a8
+33335567mm8bc9.
+33358m88bl99...
+..889bl9..9....
+......8........
+
+frame recover anchor=6,5 attach=head:12,5,tail:0,5
+.......4.......
+......443......
+....342223.....
+....22222233344
+333355677622888
+33358m88mm65888
+..889bl9bl888a8
+......8...9bc9.
+..........99...
+
+frame hit anchor=9,7 attach=head:12,5,tail:0,7
+.......4.......
+......443......
+......2223.....
+....342222333..
+....22677622844
+...35588mm65888
+33358ml9bl88888
+33389b8...9bca8
+..8.......99.9.
+
+frame faint anchor=7,1 attach=head:12,4,tail:0,5
+......8........
+....9bl9bl99...
+....8m88mm9bc99
+..88556776888a8
+33352222226588c
+33333422232288c
+......443.3334c
+.......4.......
+
+frame alert anchor=7,5 attach=head:12,3,tail:0,5
+..............4
+.......43..3348
+......442332888
+....34222225888
+3333222276688a.
+33355567mm8bc9.
+..888m88bl99...
+....9bl9..9....
+......8........
+
+part fish/head/lanternfish/small/v0
+
+frame rest anchor=0,2 attach=eye0:2,1
+3444..
+.8888.
+.88888
+8a888.
+c99...
+
+frame approach anchor=0,2 attach=eye0:2,1
+3444..
+.8888.
+.88888
+8a888.
+c99...
+
+frame windup anchor=1,3 attach=eye0:3,2
+....4..
+.34488.
+..88888
+..8888.
+.8a8...
+bc99...
+9......
+
+frame strike anchor=1,3 attach=eye0:3,2
+....4...
+.34488..
+..888888
+..8888..
+.8a8....
+bc99....
+9.......
+
+frame recover anchor=0,2 attach=eye0:2,1
+344...
+.884..
+.8888.
+8a8888
+c9988.
+
+frame hit anchor=0,2 attach=eye0:2,2
+3.....
+.44...
+.884..
+88888.
+ca888.
+.99888
+
+frame faint anchor=0,2 attach=eye0:2,4
+..9...
+8a8...
+.8c88.
+.8cc88
+34cc8.
+...c..
+
+frame alert anchor=2,3 attach=eye0:4,1
+....448.
+..348888
+...8888.
+...888..
+..8a9...
+.bc9....
+.9......
+9.......
+
+part fish/tail/lanternfish/small/v0
+
+frame rest anchor=4,3
+44....
+.44...
+..4433
+..4433
+.44...
+44....
+
+frame approach anchor=4,4
+444...
+..4...
+..44..
+444433
+..4.33
+
+frame windup anchor=4,5
+44....
+.44...
+..4...
+..44..
+.44433
+444.33
+
+frame strike anchor=4,3
+44....
+.44...
+..4433
+..4433
+.44...
+44....
+
+frame recover anchor=4,1
+444.33
+.44433
+..44..
+..4...
+.44...
+44....
+
+frame hit anchor=4,1
+444.33
+.44433
+..44..
+..4...
+.44...
+44....
+
+frame faint anchor=4,3
+44....
+.44...
+..4433
+..4433
+.44...
+44....
+
+frame alert anchor=4,2
+44....
+.44433
+..4433
+..4...
+.44...
+44....
+
+part fish/eyes/lanternfish/small/v0
+
+frame rest anchor=0,0
+ed
+dd
+
+frame approach anchor=0,0
+ed
+dd
+
+frame windup anchor=0,1
+.d
+ed
+d.
+
+frame strike anchor=0,1
+.d
+ed
+d.
+
+frame recover anchor=0,0
+e.
+dd
+.d
+
+frame hit anchor=0,0
+e.
+dd
+.d
+
+frame faint anchor=0,0
+ee
+.d
+
+frame alert anchor=0,0
+ed
+dd

@@ -1,0 +1,575 @@
+palette
+colour 14100 6b492d
+colour 14101 84633f
+colour 14102 8a7256
+colour 14103 a17242
+colour 14104 a57c56
+colour 14105 a3896b
+colour 14106 b4885e
+colour 14107 b9946e
+colour 14108 b29d83
+colour 14109 bc9f79
+colour 14110 c6a986
+colour 14111 d3ba9c
+colour 14112 fff0bf
+ramp gecko 14100 14101 14102 14103
+ramp gecko-accent 14104 14105 14106 14107
+ramp gecko-under 14108 14109 14110 14111
+
+species gecko quadruped small legs=4 eyes=1 iris=0 tail=1 eyeHighlight=14112
+
+scaffold quadruped/gecko/small origin=26,20
+
+pose rest
+entry farLimbs 1 rest 0 0
+entry farLimbs 0 rest 0 0
+entry tail 0 rest 0 0
+entry torso 0 rest -1 4
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 1 approach 0 0
+entry farLimbs 0 approach 0 0
+entry tail 0 approach 0 0
+entry torso 0 approach -1 3
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 1 windup 0 0
+entry farLimbs 0 windup 0 0
+entry tail 0 windup 0 0
+entry torso 0 windup -2 4
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=40,19
+entry farLimbs 1 strike 0 0
+entry farLimbs 0 strike 0 0
+entry tail 0 strike 0 0
+entry torso 0 strike 0 3
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 1 recover 0 0
+entry farLimbs 0 recover 0 0
+entry tail 0 recover 0 0
+entry torso 0 recover -1 4
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 1 hit 0 0
+entry farLimbs 0 hit 0 0
+entry tail 0 hit 0 0
+entry torso 0 hit -3 2
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 1 faint 0 0
+entry farLimbs 0 faint 0 0
+entry tail 0 faint 0 0
+entry torso 0 faint -1 5
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 1 alert 0 0
+entry farLimbs 0 alert 0 0
+entry tail 0 alert 0 0
+entry torso 0 alert -1 2
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part quadruped/farLimbs/hind-gecko/small/v0
+
+frame rest anchor=1,1
+22.....
+.2.....
+.32....
+..3....
+..44444
+
+frame approach anchor=3,2
+.2.......
+222......
+.233.....
+..2334444
+
+frame windup anchor=1,1
+22.....
+.2.....
+.32....
+..3....
+..3....
+..44444
+
+frame strike anchor=1,1
+22...
+.2...
+.32..
+.3...
+.4444
+
+frame recover anchor=1,2
+22.....
+.2.....
+.32....
+..3....
+..3....
+..44444
+
+frame hit anchor=1,1
+22........
+22........
+.22.......
+.333......
+...3334444
+
+frame faint anchor=0,1
+22..
+32..
+3...
+3...
+4444
+
+frame alert anchor=1,1
+22....
+22....
+.22...
+.32...
+..3...
+..4444
+
+part quadruped/farLimbs/fore-gecko/small/v0
+
+frame rest anchor=3,1
+...2.
+..232
+...3.
+...3.
+...3.
+4444.
+
+frame approach anchor=5,1
+.....22
+.....32
+....33.
+....3..
+44444..
+
+frame windup anchor=1,1
+2.......
+223.....
+..23....
+...3....
+...44444
+
+frame strike anchor=3,1
+...2.
+..232
+...3.
+4444.
+
+frame recover anchor=3,1
+...2.
+..232
+...3.
+...3.
+4444.
+
+frame hit anchor=1,1
+.2.....
+222....
+.232...
+..233..
+...4444
+
+frame faint anchor=5,2
+.....2.
+....232
+.....3.
+....33.
+....3..
+...33..
+4444...
+
+frame alert anchor=3,0
+..22.
+...2.
+...32
+...3.
+4444.
+
+part quadruped/tail/gecko/small/v0
+
+frame rest anchor=11,2
+...........88
+..........877
+c222....87777
+.2277cc77444.
+....cc777....
+
+frame approach anchor=11,2
+...........88
+..........877
+c222....87777
+.2277cc77444.
+....cc777....
+
+frame windup anchor=10,2
+c2..........
+.222......88
+..277c.87877
+....c7774777
+......77.44.
+
+frame strike anchor=12,2
+............88
+...........877
+.........87777
+c222..cc77444.
+.2277cc777....
+....cc........
+
+frame recover anchor=10,2
+..........88
+c222.....877
+.2277c.87777
+....c777444.
+......77....
+
+frame hit anchor=10,2
+c222......88
+.227...8.877
+...77c777777
+....c777444.
+
+frame faint anchor=11,2
+...........88
+..........877
+c222....87777
+.2277cc77444.
+....cc777....
+
+frame alert anchor=11,2
+...........88
+c222......877
+.2277c..87777
+....ccc77444.
+......777....
+
+part quadruped/torso/gecko/small/v0
+
+frame rest anchor=6,3 attach=tail:2,3,head:9,3,near1:3,3,near0:10,3,far1:3,3,far0:9,3
+....c77887..
+..8bb477788.
+7744b8834888
+754488877788
+.7bbbbaaa88.
+....9999a...
+
+frame approach anchor=6,3 attach=tail:2,3,head:9,4,near1:3,4,near0:10,4,far1:5,5,far0:8,4
+....c7......
+..8bb47887..
+7744b877788.
+754488834888
+.7bbbb877788
+....99aaa88.
+......99a...
+
+frame windup anchor=6,3 attach=tail:2,2,head:9,4,near1:3,3,near0:10,3,far1:3,3,far0:9,3
+....c7......
+..8bb47887..
+7744b877788.
+754488834888
+.7bbbb877788
+....99aaa88.
+......99a...
+
+frame strike anchor=6,3 attach=tail:2,4,head:9,3,near1:2,4,near0:10,4,far1:3,4,far0:9,4
+......7887..
+....c777788.
+..8bb4834888
+7744b8877788
+754488aaa88.
+.7bbbb99a...
+....99......
+
+frame recover anchor=6,3 attach=tail:2,4,head:9,3,near1:3,4,near0:10,3,far1:3,4,far0:9,3
+......7887..
+....c777788.
+..8bb4834888
+7744b8877788
+754488aaa88.
+.7bbbb99a...
+....99......
+
+frame hit anchor=6,3 attach=tail:2,5,head:9,3,near1:2,5,near0:9,3,far1:3,4,far0:9,4
+.........7..
+....c778788.
+...bb4778888
+..84b8834788
+77448887788.
+754bbbaaa...
+.7b.99999...
+
+frame faint anchor=6,3 attach=tail:2,3,head:9,4,near1:2,4,near0:10,3,far1:1,3,far0:7,3
+....c7......
+..8bb47887..
+7744b877788.
+754488834888
+.7bbbb877788
+....99aaa88.
+......99a...
+
+frame alert anchor=6,3 attach=tail:2,5,head:9,3,near1:2,5,near0:9,3,far1:3,4,far0:9,3
+.........7..
+....c778788.
+...bb4778888
+..84b8834788
+77448887788.
+754bbbaaa...
+.7b.99999...
+
+part quadruped/nearLimbs/hind-gecko/small/v0
+
+frame rest anchor=4,1
+....7.
+...777
+..777.
+b.87..
+aaaa..
+
+frame approach anchor=7,1
+.......7.
+......777
+....777..
+b..887...
+aaaa.....
+
+frame windup anchor=1,0
+.77.
+.7..
+b7..
+.aaa
+
+frame strike anchor=7,1
+........7.
+.......777
+.....777..
+b...887...
+aaaaa.....
+
+frame recover anchor=2,1
+..77
+..7.
+b87.
+.aaa
+
+frame hit anchor=3,2
+....7.
+...777
+..777.
+.777..
+b87...
+.aaa..
+
+frame faint anchor=1,1
+.77.
+b87.
+.aaa
+
+frame alert anchor=3,2
+....7.
+...777
+...77.
+..777.
+b.87..
+aaaa..
+
+part quadruped/nearLimbs/fore-gecko/small/v0
+
+frame rest anchor=1,1
+77....
+.7....
+.87...
+..b...
+..aaaa
+
+frame approach anchor=1,1
+.7.......
+777......
+.787.....
+..788b...
+.....8aaa
+
+frame windup anchor=1,1
+77...
+77...
+87...
+.8...
+.b...
+.aaaa
+
+frame strike anchor=1,1
+.7......
+777.....
+.787....
+..78b...
+....aaaa
+
+frame recover anchor=1,1
+77.....
+.7.....
+.87....
+..8b...
+...aaaa
+
+frame hit anchor=0,0
+77....
+77....
+77....
+87....
+.8b...
+..aaaa
+
+frame faint anchor=1,0
+777788.......
+777778888b...
+.........8aaa
+
+frame alert anchor=0,0
+77.....
+77.....
+.77....
+.87....
+..8b...
+...aaaa
+
+part quadruped/head/gecko/small/v0
+
+frame rest anchor=1,5 attach=eye0:6,1
+.....c88.
+....888cc
+...77bbcc
+.788bbbcc
+787bba99.
+7bba99...
+bb99.....
+
+frame approach anchor=1,5 attach=eye0:7,1
+......c88.
+....8888cc
+...777bbcc
+.788bbbbcc
+787bbba99.
+7bba999...
+bb99......
+
+frame windup anchor=1,4 attach=eye0:5,1
+....c88.
+...788cc
+.788bbcc
+787bbbcc
+7bbaa99.
+bb999...
+
+frame strike anchor=1,5 attach=eye0:8,1
+......cc88.
+.....8888cc
+....77bbbcc
+.7888bbbbcc
+7877bbaa99.
+7bbba99....
+bb999......
+
+frame recover anchor=1,4 attach=eye0:6,1
+....8c88.
+...7788cc
+.788bbbcc
+787bbbbcc
+7bba9a99.
+bb99.9...
+
+frame hit anchor=1,6 attach=eye0:5,1
+....c88.
+....88cc
+....bbcc
+...7bbcc
+.788a99.
+787b9...
+7bba9...
+bb99....
+
+frame faint anchor=1,4 attach=eye0:6,3
+......c...
+....bbbbbb
+.787bbbbbb
+7878bbbbbb
+7bbbbbbbbb
+bb9abbbbb.
+...9......
+
+frame alert anchor=1,7 attach=eye0:6,1
+......88.
+.....c8cc
+....88bcc
+...77bbcc
+...8bb99.
+.78bba...
+787a99...
+7bb9.....
+bb9......
+
+part quadruped/eyes/gecko/small/v0
+
+frame rest anchor=0,0
+e
+d
+
+frame approach anchor=0,0
+e
+d
+
+frame windup anchor=0,0
+e
+d
+
+frame strike anchor=0,0
+e
+d
+
+frame recover anchor=0,0
+e
+d
+
+frame hit anchor=0,0
+e
+d
+
+frame faint anchor=0,0
+dd
+
+frame alert anchor=0,0
+e
+d

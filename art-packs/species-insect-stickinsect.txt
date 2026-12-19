@@ -1,0 +1,656 @@
+palette
+colour 4057340 46421c
+colour 4057341 775d38
+colour 4057342 a48a51
+colour 4057343 c2b36f
+colour 4057344 654f30
+colour 4057345 8c7a49
+colour 4057346 b59f64
+colour 4057347 ceac77
+colour 4057348 433319
+colour 4057349 6b5335
+colour 4057350 8c7a49
+colour 4057351 bba36f
+ramp stickinsect 4057340 4057341 4057342 4057343
+ramp stickinsect-accent 4057344 4057345 4057346 4057347
+ramp stickinsect-under 4057348 4057349 4057350 4057351
+
+species stickinsect insect small legs=6 eyes=1 iris=0 tail=0
+
+scaffold insect/stickinsect/small origin=24,16
+
+pose rest
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry torso 0 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry head 0 rest 0 0
+entry eyes 0 rest 0 0
+
+pose approach
+entry farLimbs 0 approach 0 0
+entry farLimbs 1 approach 0 0
+entry farLimbs 2 approach 0 0
+entry torso 0 approach 0 0
+entry nearLimbs 0 approach 0 0
+entry nearLimbs 1 approach 0 0
+entry nearLimbs 2 approach 0 0
+entry head 0 approach 0 0
+entry eyes 0 approach 0 0
+
+pose windup
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry torso 0 windup 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry head 0 windup 0 0
+entry eyes 0 windup 0 0
+
+pose strike contact=37,22
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry torso 0 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry head 0 strike 0 0
+entry eyes 0 strike 0 0
+
+pose recover
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry torso 0 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry head 0 recover 0 0
+entry eyes 0 recover 0 0
+
+pose hit
+entry farLimbs 0 hit 0 0
+entry farLimbs 1 hit 0 0
+entry farLimbs 2 hit 0 0
+entry torso 0 hit 0 0
+entry nearLimbs 0 hit 0 0
+entry nearLimbs 1 hit 0 0
+entry nearLimbs 2 hit 0 0
+entry head 0 hit 0 0
+entry eyes 0 hit 0 0
+
+pose faint
+entry farLimbs 0 faint 0 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry torso 0 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry head 0 faint 0 0
+entry eyes 0 faint 0 0
+
+pose alert
+entry farLimbs 0 alert 0 0
+entry farLimbs 1 alert 0 0
+entry farLimbs 2 alert 0 0
+entry torso 0 alert 0 0
+entry nearLimbs 0 alert 0 0
+entry nearLimbs 1 alert 0 0
+entry nearLimbs 2 alert 0 0
+entry head 0 alert 0 0
+entry eyes 0 alert 0 0
+
+part insect/farLimbs/fore-stickinsect/small/v0
+
+frame rest anchor=0,0
+aaa......
+..a666...
+.....666.
+.......66
+
+frame approach anchor=0,0
+.........
+.........
+......66.
+........6
+
+frame windup anchor=0,0
+aaa......
+..a6666..
+......666
+
+frame strike anchor=0,0
+aaaa66.....
+.....666...
+.......66..
+........666
+..........6
+
+frame recover anchor=0,0
+aaa.....
+..a666..
+.....66.
+......66
+
+frame hit anchor=0,0
+aa66...
+...66..
+....6..
+....66.
+.....66
+......6
+
+frame faint anchor=0,4
+........66
+......666.
+....666...
+.aaaa.....
+aa........
+
+frame alert anchor=0,0
+aaa66....
+....66...
+.....666.
+.......66
+........6
+
+part insect/farLimbs/hind-stickinsect/small/v0
+
+frame rest anchor=2,0
+...
+...
+6..
+6..
+
+frame approach anchor=0,0
+.
+.
+6
+
+frame windup anchor=1,0
+..
+..
+6.
+6.
+
+frame strike anchor=4,0
+..6..
+.....
+.6...
+6....
+
+frame recover anchor=2,0
+6..
+
+frame hit anchor=1,0
+..
+..
+..
+6.
+6.
+
+frame faint anchor=3,4
+6...
+6...
+66..
+.6..
+.aaa
+
+frame alert anchor=3,0
+....
+....
+.6..
+6...
+
+part insect/farLimbs/mid-stickinsect/small/v0
+
+frame rest anchor=0,0
+....
+....
+..66
+...6
+
+frame approach anchor=0,0
+aa66.
+...6.
+...66
+....6
+
+frame windup anchor=0,0
+aa......
+.aa.....
+..66....
+...66...
+....66..
+.....666
+
+frame strike anchor=0,0
+...
+...
+..6
+..6
+..6
+
+frame recover anchor=0,0
+.....
+.....
+...66
+....6
+
+frame hit anchor=0,0
+aa6
+..6
+..6
+..6
+..6
+
+frame faint anchor=0,4
+...6
+..66
+..6.
+.aa.
+aa..
+
+frame alert anchor=0,0
+aaa..
+..66.
+...6.
+...66
+....6
+
+part insect/torso/stickinsect/small/v0
+
+frame rest anchor=13,0 attach=head:16,7,far0:15,8,far1:9,7,far2:12,8,near0:16,8,near1:10,8,near2:12,8
+.................
+.................
+.................
+.................
+.................
+.................
+.................
+........3333.....
+33332223333223233
+..........2.22222
+
+frame approach anchor=13,0 attach=head:16,6,far0:15,7,far1:9,7,far2:12,8,near0:16,7,near1:10,8,near2:12,8
+.................
+.................
+.................
+.................
+.................
+.................
+.................
+........333323233
+.3332223333222222
+33........2.2....
+
+frame windup anchor=13,0 attach=head:16,6,far0:15,7,far1:9,5,far2:12,6,near0:16,7,near1:10,6,near2:12,6
+.................
+.................
+.................
+.................
+.................
+33......3333.....
+.333222333322....
+..........2.23233
+............22222
+
+frame strike anchor=13,0 attach=head:16,5,far0:15,7,far1:9,7,far2:12,7,near0:16,6,near1:10,7,near2:12,7
+.................
+.................
+.................
+.................
+.................
+.................
+.........333...33
+........333223232
+....2223332.2222.
+33332............
+
+frame recover anchor=13,0 attach=head:16,7,far0:15,8,far1:9,7,far2:12,8,near0:16,8,near1:10,8,near2:12,8
+.................
+.................
+.................
+.................
+.................
+.................
+.................
+........3333.....
+33332223333223233
+..........2.22222
+
+frame hit anchor=13,0 attach=head:16,5,far0:15,6,far1:9,6,far2:12,7,near0:16,6,near1:10,7,near2:12,7
+.................
+.................
+.................
+.................
+.................
+.................
+........333323233
+........333222222
+.....2233.2.2....
+.33322...........
+33...............
+
+frame faint anchor=13,0 attach=head:16,8,far0:15,7,far1:9,8,far2:12,7,near0:16,7,near1:10,7,near2:12,7
+.................
+.................
+.................
+.................
+.................
+.................
+..........2.22222
+33332223333223233
+........3333.....
+
+frame alert anchor=13,0 attach=head:16,5,far0:15,7,far1:9,7,far2:12,7,near0:16,6,near1:10,7,near2:12,7
+.................
+.................
+.................
+.................
+.................
+.................
+.........333...33
+........333223232
+....2223332.2222.
+33332............
+
+part insect/nearLimbs/fore-stickinsect/small/v0
+
+frame rest anchor=0,0
+33...
+.33..
+..bb.
+...bb
+
+frame approach anchor=0,0
+33.....
+.333...
+...bb..
+....bbb
+......b
+
+frame windup anchor=0,0
+33..
+.33.
+..bb
+
+frame strike anchor=0,0
+33.....
+.333...
+...bb..
+....bb.
+.....bb
+......b
+
+frame recover anchor=0,0
+33...
+.33..
+..bb.
+...bb
+
+frame hit anchor=0,0
+33.
+.b.
+.bb
+..b
+..b
+..b
+
+frame faint anchor=0,4
+.....b
+...bbb
+..33..
+.33...
+33....
+
+frame alert anchor=0,0
+33...
+.33..
+..bb.
+...b.
+...bb
+....b
+
+part insect/nearLimbs/hind-stickinsect/small/v0
+
+frame rest anchor=5,3
+...bb.
+...b3.
+..bb33
+.bb..3
+.b....
+bb....
+b.....
+
+frame approach anchor=7,3
+....bb..
+...bb33.
+...b..3.
+..bb..33
+.bb.....
+bb......
+b.......
+
+frame windup anchor=4,3
+..bb.
+..b3.
+..b33
+.bb.3
+bb...
+b....
+b....
+
+frame strike anchor=7,2
+....bb..
+...bb33.
+...b..33
+..bb....
+.bb.....
+bb......
+b.......
+
+frame recover anchor=4,3
+..bb.
+..b3.
+..b33
+.bb.3
+bb...
+b....
+b....
+
+frame hit anchor=4,3
+...b.
+..bb.
+..b33
+.bb.3
+.b...
+bb...
+b....
+b....
+
+frame faint anchor=6,4
+b......
+b......
+b......
+bb.....
+.b...33
+.b..33.
+.bb33..
+..b3...
+..b....
+
+frame alert anchor=6,2
+....bb.
+...bb33
+..bb..3
+..b....
+.bb....
+bb.....
+b......
+
+part insect/nearLimbs/mid-stickinsect/small/v0
+
+frame rest anchor=2,0
+.33
+bb.
+b..
+b..
+
+frame approach anchor=3,0
+..33
+.bb.
+bb..
+b...
+
+frame windup anchor=3,0
+..33
+.bb.
+bb..
+b...
+
+frame strike anchor=1,0
+33
+b.
+b.
+b.
+b.
+
+frame recover anchor=1,0
+33
+b.
+b.
+b.
+
+frame hit anchor=3,0
+..33
+.bb.
+.b..
+bb..
+b...
+
+frame faint anchor=4,4
+b....
+b....
+bb...
+.333.
+...33
+
+frame alert anchor=2,0
+.33
+.b.
+bb.
+b..
+b..
+
+part insect/head/stickinsect/small/v0
+
+frame rest anchor=1,4 attach=eye0:3,4
+.....aaa..
+.....a....
+....aa....
+..3aa...bb
+2333bbbbb.
+2222......
+
+frame approach anchor=1,7 attach=eye0:3,7
+.........aa
+........aa.
+.......aa..
+......aa...
+.....aa....
+....aa..bb.
+..3aa...b..
+2333bbbbb..
+2222.......
+
+frame windup anchor=1,2 attach=eye0:3,2
+....aaaa..
+..3aa..aba
+2333bbbbbb
+2222......
+
+frame strike anchor=1,7 attach=eye0:3,7
+..........a
+.........aa
+.......aaa.
+......aa...
+.....aa....
+....aa..bb.
+..3aabbbb..
+2333bb.....
+2222.......
+2..........
+
+frame recover anchor=1,3 attach=eye0:3,3
+.........a
+....aaaaaa
+..3aa...bb
+2333bbbbb.
+2222......
+
+frame hit anchor=1,9 attach=eye0:3,8
+........a.
+.......aa.
+.......a..
+......aa..
+.....aa...
+....aa..bb
+....a...b.
+..3aabbbb.
+.333b.....
+2322......
+22........
+
+frame faint anchor=1,2 attach=eye0:3,2
+.........aa
+2222...aaa.
+2333bbbbbb.
+.22aaaa....
+....aa.....
+
+frame alert anchor=1,8 attach=eye0:3,8
+.......a..
+.....aaa..
+.....a....
+....aa....
+....a.....
+....a.....
+....a...bb
+..3aabbbb.
+2333bb....
+2222......
+2.........
+
+part insect/eyes/stickinsect/small/v0
+
+frame rest anchor=0,0
+d
+
+frame approach anchor=0,0
+d
+
+frame windup anchor=0,0
+d
+
+frame strike anchor=0,0
+d
+
+frame recover anchor=0,0
+d
+
+frame hit anchor=0,0
+d
+
+frame faint anchor=2,0
+44d
+
+frame alert anchor=0,0
+d
