@@ -1,5 +1,5 @@
-/* c3146b906c38d1c2b1235f8790e14c95db58f917ab7f600d9f5e21ec53347bbf */
-const CF_SHELL_BUILD={"buildId":"c3146b906c38d1c2b1235f8790e14c95db58f917ab7f600d9f5e21ec53347bbf","workerRevision":"a8d17391dbae1a058de398636deb34b64a0f141392c2ae1dccaa23fcf2eb1c0d","basePath":"/","files":[{"path":"/assets/index-BdduKja6.css","sha256":"7235858e452a33794a8ec9abb7fd9e4567b738befc7d35aa0bb85de1fed43265"},{"path":"/assets/index-DKgCVZoE.js","sha256":"b87d860a95422aec524f497ec60c0ea457acd3b2047ef72ac2512ce8eb4616b0"},{"path":"/icons/app-192.png","sha256":"c95ce64569cba8c75bee74eaaabbcadbd3a375ea73de27faba54d80436e04955"},{"path":"/icons/app-512.png","sha256":"787dd940acb442ac4a28fbbc5988e3e71ea47a1de8eef09ff082e9c429d57c3d"},{"path":"/icons/app-maskable-512.png","sha256":"605d3b4a91813f6a167dc18e1400058a2cb8e19d0d0a93fa413c44007fef6f92"},{"path":"/icons/app-touch-180.png","sha256":"1d2129e10e98b0fa05528ca6ac5da7b753cf1f5f9aaddf1f763e9aaa7d8fe238"},{"path":"/index.html","sha256":"0bf927fb51f15c0de4fceab1d27c732c34b18e0c62903dd6729694371819e17b"},{"path":"/manifest.webmanifest","sha256":"7af43cf2f915ba6fc6ed0970fd7e7e4a1be3c72ae262d01a17d87428241c20b8"}]};
+/* 5e934b91ab36f8b0eb55196c8cc3fdde40a5fcf735a62568f5da19e0d1a6e758 */
+const CF_SHELL_BUILD={"buildId":"5e934b91ab36f8b0eb55196c8cc3fdde40a5fcf735a62568f5da19e0d1a6e758","workerRevision":"6216e800fc969a26d7394ee9c24856de2eadde8159e41236c8f4b27d1063c3c7","basePath":"/","files":[{"path":"/assets/index-DpFBM96g.css","sha256":"53ac3a47d9b11d15e21b01e96a4831b19313111fb9c53e05f9661539ca1962cd"},{"path":"/assets/index-giobRpdB.js","sha256":"affa638d56e526bdecc2002a432d346383738c142c424a484577ba4a6d6d0eb1"},{"path":"/icons/app-192.png","sha256":"c95ce64569cba8c75bee74eaaabbcadbd3a375ea73de27faba54d80436e04955"},{"path":"/icons/app-512.png","sha256":"787dd940acb442ac4a28fbbc5988e3e71ea47a1de8eef09ff082e9c429d57c3d"},{"path":"/icons/app-maskable-512.png","sha256":"605d3b4a91813f6a167dc18e1400058a2cb8e19d0d0a93fa413c44007fef6f92"},{"path":"/icons/app-touch-180.png","sha256":"1d2129e10e98b0fa05528ca6ac5da7b753cf1f5f9aaddf1f763e9aaa7d8fe238"},{"path":"/index.html","sha256":"1de2d6e5a8cc9ea62f3faf3723b06d9c950e79e7e678d9c0d1cac79500c65ea8"},{"path":"/manifest.webmanifest","sha256":"7af43cf2f915ba6fc6ed0970fd7e7e4a1be3c72ae262d01a17d87428241c20b8"}]};
 (function() {
 	// offline/worker-source.ts
 	const SHELL_SCHEMA = "cf-v2-pixel-shell/v1";
@@ -9,6 +9,8 @@ const CF_SHELL_BUILD={"buildId":"c3146b906c38d1c2b1235f8790e14c95db58f917ab7f600
 	const STATE_PATH = "__cf_shell_control__/state";
 	const CLIENT_PIN_PREFIX = "__cf_shell_control__/client/";
 	const COMPLETE_PREFIX = "__cf_shell_complete__/";
+	/** The pin of a page that came from the site: nothing is ever answered to it from a cache. */
+	const NETWORK = "network";
 	const HEX64 = /^[a-f0-9]{64}$/;
 	/** The text a build's identity is the SHA-256 of. */
 	function buildIdentityText(files, workerRevision) {
@@ -93,7 +95,7 @@ const CF_SHELL_BUILD={"buildId":"c3146b906c38d1c2b1235f8790e14c95db58f917ab7f600
 			if (!response) return null;
 			try {
 				const value = await response.json();
-				return value && value.schema === "cf-v2-pixel-shell/v1" && value.clientId === clientId && typeof value.buildId === "string" && HEX64.test(value.buildId) ? value.buildId : null;
+				return value && value.schema === "cf-v2-pixel-shell/v1" && value.clientId === clientId && typeof value.buildId === "string" && (value.buildId === NETWORK || HEX64.test(value.buildId)) ? value.buildId : null;
 			} catch {
 				return null;
 			}
@@ -126,6 +128,7 @@ const CF_SHELL_BUILD={"buildId":"c3146b906c38d1c2b1235f8790e14c95db58f917ab7f600
 				}
 				live.add(client.id);
 				const pinned = await readPin(client.id);
+				if (pinned === NETWORK) return;
 				const buildId = pinned ?? state.activeBuildId;
 				if (pinned === null) await writePin(client.id, buildId);
 				if (buildId !== state.activeBuildId && buildId !== state.priorBuildId || activeOnly && buildId !== state.activeBuildId) safe = false;
@@ -159,67 +162,119 @@ const CF_SHELL_BUILD={"buildId":"c3146b906c38d1c2b1235f8790e14c95db58f917ab7f600
 		const pruneBuildCaches = async (keep) => {
 			for (const name of await caches.keys()) if (name.startsWith("cf-v2-pixel-build-") && !keep.has(name)) await caches.delete(name);
 		};
-		const broadcast = async (message) => {
+		const tellEveryPage = async (message) => {
 			for (const client of await clients.matchAll({
 				type: "window",
 				includeUncontrolled: true
-			})) client.postMessage(message);
+			})) client.postMessage(await message(client.id));
 		};
-		const status = (state, phase) => ({
-			type: "CF_PWA_STATUS",
-			schema: SHELL_SCHEMA,
-			workerBuildId: build.buildId,
-			activeBuildId: state?.activeBuildId ?? null,
-			priorBuildId: state?.priorBuildId ?? null,
-			phase
-		});
+		/** Why the browser's activation of this build was refused, until it is taken in. */
+		let refused = null;
+		/** What is held, as one page is told it: no build where the active one's cache is gone, and the page's own pin. */
+		const status = async (clientId, phase) => {
+			const state = await readState();
+			const held = state && await readMarker(await caches.open(cacheName(state.activeBuildId)), state.activeBuildId) ? state : null;
+			return {
+				type: "CF_PWA_STATUS",
+				schema: SHELL_SCHEMA,
+				workerBuildId: build.buildId,
+				activeBuildId: held?.activeBuildId ?? null,
+				priorBuildId: held?.priorBuildId ?? null,
+				phase,
+				pageBuildId: await readPin(clientId),
+				...refused === null ? {} : { refused }
+			};
+		};
+		const tellStatus = () => tellEveryPage((clientId) => status(clientId, "active"));
+		/** Holds this build whole: its files fetched, checked and marked, unless they are here already. */
+		const holdBuild = async () => {
+			if (await complete(build.buildId)) return;
+			const name = cacheName(build.buildId);
+			await caches.delete(name);
+			const cache = await caches.open(name);
+			try {
+				for (const file of build.files) {
+					const url = absolute(file.path);
+					const response = await ports.fetchFresh(url);
+					if (!response.ok || response.redirected) throw new Error(`Shell file was not answered: ${file.path}`);
+					if (await sha256(await response.clone().arrayBuffer()) !== file.sha256) throw new Error(`Shell file does not match its hash: ${file.path}`);
+					await cache.put(url, response);
+				}
+				const marker = {
+					schema: SHELL_SCHEMA,
+					...build
+				};
+				await cache.put(markerUrl(build.buildId), json(marker));
+			} catch (error) {
+				await caches.delete(name);
+				throw error;
+			}
+		};
+		const takeIn = async () => {
+			if (!await complete(build.buildId)) throw new Error("Refusing to activate an incomplete shell build");
+			const previous = await readState();
+			if (previous && !await keepLiveClientBuilds(previous, true)) {
+				refused = "prior-build-in-use";
+				throw new Error("Refusing to remove a build still owned by an open page");
+			}
+			refused = null;
+			const prior = previous && previous.activeBuildId !== build.buildId && await complete(previous.activeBuildId) ? previous.activeBuildId : null;
+			const state = await writeState(build.buildId, prior);
+			await pruneBuildCaches(/* @__PURE__ */ new Set([cacheName(build.buildId), ...prior ? [cacheName(prior)] : []]));
+			if (!previous) {
+				if (!await keepLiveClientBuilds(state, false)) throw new Error("Refusing invalid first-install page ownership");
+				await clients.claim();
+				if (!await keepLiveClientBuilds(state, false)) throw new Error("Refusing invalid page ownership after the claim");
+			}
+			await tellStatus();
+		};
+		let activation = null;
+		/** Makes good what the browser took: called for the active worker alone. No page is claimed, and none changes its
+		*  build: the copy is the next page's. */
+		const restore = async () => {
+			await activation?.catch(() => void 0);
+			const state = await readState();
+			if (state && await complete(state.activeBuildId)) {
+				if (build.buildId !== state.activeBuildId && build.buildId !== state.priorBuildId) await takeIn();
+				return;
+			}
+			for (const client of await clients.matchAll({
+				type: "all",
+				includeUncontrolled: true
+			})) if (validClientId(client.id) && await readPin(client.id) === null) await writePin(client.id, NETWORK);
+			await holdBuild();
+			const now = await readState();
+			if (now && now.activeBuildId !== state?.activeBuildId) return;
+			let prior = null;
+			for (const id of [state?.activeBuildId, state?.priorBuildId]) if (prior === null && id && id !== build.buildId && await complete(id)) prior = id;
+			await writeState(build.buildId, prior);
+			await tellStatus();
+		};
+		let restoring = null;
 		return {
 			async install() {
 				try {
 					const state = await readState();
 					if (state) await keepLiveClientBuilds(state, false);
 				} catch {}
-				if (await complete(build.buildId)) return;
-				const name = cacheName(build.buildId);
-				await caches.delete(name);
-				const cache = await caches.open(name);
-				try {
-					for (const file of build.files) {
-						const url = absolute(file.path);
-						const response = await ports.fetchFresh(url);
-						if (!response.ok || response.redirected) throw new Error(`Shell file was not answered: ${file.path}`);
-						if (await sha256(await response.clone().arrayBuffer()) !== file.sha256) throw new Error(`Shell file does not match its hash: ${file.path}`);
-						await cache.put(url, response);
-					}
-					const marker = {
-						schema: SHELL_SCHEMA,
-						...build
-					};
-					await cache.put(markerUrl(build.buildId), json(marker));
-				} catch (error) {
-					await caches.delete(name);
-					throw error;
-				}
+				await holdBuild();
 			},
-			async activate() {
-				if (!await complete(build.buildId)) throw new Error("Refusing to activate an incomplete shell build");
-				const previous = await readState();
-				if (previous && !await keepLiveClientBuilds(previous, true)) throw new Error("Refusing to remove a build still owned by an open page");
-				const prior = previous && previous.activeBuildId !== build.buildId && await complete(previous.activeBuildId) ? previous.activeBuildId : null;
-				const state = await writeState(build.buildId, prior);
-				await pruneBuildCaches(/* @__PURE__ */ new Set([cacheName(build.buildId), ...prior ? [cacheName(prior)] : []]));
-				if (!previous) {
-					if (!await keepLiveClientBuilds(state, false)) throw new Error("Refusing invalid first-install page ownership");
-					await clients.claim();
-					if (!await keepLiveClientBuilds(state, false)) throw new Error("Refusing invalid page ownership after the claim");
-				}
-				await broadcast(status(state, "active"));
+			activate() {
+				activation = takeIn();
+				return activation;
 			},
 			async message(data, source) {
 				const message = data;
 				if (!message || typeof message.type !== "string") return;
 				if (message.type === "CF_PWA_GET_STATUS") {
-					source?.postMessage(status(await readState(), message.target === "waiting" ? "waiting" : "active"));
+					source?.postMessage(await status(source.id ?? "", message.target === "waiting" ? "waiting" : "active"));
+					return;
+				}
+				if (message.type === "CF_PWA_RESTORE") {
+					restoring ??= restore().catch(() => void 0).finally(() => {
+						restoring = null;
+					});
+					await restoring;
 					return;
 				}
 				if (message.type === "CF_PWA_ACTIVATE" && message.buildId === build.buildId) {
@@ -246,7 +301,7 @@ const CF_SHELL_BUILD={"buildId":"c3146b906c38d1c2b1235f8790e14c95db58f917ab7f600
 				}
 				if (message.type === "CF_PWA_ROLLBACK") {
 					const state = await readState();
-					const refused = (reason) => {
+					const decline = (reason) => {
 						source?.postMessage({
 							type: "CF_PWA_ROLLBACK_RESULT",
 							schema: SHELL_SCHEMA,
@@ -255,11 +310,11 @@ const CF_SHELL_BUILD={"buildId":"c3146b906c38d1c2b1235f8790e14c95db58f917ab7f600
 						});
 					};
 					if (!state || !state.priorBuildId || !await complete(state.activeBuildId) || !await complete(state.priorBuildId)) {
-						refused("no-complete-prior-build");
+						decline("no-complete-prior-build");
 						return;
 					}
 					if (!await keepLiveClientBuilds(state, false)) {
-						refused("client-build-ownership-invalid");
+						decline("client-build-ownership-invalid");
 						return;
 					}
 					const next = await writeState(state.priorBuildId, state.activeBuildId);
@@ -271,7 +326,7 @@ const CF_SHELL_BUILD={"buildId":"c3146b906c38d1c2b1235f8790e14c95db58f917ab7f600
 						priorBuildId: next.priorBuildId
 					};
 					source?.postMessage(result);
-					await broadcast(result);
+					await tellEveryPage(() => result);
 				}
 			},
 			owns(request) {
@@ -282,21 +337,26 @@ const CF_SHELL_BUILD={"buildId":"c3146b906c38d1c2b1235f8790e14c95db58f917ab7f600
 				const url = new URL(request.url);
 				if (request.method !== "GET") return refuse(405, "Celestial Frontiers is local-first; this build has no network write route.");
 				if (url.origin !== ports.origin) return refuse(403, "External resources are not part of this Celestial Frontiers build.");
-				const state = await readState();
-				if (!state) return null;
 				const pinned = request.navigation ? null : await readPin(request.clientId);
+				if (pinned === NETWORK) return null;
+				const page = request.navigation && validClientId(request.resultingClientId) ? request.resultingClientId : request.clientId;
+				const stepAside = async () => {
+					await pinIfPossible(page, NETWORK);
+					return null;
+				};
+				const state = await readState();
+				if (!state) return stepAside();
 				if (pinned !== null && pinned !== state.activeBuildId && pinned !== state.priorBuildId) return refuse(503, "This page no longer owns a retained Celestial Frontiers build.");
 				const selected = pinned ?? state.activeBuildId;
 				const cache = await caches.open(cacheName(selected));
 				const marker = await readMarker(cache, selected);
-				if (!marker) return refuse(503, "The selected Celestial Frontiers build is incomplete.");
+				if (!marker) return pinned === null ? stepAside() : refuse(503, "The selected Celestial Frontiers build is incomplete.");
 				const listed = (path) => marker.files.some((file) => file.path === path);
 				const path = request.navigation && !(listed(url.pathname) && url.pathname.endsWith(".html")) ? indexPath : url.pathname;
 				if (!listed(path)) return refuse(503, "Resource is not part of the selected Celestial Frontiers build.");
 				const response = await cache.match(absolute(path));
-				if (!response) return refuse(503, "A required Celestial Frontiers build resource is missing.");
-				if (request.navigation) await pinIfPossible(validClientId(request.resultingClientId) ? request.resultingClientId : request.clientId, selected);
-				else if (pinned === null) await pinIfPossible(request.clientId, selected);
+				if (!response) return request.navigation ? stepAside() : refuse(503, "A required Celestial Frontiers build resource is missing.");
+				if (pinned === null) await pinIfPossible(page, selected);
 				return response;
 			}
 		};
